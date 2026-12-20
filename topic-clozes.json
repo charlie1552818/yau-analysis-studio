@@ -1,0 +1,463 @@
+{
+  "version": "2026-12-20-v1",
+  "siteId": "yau-analysis-studio",
+  "title": "丘赛分析微方 · 考纲权重交互挖空专题",
+  "subtitle": "按 2019–2026 真题权重分组拆解 8 大高频证明链与计算骨架，逐空自测定理前提、关键常数与压轴技巧",
+  "coreFocusLabel": "聚焦实复分析与 PDE 72% 核心重心",
+  "weightGroups": [
+    {
+      "id": "real-func",
+      "label": "实分析、泛函与傅里叶分析",
+      "weightLabel": "约 42%"
+    },
+    {
+      "id": "complex-ode",
+      "label": "复分析与常微分方程",
+      "weightLabel": "约 34%"
+    },
+    {
+      "id": "pde-sobolev",
+      "label": "偏微分方程与 Sobolev 空间",
+      "weightLabel": "约 24%"
+    }
+  ],
+  "topics": [
+    {
+      "id": "ana-cloze-01",
+      "weightGroupId": "real-func",
+      "weightBadge": "实分析核心 · 约 12%",
+      "isCore": true,
+      "title": "测度收敛三大定理、Fatou 逃逸质量与 Lᵖ 对偶",
+      "summary": "逐空核验单调收敛、Fatou、控制收敛、Fubini–Tonelli、$L^p$ 对偶非自反性及 Lebesgue 密度点等高频证明步骤。",
+      "relatedProblemId": "ana-p-2",
+      "relatedCardId": "kc-ch1-2",
+      "textbookRef": {
+        "bookTitle": "Axler《测度、积分与实分析》",
+        "topic": "Ch.3A–3B MCT, Fatou & Dominated Convergence",
+        "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+        "docFile": "axler-measure-integration-real-analysis.pdf",
+        "pageNum": 88,
+        "endPageNum": 109,
+        "totalPages": 426
+      },
+      "blocks": [
+        {
+          "id": "b1",
+          "badge": "三大极限定理",
+          "title": "MCT、Fatou 质量逃逸与 DCT 控制函数构造",
+          "lines": [
+            "单调收敛定理对非负递增列成立；若改为非负递减列 $f_n \\downarrow f$，必须额外验证 {{$\\int_X f_1\\,\\mathrm{d}\\mu < \\infty$||递减列的必备条件}} 才能交换极限与积分。",
+            "Fatou 引理对 $f_n \\ge 0$ 给出 {{$\\int_X \\liminf_{n\\to\\infty} f_n\\,\\mathrm{d}\\mu \\le \\liminf_{n\\to\\infty} \\int_X f_n\\,\\mathrm{d}\\mu$||Fatou不等号方向与写法}}，当质量平移逃逸如 $\\mathbf{1}_{[n,n+1]}$ 或缩宽尖峰如 $n\\mathbf{1}_{(0,1/n)}$ 时取严格不等号。",
+            "使用 Lebesgue 控制收敛定理时，必须显式构造与 $n$ 无关的可积函数 $g \\in L^1$ 满足 {{$|f_n(x)| \\le g(x)$ a.e.||控制函数不等式}}，由此同时推出 $\\int f_n \\to \\int f$ 与 $\\|f_n - f\\|_{L^1} \\to 0$。",
+            "在 Brezis–Lieb 引理中，对固定 $\\varepsilon > 0$ 构造截断差 $W_k^\\varepsilon = (||f_k|^q - |f_k-f|^q - |f|^q| - \\varepsilon|f_k-f|^q)_+$，其可积控制函数为 {{$C_\\varepsilon |f|^q \\in L^1$||与k无关的可积上界}}，套 DCT 后再令 $\\varepsilon \\to 0$。"
+          ],
+          "takeaway": "反向 Fatou 需要存在可积上界 $f_n \\le g \\in L^1$；绝对不可在缺少上界时写 $\\limsup\\int f_n \\le \\int\\limsup f_n$。"
+        },
+        {
+          "id": "b2",
+          "badge": "换序与对偶",
+          "title": "Tonelli–Fubini 检验与 $L^p$ 非自反陷阱",
+          "lines": [
+            "对变号乘积可测函数换序时，第一步须对 $|f| \\ge 0$ 用 Tonelli 定理验证 {{$\\int_X \\left(\\int_Y |f(x,y)|\\,\\mathrm{d}\\nu\\right)\\mathrm{d}\\mu < \\infty$||绝对可积检验}}，且两测度空间均须满足 {{$\\sigma$-有限性||测度空间前提}}。",
+            "设 $\\frac{1}{p}+\\frac{1}{q}=1$。对 $1 < p < \\infty$，$L^p$ 自反且 $(L^p)^* \\cong L^q$；但在 $p=\\infty$ 时有严格包含 {{$L^1 \\subsetneq (L^\\infty)^*$||L无穷对偶关系}}，导致 $L^1$ 与 $L^\\infty$ 均不自反。",
+            "因此 $L^1$ 中仅有界的函数列未必存在弱收敛子列，必须补充一致可积条件；而在 $L^\\infty$ 中则改用 Banach–Alaoglu 定理抽取 {{弱*收敛子列||L无穷紧性工具}}。"
+          ],
+          "takeaway": "计数测度乘 Lebesgue 测度的对角线反例说明 $\\sigma$-有限性不可省略；$L^1$ 有界列向 Dirac 测度集中是变分法高频陷阱。"
+        },
+        {
+          "id": "b3",
+          "badge": "局部平均与密度点",
+          "title": "Hardy–Littlewood 极大函数与正测度等差数列",
+          "lines": [
+            "由 Vitali $3$-倍半径覆盖引理，Hardy–Littlewood 极大算子满足弱 $(1,1)$ 估计 {{$|\\{x\\in\\mathbb{R}^n : Mf(x) > \\lambda\\}| \\le \\frac{3^n}{\\lambda}\\|f\\|_{L^1}$||弱1-1显式界}}。",
+            "Lebesgue 密度点定理指出：对任意正测度集 $E \\subset \\mathbb{R}$，几乎每个 $x\\in E$ 均满足 {{$\\lim_{r\\to 0^+}\\frac{|E\\cap (x-r,x+r)|}{2r} = 1$||密度为1极限式}}。",
+            "2022 半决赛第 3 题证明正测度集 $E$ 含 $k$ 项等差数列时，只需取小区间 $I$ 使 $|E\\cap I| > (1 - \\varepsilon)|I|$，取容差 {{$\\varepsilon < \\frac{1}{k^2}$||保证交集非空的容差阶}} 即可令平移交集测度严格为正。"
+          ],
+          "takeaway": "利用密度点把集合在局部放大到几乎填满整个区间，是处理正测度加性组合结构如 Steinhaus 差集定理与等差数列的标准通道。"
+        }
+      ]
+    },
+    {
+      "id": "ana-cloze-02",
+      "weightGroupId": "real-func",
+      "weightBadge": "泛函与谱论核心 · 约 16%",
+      "isCore": true,
+      "title": "Banach 四大定理、有限维闭子空间与紧算子 Fredholm 谱",
+      "summary": "系统演练完备性前提、Baire 纲证明有限维闭子空间、Hilbert–Schmidt 判紧及 Fredholm 二择一可逆性。",
+      "relatedProblemId": "ana-p-4",
+      "relatedCardId": "kc-ch2-3",
+      "textbookRef": {
+        "bookTitle": "Axler《测度、积分与实分析》",
+        "topic": "Ch.10C Compact Operators & Fredholm Alternative",
+        "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+        "docFile": "axler-measure-integration-real-analysis.pdf",
+        "pageNum": 327,
+        "endPageNum": 338,
+        "totalPages": 426
+      },
+      "blocks": [
+        {
+          "id": "b1",
+          "badge": "完备性四大定理",
+          "title": "Hahn–Banach、一致有界、开映射与闭图像",
+          "lines": [
+            "Banach–Steinhaus 一致有界性原理要求 {{定义域 $X$ 完备||需要完备的空间}}；开映射定理与闭图像定理则要求 {{$X$ 与 $Y$ 双方均完备||双方完备性}}。",
+            "由逆算子定理立即推出：若同一向量空间上两个范数均完备且满足单侧比较 $\\|x\\|_1 \\le C\\|x\\|_2$，则 {{两范数必定等价||单侧推双侧等价}}。",
+            "若 Hilbert 空间上的线性算子 $A$ 在全空间有定义且对称 $\\langle Ax,y\\rangle = \\langle x,Ay\\rangle$，则其图像必闭，从而由闭图像定理推出 {{$A$ 自动有界自伴||Hellinger-Toeplitz结论}}。"
+          ],
+          "takeaway": "只要看到未完备子空间如 $c_{00}$ 或 $C^1([0,1])$ 配 $\\|\\cdot\\|_\\infty$，切忌直接套用一致有界性或闭图像定理。"
+        },
+        {
+          "id": "b2",
+          "badge": "有限维刚性",
+          "title": "Riesz 引理与多项式闭子空间有限维",
+          "lines": [
+            "Riesz 紧性引理指出：对真闭子空间 $Y \\subsetneq X$ 与任意 $\\theta \\in (0,1)$，存在单位向量 $x\\in X$ 满足 {{$\\operatorname{dist}(x,Y) \\ge \\theta$||距离下界}}，由此推出赋范空间闭单位球紧当且仅当 {{$\\dim X < \\infty$||紧性等价条件}}。",
+            "证明 $C([0,1])$ 中由多项式组成的闭子空间 $V$ 有限维（2026/2022 P4）时，令 $V_n = V \\cap \\mathcal{P}_n$ 为次数不超过 $n$ 的闭子空间，由 $V = \\bigcup_{n=0}^\\infty V_n$ 与 {{Baire 纲定理||完备度量空间分解工具}} 知必存在 $V_{n_0}$ 含非空开球。",
+            "由于 $V_{n_0}$ 为线性子空间且包含开球 $B(p_0, r) \\subset V$，平移并伸缩该开球即得 {{$V = V_{n_0}$||推出全空间重合}}，故 $\\dim V \\le n_0 + 1 < \\infty$。"
+          ],
+          "takeaway": "Baire 纲定理遇到线性子空间时的标准收尾：闭子空间一旦包含任意一个小开球，必然等于整个空间。"
+        },
+        {
+          "id": "b3",
+          "badge": "紧算子与 Fredholm",
+          "title": "Hilbert–Schmidt 判紧与薛定谔预解紧扰动可逆性",
+          "lines": [
+            "紧算子 $K \\in \\mathcal{K}(H)$ 的非零谱点全为有限重特征值，唯一可能的聚点是 {{$0$||紧算子谱聚点}}；对 $\\lambda \\ne 0$，Fredholm 二择一保证 $\\lambda I - K$ 单射等价于 {{存在有界逆||Fredholm等价结论}}。",
+            "在 2024 半决赛第 2 题 $T = I + (-\\Delta+1)^{-1}e^{-|x|^2}$ on $L^2(\\mathbb{R}^3)$ 中，记 $K = (-\\Delta+1)^{-1}M_{e^{-|x|^2}}$，转到傅里叶侧可算其积分核平方积分 {{$\\|K\\|_{\\mathrm{HS} }^2 = c \\iint \\frac{|\\hat{g}(\\xi-\\eta)|^2}{(1+|\\xi|^2)^2}\\,\\mathrm{d}\\xi\\,\\mathrm{d}\\eta < \\infty$||Hilbert-Schmidt判紧积分}}。",
+            "这里维度 $n=3$ 保证 $(1+|\\xi|^2)^{-2} \\in L^1(\\mathbb{R}^3)$，故 $K$ 紧；再令 $Tu = 0$，左乘 $(-\\Delta+1)$ 并与 $u$ 作内积得 {{$\\|\\nabla u\\|_2^2 + \\|u\\|_2^2 + \\int e^{-|x|^2}|u|^2\\,\\mathrm{d}x = 0$||正定内积消核}}，推出 $u=0$，由 Fredholm 二择一得 $T$ 可逆。"
+          ],
+          "takeaway": "处理形如 $I + K$ 的可逆性，先验 $K$ 为 Hilbert–Schmidt 或 Rellich 紧算子，再把核空间单射性转化为正定能量恒等式。"
+        }
+      ]
+    },
+    {
+      "id": "ana-cloze-03",
+      "weightGroupId": "real-func",
+      "weightBadge": "傅里叶分析核心 · 约 14%",
+      "isCore": true,
+      "title": "Fejér 好核、Plancherel 与 Poisson 求和及不确定性",
+      "summary": "围绕好核三条公理、Dirichlet 核发散、Parseval/Plancherel、Poisson 求和与 Heisenberg 不确定性极值做逐空推演。",
+      "relatedProblemId": "ana-p-6",
+      "relatedCardId": "kc-ch3-3",
+      "textbookRef": {
+        "bookTitle": "Stein & Shakarchi《傅里叶分析导论》",
+        "topic": "Ch.5.1–5.4 Plancherel, Poisson Summation & Uncertainty",
+        "pdfUrl": "materials/textbooks/stein-shakarchi-fourier-analysis.pdf",
+        "docFile": "stein-shakarchi-fourier-analysis.pdf",
+        "pageNum": 148,
+        "endPageNum": 179,
+        "totalPages": 326
+      },
+      "blocks": [
+        {
+          "id": "b1",
+          "badge": "好核与级数逼近",
+          "title": "Dirichlet 核局限、Fejér 好核与系数衰减",
+          "lines": [
+            "一族好核 $\\{K_N\\}$ 满足三条公理：归一化 $\\int K_N = 1$、{{$L^1$ 范数一致有界 $\\sup_N \\|K_N\\|_1 < \\infty$||好核第二条公理}}、以及质量向原点集中 $\\forall\\delta>0,\\,\\int_{|x|\\ge\\delta}|K_N(x)|\\,\\mathrm{d}x \\to 0$。",
+            "Dirichlet 核不是好核，因为其 $L^1$ 范数满足 {{$\\|D_N\\|_{L^1} \\asymp \\frac{4}{\\pi^2}\\ln N \\to \\infty$||Dirichlet核L1增长阶}}，结合一致有界性原理可构造傅里叶级数在一点发散的连续函数。",
+            "Fejér 核 $F_N(x) = \\frac{1}{N+1}\\left(\\frac{\\sin((N+1)x/2)}{\\sin(x/2)}\\right)^2$ 非负且 $\\|F_N\\|_1=1$，从而推出任意 $f\\in C(\\mathbb{T})$ 的 Cesàro 平均 {{$\\sigma_N(f) = f * F_N \\to f$ 一致收敛||Fejer定理结论}}。",
+            "若 $f \\in C^k(\\mathbb{T})$，连续 $k$ 次分部积分给出系数衰减 {{$|\\hat{f}(n)| = o(|n|^{-k})$||Ck光滑系数衰减}}；若 $f$ 分段 $C^1$ 且含跳跃间断，则主项衰减阶为 $O(|n|^{-1})$。"
+          ],
+          "takeaway": "连续函数傅里叶级数未必逐点收敛，但经过 Cesàro 平均卷积 Fejér 核后必一致收敛，这也立即推出三角多项式在 $C(\\mathbb{T})$ 稠密。"
+        },
+        {
+          "id": "b2",
+          "badge": "能量与求和",
+          "title": "Parseval、Plancherel 与 Poisson 求和公式",
+          "lines": [
+            "在 Stein 约定 $\\hat{f}(\\xi) = \\int_{\\mathbb{R}} f(x)e^{-2\\pi i x\\xi}\\,\\mathrm{d}x$ 下，高斯函数的傅里叶变换保持自身不变，即 {{$\\widehat{e^{-\\pi x^2} }(\\xi) = e^{-\\pi\\xi^2}$||自对偶高斯公式}}。",
+            "Plancherel 恒等式将该变换延拓为 $L^2(\\mathbb{R})$ 上的酉算子，并满足微分规则 {{$\\widehat{f'}(\\xi) = 2\\pi i\\xi\\hat{f}(\\xi)$||Stein约定求导乘子}}。",
+            "当 $|f(x)|, |\\hat{f}(\\xi)| \\le C(1+|x|)^{-1-\\delta}$ 时，Poisson 求和公式成立：{{$\\sum_{n\\in\\mathbb{Z} } f(x+n) = \\sum_{k\\in\\mathbb{Z} } \\hat{f}(k) e^{2\\pi i k x}$||Poisson求和恒等式}}。"
+          ],
+          "takeaway": "记住 Stein 约定三大优点：Plancherel 无系数、卷积无系数、Poisson 求和无系数，代价仅为求导乘子带 $2\\pi i\\xi$。"
+        },
+        {
+          "id": "b3",
+          "badge": "不确定性极值",
+          "title": "Heisenberg 不确定性原理与高斯极值函数",
+          "lines": [
+            "对 $f \\in \\mathcal{S}(\\mathbb{R})$，把 $\\|f\\|_2^2 = \\int_{\\mathbb{R}} (x)' |f(x)|^2\\,\\mathrm{d}x$ 分部积分得恒等式 {{$\\|f\\|_{L^2}^2 = -2\\operatorname{Re}\\int_{\\mathbb{R} } x f(x)\\overline{f'(x)}\\,\\mathrm{d}x$||分部积分核心等式}}。",
+            "对其右侧应用 Cauchy–Schwarz 不等式与 Plancherel 恒等式 $\\|f'\\|_2 = 2\\pi\\|\\xi\\hat{f}\\|_2$，立得 Stein 约定下的标准差乘积下界 {{$\\|x f\\|_{L^2}\\|\\xi\\hat{f}\\|_{L^2} \\ge \\frac{1}{4\\pi}\\|f\\|_{L^2}^2$||Heisenberg最优常数}}。",
+            "等号成立要求 $f'(x) = -\\alpha x f(x)$ 且 $\\alpha > 0$，解此一阶 ODE 即得唯一极值族为高斯函数 {{$f(x) = C e^{-\\alpha x^2/2}$||高斯极值通式}}。"
+          ],
+          "takeaway": "实空间形式 $\\|xf\\|_2\\|f'\\|_2 \\ge \\frac{1}{2}\\|f\\|_2^2$ 不依赖任何傅里叶 $2\\pi$ 约定，是验证频域常数是否写错的最快标尺。"
+        }
+      ]
+    },
+    {
+      "id": "ana-cloze-04",
+      "weightGroupId": "complex-ode",
+      "weightBadge": "复分析核心 · 约 15%",
+      "isCore": true,
+      "title": "Cauchy 积分、Rouché 计数、Schwarz 引理与三圆定理",
+      "summary": "打通 Cauchy 估计、Cauchy–Pompeiu 非齐次公式、Rouché 零点计数、Schwarz–Pick、Blaschke 乘积与 Hadamard 三圆定理。",
+      "relatedProblemId": "ana-p-8",
+      "relatedCardId": "kc-ch4-2",
+      "textbookRef": {
+        "bookTitle": "Ahlfors《复分析》3e",
+        "topic": "Ch.4.2–4.3 Cauchy Estimates, Liouville & Schwarz's Lemma",
+        "pdfUrl": "materials/textbooks/ahlfors-complex-analysis-3e.pdf",
+        "docFile": "ahlfors-complex-analysis-3e.pdf",
+        "pageNum": 137,
+        "endPageNum": 153,
+        "totalPages": 347
+      },
+      "blocks": [
+        {
+          "id": "b1",
+          "badge": "Cauchy 积分与刚性",
+          "title": "高阶导数估计、Liouville 与 Cauchy–Pompeiu",
+          "lines": [
+            "若 $f$ 在闭圆盘 $\\overline{D(z_0,R)}$ 全纯且 $|f| \\le M$，则 Cauchy 导数估计给出 {{$|f^{(n)}(z_0)| \\le \\frac{n!\\,M}{R^n}$||Cauchy高阶导数界}}。",
+            "若整函数满足 $|f(z)| \\le C(1+|z|)^k$，对任意 $n > k$ 令 $R\\to\\infty$ 得 $f^{(n)}(0)=0$，推出 {{$f$ 是次数不超过 $k$ 的多项式||广义Liouville推论}}。",
+            "对非全纯函数 $f\\in C^1(\\bar\\Omega)$，Cauchy–Pompeiu 公式在 Cauchy 围道积分后减去面积项 {{$-\\frac{1}{\\pi}\\iint_{\\Omega}\\frac{\\partial_{\\bar\\zeta} f(\\zeta)}{\\zeta - z}\\,\\mathrm{d}x\\,\\mathrm{d}y$||dbar面积积分项与符号}}。"
+          ],
+          "takeaway": "记住 $\\mathrm{d}\\zeta\\wedge\\mathrm{d}\\bar\\zeta = -2i\\,\\mathrm{d}x\\wedge\\mathrm{d}y$，即可随时由 Stokes 定理独立推出 Cauchy–Pompeiu 的负号与 $\\frac{1}{\\pi}$ 系数。"
+        },
+        {
+          "id": "b2",
+          "badge": "围道与零点计数",
+          "title": "辐角原理与 Rouché 定理",
+          "lines": [
+            "若亚纯函数 $f$ 在简单闭曲线 $\\gamma=\\partial\\Omega$ 上无零点也无极点，则辐角原理给出 {{$\\frac{1}{2\\pi i}\\oint_\\gamma \\frac{f'(z)}{f(z)}\\,\\mathrm{d}z = N_0 - N_p$||对数导数围道积分}}。",
+            "Rouché 定理要求在边界 $\\gamma$ 上满足严格不等式 {{$|g(z)| < |f(z)|$||Rouche严格比较条件}}，从而断定 $f$ 与 $f+g$ 在 $\\Omega$ 内计重数的零点个数相同。",
+            "计数 $z^5 + 3z^2 + 1 = 0$ 在环域 $1 < |z| < 2$ 内的零点时，第一步在 $|z|=2$ 上取主项 $z^5$ 得 5 个零点，第二步在 $|z|=1$ 上取主项 {{$3z^2$||内圆主项}} 得 2 个零点，相减即得环域内共 {{3 个零点||环域零点数}}。"
+          ],
+          "takeaway": "Rouché 计数环域零点时，必须在内外两条边界分别挑选占绝对优势的不同主项，并确认边界本身无零点。"
+        },
+        {
+          "id": "b3",
+          "badge": "模估计与盘映射",
+          "title": "Schwarz–Pick、Blaschke 乘积与 Hadamard 三圆定理",
+          "lines": [
+            "对全纯自映射 $f:\\mathbb{D}\\to\\mathbb{D}$，Schwarz–Pick 微分不等式为 {{$\\frac{|f'(z)|}{1-|f(z)|^2} \\le \\frac{1}{1-|z|^2}$||Schwarz-Pick微分形式}}，任一点取等即推出 $f \\in \\operatorname{Aut}(\\mathbb{D})$。",
+            "过原点的有限 Blaschke 乘积 $B(z) = e^{i\\theta}\\prod_{j=1}^m \\frac{z-a_j}{1-\\bar a_j z}$（其中某 $a_{j_0}=0$）在单位圆周上模恒为 $1$，且对任意 $g\\in C(S^1)$ 保持 {{归一化弧长测度积分||2020 P6保测性质}}。",
+            "Hadamard 三圆定理指出：环域上次调和函数 $u$ 的圆周最大值 $M_u(r)=\\max_{|z|=r}u(z)$ 是 {{$\\log r$ 的凸函数||三圆定理核心凸性}}，由此立即推出 $\\mathbb{C}\\setminus\\{0\\}$ 上方有界次调和函数必为常数（2025 P3）。"
+          ],
+          "takeaway": "在环域与穿孔平面上，对数函数 $\\ln|z|$ 充当调和比较标尺，它既解释了调和共轭的拓扑障碍，也决定了三圆定理的自变量为 $\\log r$。"
+        }
+      ]
+    },
+    {
+      "id": "ana-cloze-05",
+      "weightGroupId": "complex-ode",
+      "weightBadge": "ODE 核心 · 约 11%",
+      "isCore": true,
+      "title": "Picard-Gronwall、矩阵指数 BCH 与 Lyapunov 极限环",
+      "summary": "覆盖局部压缩存在唯一性、Gronwall 延拓、Liouville 朗斯基公式、矩阵指数 BCH 及相平面周期轨定性分析。",
+      "relatedProblemId": "ana-p-10",
+      "relatedCardId": "kc-ch5-1",
+      "textbookRef": {
+        "bookTitle": "Teschl《常微分方程与动力系统》",
+        "topic": "Ch.2–3 Initial Value Problems, Gronwall & Matrix Exponential",
+        "pdfUrl": "materials/textbooks/teschl-ode-dynamical-systems.pdf",
+        "docFile": "teschl-ode-dynamical-systems.pdf",
+        "pageNum": 44,
+        "endPageNum": 96,
+        "totalPages": 364
+      },
+      "blocks": [
+        {
+          "id": "b1",
+          "badge": "存在唯一与周期解",
+          "title": "Picard 压缩、Gronwall 排爆破与 Massera 定理",
+          "lines": [
+            "Picard–Lindelöf 定理将初值问题化为积分算子 $(Tx)(t) = x_0 + \\int_{t_0}^t f(s,x(s))\\,\\mathrm{d}s$，在关于 $x$ 的 {{局部 Lipschitz 条件||保证压缩映射的条件}} 下于小区间 $[t_0-\\delta, t_0+\\delta]$ 存在唯一解。",
+            "若向量场满足全局线性增长 $|f(t,x)| \\le a(t)|x| + b(t)$，则对 $|x(t)|$ 套用 {{积分型 Gronwall 不等式||排除有限时间爆破工具}} 即可阻止解在有限时间逃逸到无穷，证得全局存在。",
+            "对 $T$-周期标量方程 $x'=f(t,x)$（2022 P6），若存在有界正半轨，则由解的唯一性知 Poincaré 映射 $P(x_0)=x(T;x_0)$ {{严格单调递增||一维Poincare映射性质}}，迭代序列单调有界收敛到不动点即得周期解。"
+          ],
+          "takeaway": "局部 Lipschitz 只能保局部唯一，不能排除如 $x'=x^2$ 在有限时间爆破；全局存在必须结合线性增长或径向无界能量泛函。"
+        },
+        {
+          "id": "b2",
+          "badge": "线性系与矩阵指数",
+          "title": "Liouville 公式、BCH 与 Lie–Trotter 乘积",
+          "lines": [
+            "线性系统 $X'=A(t)X$ 的基本解行列式 $W(t)=\\det\\Phi(t)$ 满足 Liouville 方程 {{$W'(t) = \\operatorname{tr}A(t)\\,W(t)$||朗斯基行列式微分方程}}。",
+            "对矩阵 $X,Y$，当交换子 $[X,Y]$ 与 $X,Y$ 均对易时，Baker–Campbell–Hausdorff 公式闭合为精确恒等式 {{$e^X e^Y = e^{X + Y + \\frac{1}{2}[X,Y] }$||中心对易BCH公式}}。",
+            "对一般非对易矩阵 $A,B$，Lie–Trotter 乘积公式给出 {{$e^{A+B} = \\lim_{n\\to\\infty}\\left(e^{A/n} e^{B/n}\\right)^n$||Lie-Trotter极限式}}。"
+          ],
+          "takeaway": "常系数系统 $e^{(A+B)t} = e^{At}e^{Bt}$ 仅在 $[A,B]=0$ 时成立；非对易情形必须借助 BCH 展开或 Lie–Trotter 拆分。"
+        },
+        {
+          "id": "b3",
+          "badge": "相平面与稳定性",
+          "title": "保守首次积分、Lyapunov 函数与排闭轨判据",
+          "lines": [
+            "无阻尼 Duffing 振子 $x'' + x + x^3 = 0$（2020 P5）的一阶系统具有守恒首次积分 {{$E(x,y) = \\frac{1}{2}y^2 + \\frac{1}{2}x^2 + \\frac{1}{4}x^4$||Duffing总能量}}，其正能级曲线均为紧致光滑闭轨且不含奇点。",
+            "判断平衡点渐近稳定性时，Lyapunov 直接法要求正定函数 $V$ 沿轨线的轨道导数满足 {{$\\dot{V}(x) = \\nabla V(x)\\cdot F(x) < 0$（$x\\ne 0$）||严格渐近稳定条件}}。",
+            "在单连通平面区域 $D$ 中，若存在 $C^1$ 函数 $B(x,y)$ 使 {{$\\operatorname{div}(BF)$ 严格不变号||Bendixson-Dulac判据}}，则 $D$ 内不存在完全落于其中的周期轨。",
+            "反之若想在二维平面证明极限环存在，可构造不含平衡点的环形正不变集并调用 {{Poincaré–Bendixson 定理||平面存在周期轨定理}}。"
+          ],
+          "takeaway": "二维非双曲中心点不能靠线性特征值判断非线性稳定性，首次积分与 Lyapunov 函数是最可靠的决定性工具。"
+        }
+      ]
+    },
+    {
+      "id": "ana-cloze-06",
+      "weightGroupId": "complex-ode",
+      "weightBadge": "边值专题 · 约 8%",
+      "isCore": false,
+      "title": "Sturm 比较定理与自伴边值 Green 函数",
+      "summary": "掌握二阶自伴 Sturm–Liouville 算子正交谱结构、Sturm 振荡比较 Wronskian 证法及 Green 函数跳跃构造。",
+      "relatedProblemId": "ana-p-9",
+      "relatedCardId": "kc-ch5-3",
+      "textbookRef": {
+        "bookTitle": "Teschl《常微分方程与动力系统》",
+        "topic": "Ch.5 Boundary Value Problems & Sturm–Liouville Oscillation",
+        "pdfUrl": "materials/textbooks/teschl-ode-dynamical-systems.pdf",
+        "docFile": "teschl-ode-dynamical-systems.pdf",
+        "pageNum": 152,
+        "endPageNum": 184,
+        "totalPages": 364
+      },
+      "blocks": [
+        {
+          "id": "b1",
+          "badge": "自伴谱结构",
+          "title": "Sturm–Liouville 正规形式与特征函数正交性",
+          "lines": [
+            "正则 Sturm–Liouville 特征值问题写作 {{$-(p(x)u')' + q(x)u = \\lambda w(x)u$||自伴正规方程}}，其中 $p, w > 0$。",
+            "在分离自伴边值条件下，对应不同特征值 $\\lambda_m \\ne \\lambda_n$ 的特征函数满足带权正交关系 {{$\\int_a^b w(x) u_m(x) \\overline{u_n(x)}\\,\\mathrm{d}x = 0$||带权正交关系}}。",
+            "正则边值问题的所有特征值全为实数、按单重递增趋于 $+\\infty$，且第 $n$ 个特征函数 $u_n$ 在开区间 $(a,b)$ 内恰有 {{$n - 1$ 个单零点||特征函数零点个数}}（按 $\\lambda_1 < \\lambda_2 < \\cdots$ 编号）。"
+          ],
+          "takeaway": "将一般二阶方程乘积分因子化为自伴形式后，对称性自动保证特征值为实数且不同特征空间按权 $w$ 正交。"
+        },
+        {
+          "id": "b2",
+          "badge": "振荡与比较",
+          "title": "Wronskian 恒等式与 Sturm 零点比较定理",
+          "lines": [
+            "设 $u'' + q_1(x)u = 0$ 与 $v'' + q_2(x)v = 0$，直接求导得 Wronskian 微分恒等式 {{$(u'v - uv')' = (q_2 - q_1)uv$||Sturm比较核心恒等式}}。",
+            "若在 $[x_1, x_2]$ 上 $q_2(x) \\ge q_1(x)$ 且不恒等，$x_1, x_2$ 为 $u$ 的相邻零点，则由上式积分导出矛盾，证明 {{$v$ 在 $(x_1, x_2)$ 内至少有一个零点||Sturm比较结论}}。",
+            "取 $q_1 = q_2$ 立刻推出同一方程任意两个线性无关解的零点在区间内 {{严格交替分离||Sturm分离定理}}。"
+          ],
+          "takeaway": "常系数方程 $v'' + m v = 0$ 的相邻零点间距恒为 $\\frac{\\pi}{\\sqrt{m} }$，是套用 Sturm 比较给出精确零点上下界的最快参考尺。"
+        },
+        {
+          "id": "b3",
+          "badge": "Green 函数与变分",
+          "title": "边值 Green 函数跳跃条件与 Rayleigh 商",
+          "lines": [
+            "若 $0$ 不是正则 Sturm–Liouville 算子 $L = -\\frac{\\mathrm{d}}{\\mathrm{d}x}(p\\frac{\\mathrm{d}}{\\mathrm{d}x}) + q$ 的特征值，则非齐次边值解 $u(x) = \\int_a^b G(x,s)f(s)\\,\\mathrm{d}s$ 的核 $G(x,s)$ 满足对称性 {{$G(x,s) = G(s,x)$||自伴Green对称性}}。",
+            "在对角线 $x = s$ 处，$G(x,s)$ 保持连续，而其关于 $x$ 的一阶导数存在精确跳跃 {{$\\partial_x G(s^+, s) - \\partial_x G(s^-, s) = -\\frac{1}{p(s)}$||导数跳跃条件}}。",
+            "由分部积分得基频特征值的变分表征为 Rayleigh 商下确界 {{$\\lambda_1 = \\inf_{u\\in H_0^1\\setminus\\{0\\} } \\frac{\\int_a^b (p|u'|^2 + q|u|^2)\\,\\mathrm{d}x}{\\int_a^b w|u|^2\\,\\mathrm{d}x}$||Rayleigh商变分式}}。"
+          ],
+          "takeaway": "验算所求 Green 函数的最快方法：检查两端的边值条件、$x=s$ 连续性，以及导数跳值恰好等于 $-1/p(s)$。"
+        }
+      ]
+    },
+    {
+      "id": "ana-cloze-07",
+      "weightGroupId": "pde-sobolev",
+      "weightBadge": "经典 PDE 核心 · 约 13%",
+      "isCore": true,
+      "title": "调和、热、波基本解、极大值原理与能量唯一性",
+      "summary": "贯通三类经典线性方程的基本解、极值原理、周期热核短时估计与波动方程有限传播速度能量唯一性。",
+      "relatedProblemId": "ana-p-11",
+      "relatedCardId": "kc-ch6-2",
+      "textbookRef": {
+        "bookTitle": "UC Davis Hunter《PDE Notes》",
+        "topic": "Ch.5.1 Heat Equation & Ch.7 Wave Energy Estimates",
+        "pdfUrl": "materials/uni-notes/uc-davis-hunter-pde-notes.pdf",
+        "docFile": "uc-davis-hunter-pde-notes.pdf",
+        "pageNum": 133,
+        "endPageNum": 143,
+        "totalPages": 242
+      },
+      "blocks": [
+        {
+          "id": "b1",
+          "badge": "调和与极值原理",
+          "title": "Laplace 基本解、均值定理与 Harnack 不等式",
+          "lines": [
+            "在 $\\mathbb{R}^n$ 上 $-\\Delta \\Phi = \\delta_0$ 的基本解按维数分段：$n=2$ 为 {{$-\\frac{1}{2\\pi}\\ln|x|$||二维Laplace基本解}}，$n\\ge 3$ 为 {{$\\frac{1}{n(n-2)\\alpha(n)}|x|^{2-n}$||高维Laplace基本解}}。",
+            "连通开集 $\\Omega$ 上的调和函数满足强极大值原理：若 $u$ 在内部某点 $x_0\\in\\Omega$ 达到最大值，则 {{$u$ 在 $\\Omega$ 内恒为常数||强极大值原理结论}}。",
+            "对非负调和函数 $u \\ge 0$，由球面均值定理推得 Harnack 不等式：在任意紧子集 $K \\Subset \\Omega$ 上存在仅依赖几何的常数 $C$ 使 {{$\\sup_K u \\le C \\inf_K u$||Harnack比较式}}。"
+          ],
+          "takeaway": "调和基本解在 $n=2$ 与 $n\\ge 3$ 的不同无穷远行为直接决定了二维无界外域的容量退化与 Liouville 定理边界条件。"
+        },
+        {
+          "id": "b2",
+          "badge": "热核与扩散",
+          "title": "热方程基本解、抛物极值与周期热核短时估计",
+          "lines": [
+            "自由热方程 $u_t - \\Delta u = 0$ 在 $\\mathbb{R}^n\\times(0,\\infty)$ 的基本解为 {{$\\Phi(x,t) = (4\\pi t)^{-n/2} e^{-|x|^2/(4t)}$||n维热核公式}}，其 $L^1$ 质量恒为 $1$ 且导致无穷速光滑化。",
+            "有界域抛物柱体 $\\Omega_T = \\Omega\\times(0,T]$ 上热方程解的最大值与最小值均在 {{抛物边界 $\\Gamma_T = (\\bar\\Omega\\times\\{0\\}) \\cup (\\partial\\Omega\\times[0,T])$||抛物边界组成}} 上取到，而不含顶面 $\\Omega\\times\\{T\\}$。",
+            "2026 半决赛第 5 题研究圆周 $\\mathbb{T}=\\mathbb{R}/\\mathbb{Z}$ 周期热核 $p_t(x) = \\sum_{k\\in\\mathbb{Z} } e^{-4\\pi^2 k^2 t}e^{2\\pi ikx}$ 时，利用 {{Poisson 求和公式||谱和转高斯和桥梁}} 改写为 $\\sum_{n\\in\\mathbb{Z} } (4\\pi t)^{-1/2}e^{-(x+n)^2/(4t)}$，立得短时高斯双边估计。",
+            "在全空间 $\\mathbb{R}^n$ 上热方程初值问题唯一性需要补充 {{Tychonoff 增长条件 $|u(x,t)| \\le A e^{a|x|^2}$||排除非零零初值解的条件}}。"
+          ],
+          "takeaway": "谱级数适合分析大时间 $t \\to \\infty$ 指数衰减，Poisson 求和后的高斯叠加适合分析短时间 $t \\to 0^+$ 局部奇异行为。"
+        },
+        {
+          "id": "b3",
+          "badge": "波动与有限速",
+          "title": "d'Alembert 公式、守恒能量与依赖锥唯一性",
+          "lines": [
+            "一维波动方程 $u_{tt} - c^2 u_{xx} = 0$ 配初值 $u(x,0)=g(x),\\, u_t(x,0)=h(x)$ 的 d'Alembert 显式解为 {{$u(x,t) = \\frac{1}{2}(g(x+ct)+g(x-ct)) + \\frac{1}{2c}\\int_{x-ct}^{x+ct} h(s)\\,\\mathrm{d}s$||dAlembert公式}}。",
+            "在局部特征截锥 $B(x_0, R-ct)$ 上定义局部能量 $e(t) = \\frac{1}{2}\\int_{B(x_0, R-ct)} (u_t^2 + c^2|\\nabla u|^2)\\,\\mathrm{d}x$，求导并用散度定理与 Cauchy–Schwarz 得 {{$e'(t) \\le 0$||局部能量单调不增}}。",
+            "因此若初值 $g, h$ 在依赖球 $B(x_0, c t_0)$ 上全为零，则 $e(t) \\equiv 0$，立即证明波的传播速度不超过 $c$ 且初值问题解唯一，无需任何 {{无穷远衰减假设||波动方程相对热方程的优势}}。"
+          ],
+          "takeaway": "波动方程的有限传播速度使局部能量在收缩特征锥内单调不增，从而天然屏蔽了热方程那种需要 Tychonoff 增长约束的无穷远反例。"
+        }
+      ]
+    },
+    {
+      "id": "ana-cloze-08",
+      "weightGroupId": "pde-sobolev",
+      "weightBadge": "现代 PDE 进阶 · 约 11%",
+      "isCore": false,
+      "title": "Sobolev 与 Hardy 嵌入、Caccioppoli 截断与 Lax-Milgram 弱解",
+      "summary": "演练 Sobolev 分段嵌入、2025 P2 高维 Hardy 最优常数、Caccioppoli 局部梯度截断与 Lax–Milgram 椭圆弱解流程。",
+      "relatedProblemId": "ana-p-12",
+      "relatedCardId": "kc-ch6-3",
+      "textbookRef": {
+        "bookTitle": "UC Davis Hunter《PDE Notes》",
+        "topic": "Ch.3.5–4.7 Sobolev Spaces, Rellich & Lax–Milgram",
+        "pdfUrl": "materials/uni-notes/uc-davis-hunter-pde-notes.pdf",
+        "docFile": "uc-davis-hunter-pde-notes.pdf",
+        "pageNum": 64,
+        "endPageNum": 111,
+        "totalPages": 242
+      },
+      "blocks": [
+        {
+          "id": "b1",
+          "badge": "嵌入与紧性",
+          "title": "Sobolev 临界指标、Morrey 与 Rellich 紧嵌入",
+          "lines": [
+            "当 $1 \\le p < n$ 时，由尺度缩放不变性唯一确定 Sobolev 共轭指标为 {{$p^* = \\frac{np}{n-p}$||Sobolev临界指标}}，成立连续嵌入 $W^{1,p}(\\mathbb{R}^n) \\hookrightarrow L^{p^*}(\\mathbb{R}^n)$。",
+            "在临界维数 $p = n \\ge 2$ 时，$W^{1,n}(B_{1/e})$ 不嵌入 $L^\\infty$，经典无界反例为 {{$u(x) = \\ln\\ln\\frac{1}{|x|}$||临界p=n无界反例}}。",
+            "当 $p > n$ 时，Morrey 不等式给出连续嵌入 {{$W^{1,p}(\\mathbb{R}^n) \\hookrightarrow C^{0,\\,1-n/p}(\\mathbb{R}^n)$||Morrey Holder指数}}。",
+            "在有界 $C^1$ 区域 $\\Omega$ 上且 $1 \\le p < n$，Rellich–Kondrachov 定理保证 $W^{1,p}(\\Omega) \\hookrightarrow L^q(\\Omega)$ 紧嵌入的条件是 {{严格次临界 $1 \\le q < p^*$||紧嵌入严格不等式}}。"
+          ],
+          "takeaway": "牢记三档分水岭：$p < n$ 看 $p^*$ 且次临界才紧，$p = n$ 进全部有限 $L^q$ 但不进 $L^\\infty$，$p > n$ 直接进 Hölder 连续。"
+        },
+        {
+          "id": "b2",
+          "badge": "Hardy 与截断",
+          "title": "高维 Hardy 最优常数与 Caccioppoli 估计",
+          "lines": [
+            "对 $n \\ge 3$ 与 $u \\in C_c^\\infty(\\mathbb{R}^n)$，展开非负积分 {{$\\int_{\\mathbb{R}^n}\\left|\\nabla u + \\frac{n-2}{2}\\frac{x}{|x|^2}u\\right|^2\\,\\mathrm{d}x \\ge 0$||Hardy平方展开式}} 并对交叉项用散度 $\\operatorname{div}(x/|x|^2) = \\frac{n-2}{|x|^2}$ 分部积分。",
+            "整理后立得 2025 半决赛第 2 题核心结论：$\\int_{\\mathbb{R}^n}\\frac{|u|^2}{|x|^2}\\,\\mathrm{d}x \\le C_n \\int_{\\mathbb{R}^n}|\\nabla u|^2\\,\\mathrm{d}x$，其中最优常数为 {{$C_n = \\frac{4}{(n-2)^2}$||2025 P2最优常数}}。",
+            "在椭圆 Caccioppoli 截断估计中，为将右侧梯度项回收到左侧，测试函数必须选为 {{$\\varphi = \\eta^2 u$||带平方截断的测试函数}}，再配合带 $\\varepsilon$ 的 Young 不等式推出 $\\int_{B_R}|\\nabla u|^2 \\le \\frac{C}{R^2}\\int_{B_{2R}\\setminus B_R}|u|^2$。"
+          ],
+          "takeaway": "Hardy 不等式的最优常数不能在 $\\dot{H}^1$ 中由非零函数达到，但可用径向截断列 $|x|^{-(n-2)/2+\\varepsilon}$ 无限逼近。"
+        },
+        {
+          "id": "b3",
+          "badge": "变分弱解",
+          "title": "Poincaré 不等式与 Lax–Milgram 存在唯一性",
+          "lines": [
+            "在有界区域 $\\Omega$ 上，Poincaré 不等式给出 $\\|u\\|_{L^2(\\Omega)} \\le C_\\Omega \\|\\nabla u\\|_{L^2(\\Omega)}$（$u\\in H_0^1(\\Omega)$），使 $\\|\\nabla u\\|_{L^2}$ 与 {{标准 $H^1$ 范数等价||Poincare直接推论}}。",
+            "应用 Lax–Milgram 定理求解双线性弱方程 $B[u,v] = \\langle f,v\\rangle$ 时，除验证 $B$ 有界性 $|B[u,v]| \\le M\\|u\\|\\|v\\|$ 外，必须验证矫顽性条件 {{$B[u,u] \\ge \\beta \\|u\\|_H^2$（$\\beta > 0$）||Lax-Milgram矫顽性}}。",
+            "与 Riesz 表示定理不同，Lax–Milgram 并不要求双线性形式 $B[u,v]$ 满足 {{对称性||相对Riesz的放宽条件}}，因此可直接处理含一阶漂移项 $b\\cdot\\nabla u$ 的非对称椭圆方程。"
+          ],
+          "takeaway": "若椭圆算子低阶项 $c(x)u$ 系数不够正导致直接矫顽性失效，可在方程两端加 $\\mu u$ 化为矫顽算子求紧逆，再用 Fredholm 二择一收尾。"
+        }
+      ]
+    }
+  ]
+}

@@ -31,70 +31,70 @@
 <path d="M 633.1 866.0 L 671.1 866.0 L 671.1 908.0 L 709.1 908.0" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.52"/>
 <rect x="42.0" y="476.0" width="290.0" height="60" fill="#1B365D" stroke="#0F172A" stroke-width="1.2"/>
 <text x="187.0" y="512.0" text-anchor="middle" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="15.5" font-weight="700" fill="#FFFDF9">丘赛 · 分析与微分方程</text>
-<rect x="408.0" y="127.0" width="204.8" height="38" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.65"/>
-<text x="424.0" y="151.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#1E40AF">1. 测度论与 Lebesgue 积分</text>
-<rect x="709.1" y="88.0" width="297.2" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="408.0" y="127.0" width="204.8" height="38" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="1. 测度论与 Lebesgue 积分"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="1. 测度论与 Lebesgue 积分" x="424.0" y="151.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#1E40AF">1. 测度论与 Lebesgue 积分</text>
+<rect x="709.1" y="88.0" width="297.2" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="外测度、Carathéodory 扩张与可测函数逼近"/>
 <rect x="709.1" y="88.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="723.1" y="108.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">外测度、Carathéodory 扩张与可测函数逼近</text>
-<rect x="709.1" y="130.0" width="282.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="外测度、Carathéodory 扩张与可测函数逼近" x="723.1" y="108.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">外测度、Carathéodory 扩张与可测函数逼近</text>
+<rect x="709.1" y="130.0" width="282.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-2" data-node-label="单调收敛 MCT、Fatou 引理与控制收敛 DCT"/>
 <rect x="709.1" y="130.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="723.1" y="150.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">单调收敛 MCT、Fatou 引理与控制收敛 DCT</text>
-<rect x="709.1" y="172.0" width="326.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-2" data-node-label="单调收敛 MCT、Fatou 引理与控制收敛 DCT" x="723.1" y="150.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">单调收敛 MCT、Fatou 引理与控制收敛 DCT</text>
+<rect x="709.1" y="172.0" width="326.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-3" data-node-label="Fubini-Tonelli 定理、Radon-Nikodym 与 L^p 空间"/>
 <rect x="709.1" y="172.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="723.1" y="192.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Fubini-Tonelli 定理、Radon-Nikodym 与 L^p 空间</text>
-<rect x="408.0" y="271.0" width="163.9" height="38" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.65"/>
-<text x="424.0" y="295.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#0F766E">2. 泛函分析与谱理论</text>
-<rect x="709.1" y="232.0" width="318.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-3" data-node-label="Fubini-Tonelli 定理、Radon-Nikodym 与 L^p 空间" x="723.1" y="192.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Fubini-Tonelli 定理、Radon-Nikodym 与 L^p 空间</text>
+<rect x="408.0" y="271.0" width="163.9" height="38" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-1" data-node-label="2. 泛函分析与谱理论"/>
+<text class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-1" data-node-label="2. 泛函分析与谱理论" x="424.0" y="295.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#0F766E">2. 泛函分析与谱理论</text>
+<rect x="709.1" y="232.0" width="318.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-1" data-node-label="Hahn-Banach、一致有界性、开映射与闭图像定理"/>
 <rect x="709.1" y="232.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="723.1" y="252.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Hahn-Banach、一致有界性、开映射与闭图像定理</text>
-<rect x="709.1" y="274.0" width="287.1" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-1" data-node-label="Hahn-Banach、一致有界性、开映射与闭图像定理" x="723.1" y="252.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Hahn-Banach、一致有界性、开映射与闭图像定理</text>
+<rect x="709.1" y="274.0" width="287.1" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-2" data-node-label="Hilbert 空间正交投影、Riesz 表示与弱紧性"/>
 <rect x="709.1" y="274.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="723.1" y="294.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Hilbert 空间正交投影、Riesz 表示与弱紧性</text>
-<rect x="709.1" y="316.0" width="359.0" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-2" data-node-label="Hilbert 空间正交投影、Riesz 表示与弱紧性" x="723.1" y="294.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Hilbert 空间正交投影、Riesz 表示与弱紧性</text>
+<rect x="709.1" y="316.0" width="359.0" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-3" data-node-label="紧自伴算子 Hilbert-Schmidt 谱分解与 Fredholm 二择一"/>
 <rect x="709.1" y="316.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="723.1" y="336.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">紧自伴算子 Hilbert-Schmidt 谱分解与 Fredholm 二择一</text>
-<rect x="408.0" y="415.0" width="192.0" height="38" fill="#FFFBEB" stroke="#B45309" stroke-width="1.65"/>
-<text x="424.0" y="439.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#B45309">3. 傅里叶分析与调和逼近</text>
-<rect x="709.1" y="376.0" width="348.9" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-3" data-node-label="紧自伴算子 Hilbert-Schmidt 谱分解与 Fredholm 二择一" x="723.1" y="336.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">紧自伴算子 Hilbert-Schmidt 谱分解与 Fredholm 二择一</text>
+<rect x="408.0" y="415.0" width="192.0" height="38" fill="#FFFBEB" stroke="#B45309" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="3. 傅里叶分析与调和逼近"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="3. 傅里叶分析与调和逼近" x="424.0" y="439.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#B45309">3. 傅里叶分析与调和逼近</text>
+<rect x="709.1" y="376.0" width="348.9" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="傅里叶级数 Fejér 核、Dirichlet 核与 Parseval 等式"/>
 <rect x="709.1" y="376.0" width="3.5" height="32" fill="#B45309"/>
-<text x="723.1" y="396.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">傅里叶级数 Fejér 核、Dirichlet 核与 Parseval 等式</text>
-<rect x="709.1" y="418.0" width="350.5" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="傅里叶级数 Fejér 核、Dirichlet 核与 Parseval 等式" x="723.1" y="396.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">傅里叶级数 Fejér 核、Dirichlet 核与 Parseval 等式</text>
+<rect x="709.1" y="418.0" width="350.5" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-2" data-node-label="Schwartz 空间、Plancherel 定理与 Poisson 求和公式"/>
 <rect x="709.1" y="418.0" width="3.5" height="32" fill="#B45309"/>
-<text x="723.1" y="438.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Schwartz 空间、Plancherel 定理与 Poisson 求和公式</text>
-<rect x="709.1" y="460.0" width="329.1" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-2" data-node-label="Schwartz 空间、Plancherel 定理与 Poisson 求和公式" x="723.1" y="438.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Schwartz 空间、Plancherel 定理与 Poisson 求和公式</text>
+<rect x="709.1" y="460.0" width="329.1" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-3" data-node-label="Hardy-Littlewood 极大函数与 Lebesgue 微分定理"/>
 <rect x="709.1" y="460.0" width="3.5" height="32" fill="#B45309"/>
-<text x="723.1" y="480.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Hardy-Littlewood 极大函数与 Lebesgue 微分定理</text>
-<rect x="408.0" y="559.0" width="163.9" height="38" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.65"/>
-<text x="424.0" y="583.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#6D28D9">4. 复分析与共形映射</text>
-<rect x="709.1" y="520.0" width="338.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-3" data-node-label="Hardy-Littlewood 极大函数与 Lebesgue 微分定理" x="723.1" y="480.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Hardy-Littlewood 极大函数与 Lebesgue 微分定理</text>
+<rect x="408.0" y="559.0" width="163.9" height="38" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="4. 复分析与共形映射"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="4. 复分析与共形映射" x="424.0" y="583.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#6D28D9">4. 复分析与共形映射</text>
+<rect x="709.1" y="520.0" width="338.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Cauchy 积分定理、Morera、Liouville 与最大模原理"/>
 <rect x="709.1" y="520.0" width="3.5" height="32" fill="#6D28D9"/>
-<text x="723.1" y="540.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Cauchy 积分定理、Morera、Liouville 与最大模原理</text>
-<rect x="709.1" y="562.0" width="338.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Cauchy 积分定理、Morera、Liouville 与最大模原理" x="723.1" y="540.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Cauchy 积分定理、Morera、Liouville 与最大模原理</text>
+<rect x="709.1" y="562.0" width="338.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="Laurent 级数、留数计算、辐角原理与 Rouché 定理"/>
 <rect x="709.1" y="562.0" width="3.5" height="32" fill="#6D28D9"/>
-<text x="723.1" y="582.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Laurent 级数、留数计算、辐角原理与 Rouché 定理</text>
-<rect x="709.1" y="604.0" width="345.8" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="Laurent 级数、留数计算、辐角原理与 Rouché 定理" x="723.1" y="582.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Laurent 级数、留数计算、辐角原理与 Rouché 定理</text>
+<rect x="709.1" y="604.0" width="345.8" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Schwarz 引理、Riemann 映射定理与调和函数解析延拓"/>
 <rect x="709.1" y="604.0" width="3.5" height="32" fill="#6D28D9"/>
-<text x="723.1" y="624.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Schwarz 引理、Riemann 映射定理与调和函数解析延拓</text>
-<rect x="408.0" y="703.0" width="192.0" height="38" fill="#FFF1F2" stroke="#BE123C" stroke-width="1.65"/>
-<text x="424.0" y="727.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#BE123C">5. 常微分方程与动力系统</text>
-<rect x="709.1" y="664.0" width="344.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Schwarz 引理、Riemann 映射定理与调和函数解析延拓" x="723.1" y="624.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Schwarz 引理、Riemann 映射定理与调和函数解析延拓</text>
+<rect x="408.0" y="703.0" width="192.0" height="38" fill="#FFF1F2" stroke="#BE123C" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="5. 常微分方程与动力系统"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="5. 常微分方程与动力系统" x="424.0" y="727.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#BE123C">5. 常微分方程与动力系统</text>
+<rect x="709.1" y="664.0" width="344.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="Picard-Lindelöf 局部存在唯一性与 Gronwall 不等式"/>
 <rect x="709.1" y="664.0" width="3.5" height="32" fill="#BE123C"/>
-<text x="723.1" y="684.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Picard-Lindelöf 局部存在唯一性与 Gronwall 不等式</text>
-<rect x="709.1" y="706.0" width="344.5" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="Picard-Lindelöf 局部存在唯一性与 Gronwall 不等式" x="723.1" y="684.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Picard-Lindelöf 局部存在唯一性与 Gronwall 不等式</text>
+<rect x="709.1" y="706.0" width="344.5" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-2" data-node-label="线性系统基本矩阵、Floquet 理论与 Lyapunov 稳定性"/>
 <rect x="709.1" y="706.0" width="3.5" height="32" fill="#BE123C"/>
-<text x="723.1" y="726.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">线性系统基本矩阵、Floquet 理论与 Lyapunov 稳定性</text>
-<rect x="709.1" y="748.0" width="362.1" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-2" data-node-label="线性系统基本矩阵、Floquet 理论与 Lyapunov 稳定性" x="723.1" y="726.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">线性系统基本矩阵、Floquet 理论与 Lyapunov 稳定性</text>
+<rect x="709.1" y="748.0" width="362.1" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-3" data-node-label="Poincaré-Bendixson 定理与 Sturm-Liouville 边值问题"/>
 <rect x="709.1" y="748.0" width="3.5" height="32" fill="#BE123C"/>
-<text x="723.1" y="768.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Poincaré-Bendixson 定理与 Sturm-Liouville 边值问题</text>
-<rect x="408.0" y="847.0" width="225.1" height="38" fill="#F0F9FF" stroke="#0369A1" stroke-width="1.65"/>
-<text x="424.0" y="871.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#0369A1">6. 偏微分方程与 Sobolev 空间</text>
-<rect x="709.1" y="808.0" width="329.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-3" data-node-label="Poincaré-Bendixson 定理与 Sturm-Liouville 边值问题" x="723.1" y="768.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Poincaré-Bendixson 定理与 Sturm-Liouville 边值问题</text>
+<rect x="408.0" y="847.0" width="225.1" height="38" fill="#F0F9FF" stroke="#0369A1" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="6. 偏微分方程与 Sobolev 空间"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="6. 偏微分方程与 Sobolev 空间" x="424.0" y="871.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#0369A1">6. 偏微分方程与 Sobolev 空间</text>
+<rect x="709.1" y="808.0" width="329.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="调和函数均值性、极大值原理、能量法与热核基本解"/>
 <rect x="709.1" y="808.0" width="3.5" height="32" fill="#0369A1"/>
-<text x="723.1" y="828.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">调和函数均值性、极大值原理、能量法与热核基本解</text>
-<rect x="709.1" y="850.0" width="353.2" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="调和函数均值性、极大值原理、能量法与热核基本解" x="723.1" y="828.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">调和函数均值性、极大值原理、能量法与热核基本解</text>
+<rect x="709.1" y="850.0" width="353.2" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="波动方程 d&#x27;Alembert / Kirchhoff 公式与有限传播速度"/>
 <rect x="709.1" y="850.0" width="3.5" height="32" fill="#0369A1"/>
-<text x="723.1" y="870.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">波动方程 d'Alembert / Kirchhoff 公式与有限传播速度</text>
-<rect x="709.1" y="892.0" width="362.9" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="波动方程 d&#x27;Alembert / Kirchhoff 公式与有限传播速度" x="723.1" y="870.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">波动方程 d'Alembert / Kirchhoff 公式与有限传播速度</text>
+<rect x="709.1" y="892.0" width="362.9" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="广义函数、Sobolev 嵌入定理、Rellich 紧性与椭圆正则性"/>
 <rect x="709.1" y="892.0" width="3.5" height="32" fill="#0369A1"/>
-<text x="723.1" y="912.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">广义函数、Sobolev 嵌入定理、Rellich 紧性与椭圆正则性</text>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="广义函数、Sobolev 嵌入定理、Rellich 紧性与椭圆正则性" x="723.1" y="912.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">广义函数、Sobolev 嵌入定理、Rellich 紧性与椭圆正则性</text>
 </svg>

@@ -19,37 +19,37 @@
 <path d="M 611.2 434.0 L 649.2 434.0 L 649.2 476.0 L 687.2 476.0" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.52"/>
 <rect x="42.0" y="260.0" width="290.0" height="60" fill="#1B365D" stroke="#0F172A" stroke-width="1.2"/>
 <text x="187.0" y="296.0" text-anchor="middle" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="15.5" font-weight="700" fill="#FFFDF9">Module 6 · 偏微分方程</text>
-<rect x="408.0" y="127.0" width="146.7" height="38" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.65"/>
-<text x="424.0" y="151.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#1E40AF">三大经典线性 PDE</text>
-<rect x="687.2" y="88.0" width="364.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="408.0" y="127.0" width="146.7" height="38" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="三大经典线性 PDE"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="三大经典线性 PDE" x="424.0" y="151.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#1E40AF">三大经典线性 PDE</text>
+<rect x="687.2" y="88.0" width="364.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="Laplace 方程基本解、平均值性质、Harnack 与 Liouville"/>
 <rect x="687.2" y="88.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="701.2" y="108.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Laplace 方程基本解、平均值性质、Harnack 与 Liouville</text>
-<rect x="687.2" y="130.0" width="355.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="Laplace 方程基本解、平均值性质、Harnack 与 Liouville" x="701.2" y="108.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Laplace 方程基本解、平均值性质、Harnack 与 Liouville</text>
+<rect x="687.2" y="130.0" width="355.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="热方程高斯热核、极大值原理、能量唯一性与无穷速传播"/>
 <rect x="687.2" y="130.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="701.2" y="150.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">热方程高斯热核、极大值原理、能量唯一性与无穷速传播</text>
-<rect x="687.2" y="172.0" width="394.9" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="热方程高斯热核、极大值原理、能量唯一性与无穷速传播" x="701.2" y="150.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">热方程高斯热核、极大值原理、能量唯一性与无穷速传播</text>
+<rect x="687.2" y="172.0" width="394.9" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="波动方程 d&#x27;Alembert / Kirchhoff 公式、能量守恒与 Huygens"/>
 <rect x="687.2" y="172.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="701.2" y="192.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">波动方程 d'Alembert / Kirchhoff 公式、能量守恒与 Huygens</text>
-<rect x="408.0" y="271.0" width="160.7" height="38" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.65"/>
-<text x="424.0" y="295.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#0F766E">一阶方程与广义函数</text>
-<rect x="687.2" y="232.0" width="332.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="波动方程 d&#x27;Alembert / Kirchhoff 公式、能量守恒与 Huygens" x="701.2" y="192.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">波动方程 d'Alembert / Kirchhoff 公式、能量守恒与 Huygens</text>
+<rect x="408.0" y="271.0" width="160.7" height="38" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="一阶方程与广义函数"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="一阶方程与广义函数" x="424.0" y="295.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#0F766E">一阶方程与广义函数</text>
+<rect x="687.2" y="232.0" width="332.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="特征线法解拟线性方程、Burgers 激波形成与熵条件"/>
 <rect x="687.2" y="232.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="701.2" y="252.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">特征线法解拟线性方程、Burgers 激波形成与熵条件</text>
-<rect x="687.2" y="274.0" width="291.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="特征线法解拟线性方程、Burgers 激波形成与熵条件" x="701.2" y="252.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">特征线法解拟线性方程、Burgers 激波形成与熵条件</text>
+<rect x="687.2" y="274.0" width="291.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="缓增广义函数 S&#x27;(R^d)、弱导数与基本解卷积"/>
 <rect x="687.2" y="274.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="701.2" y="294.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">缓增广义函数 S'(R^d)、弱导数与基本解卷积</text>
-<rect x="687.2" y="316.0" width="279.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="缓增广义函数 S&#x27;(R^d)、弱导数与基本解卷积" x="701.2" y="294.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">缓增广义函数 S'(R^d)、弱导数与基本解卷积</text>
+<rect x="687.2" y="316.0" width="279.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="傅里叶变换法解常系数椭圆/抛物/双曲方程"/>
 <rect x="687.2" y="316.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="701.2" y="336.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">傅里叶变换法解常系数椭圆/抛物/双曲方程</text>
-<rect x="408.0" y="415.0" width="203.2" height="38" fill="#FFFBEB" stroke="#B45309" stroke-width="1.65"/>
-<text x="424.0" y="439.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#B45309">Sobolev 空间与椭圆正则性</text>
-<rect x="687.2" y="376.0" width="352.0" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="傅里叶变换法解常系数椭圆/抛物/双曲方程" x="701.2" y="336.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">傅里叶变换法解常系数椭圆/抛物/双曲方程</text>
+<rect x="408.0" y="415.0" width="203.2" height="38" fill="#FFFBEB" stroke="#B45309" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="Sobolev 空间与椭圆正则性"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="Sobolev 空间与椭圆正则性" x="424.0" y="439.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#B45309">Sobolev 空间与椭圆正则性</text>
+<rect x="687.2" y="376.0" width="352.0" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="Gagliardo-Nirenberg-Sobolev 嵌入与 Morrey 不等式"/>
 <rect x="687.2" y="376.0" width="3.5" height="32" fill="#B45309"/>
-<text x="701.2" y="396.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18" data-latex="Sobolev 临界共轭指数 $p^*=\frac{np}{n-p}$">Gagliardo-Nirenberg-Sobolev 嵌入与 Morrey 不等式</text>
-<rect x="687.2" y="418.0" width="364.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="Gagliardo-Nirenberg-Sobolev 嵌入与 Morrey 不等式" x="701.2" y="396.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18" data-latex="Sobolev 临界共轭指数 $p^*=\frac{np}{n-p}$">Gagliardo-Nirenberg-Sobolev 嵌入与 Morrey 不等式</text>
+<rect x="687.2" y="418.0" width="364.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="Poincaré 不等式、Rellich-Kondrachov 紧嵌入与迹定理"/>
 <rect x="687.2" y="418.0" width="3.5" height="32" fill="#B45309"/>
-<text x="701.2" y="438.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Poincaré 不等式、Rellich-Kondrachov 紧嵌入与迹定理</text>
-<rect x="687.2" y="460.0" width="324.1" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="Poincaré 不等式、Rellich-Kondrachov 紧嵌入与迹定理" x="701.2" y="438.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Poincaré 不等式、Rellich-Kondrachov 紧嵌入与迹定理</text>
+<rect x="687.2" y="460.0" width="324.1" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="二阶一致椭圆弱解 Lax-Milgram 存在性与内正则性"/>
 <rect x="687.2" y="460.0" width="3.5" height="32" fill="#B45309"/>
-<text x="701.2" y="480.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">二阶一致椭圆弱解 Lax-Milgram 存在性与内正则性</text>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="二阶一致椭圆弱解 Lax-Milgram 存在性与内正则性" x="701.2" y="480.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">二阶一致椭圆弱解 Lax-Milgram 存在性与内正则性</text>
 </svg>

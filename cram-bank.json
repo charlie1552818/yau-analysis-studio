@@ -1,0 +1,1180 @@
+{
+  "version": "2026-12-20-v1",
+  "siteId": "yau-analysis-studio",
+  "title": "丘赛分析微方 · 考前速背与盲背自测卡",
+  "subtitle": "对照官方分析与微分方程六大模块大纲与 2010–2026 真题，汇总 44 张考情规律、符号陷阱、二级结论、对比表与压轴口试自测卡",
+  "categories": [
+    {
+      "id": "intel",
+      "label": "考情与分值规律",
+      "description": "半决赛笔试与清华总决赛口试赛制、2019–2026 历年 84 题六大模块权重与高频出题脉络"
+    },
+    {
+      "id": "conventions",
+      "label": "符号约定与陷阱",
+      "description": "傅里叶 2π 流派、Laplacian 正负号、极限定理前提与非自反或临界指标高频失分点"
+    },
+    {
+      "id": "corollaries",
+      "label": "秒杀二级结论",
+      "description": "考场直接调用的收敛反例、算子紧性、卷积与极大函数、Blaschke/Rouché、热核与 Hardy 最优常数"
+    },
+    {
+      "id": "tables",
+      "label": "核心对比结论表",
+      "description": "跨模块定理条件、奇点分类、三大经典 PDE 与 Sobolev 嵌入分段结构化对照表"
+    },
+    {
+      "id": "playbooks",
+      "label": "压轴大题与口试套路",
+      "description": "半决赛证明压轴题拆解路线、截断与能量估计通法及清华 30 分钟英文黑板口试策略"
+    }
+  ],
+  "items": [
+    {
+      "id": "ana-cram-01",
+      "categoryId": "intel",
+      "chapterId": "ch4",
+      "tier": "S",
+      "title": "半决赛与总决赛赛制及 2019–2026 六大模块权重全景",
+      "prompt": "丘赛分析与微分方程方向的笔试与总决赛形式是什么？2019–2026 年 20 套真题共 84 题中六大模块占比如何分布？",
+      "answerMarkdown": "- **半决赛笔试**：每年 5 月中旬第 1 天 10:00–12:00，==2 小时全英文闭卷书写 5–6 道证明与计算大题==，题量紧、无客观选择题。\n- **清华总决赛**：半决赛前约 15 名晋级，采用 ==40 分钟独立演草加 30 分钟全英文黑板口试==，设有个人单项华罗庚奖、个人全能赛与团体赛。\n- **2019–2026 真题 84 题实测分布**：复分析 21 题占 25.0%，PDE 与 Sobolev 20 题占 23.8%，泛函与谱论 14 题占 16.7%，傅里叶分析 12 题占 14.3%，测度与 $L^p$ 10 题占 11.9%，ODE 与动力系统 7 题占 8.3%。\n- ==实分析、泛函、傅里叶合计约 42%，复分析与 ODE 合计约 34%，PDE 与 Sobolev 占约 24%==，其中复分析与现代 PDE 合计接近半壁江山。",
+      "pitfall": "复习只刷经典数分习题而忽略现代 PDE 能量估计与复分析次调和工具，会导致半决赛后两题直接失守。",
+      "tags": [
+        "考情规律",
+        "赛制",
+        "华罗庚奖",
+        "权重分布"
+      ],
+      "cardId": "kc-ch4-1",
+      "textbookRef": {
+        "bookTitle": "官方考试大纲",
+        "topic": "Syllabus on Analysis and Differential Equations",
+        "pdfUrl": "materials/syllabus/yau-analysis-official-syllabus.pdf",
+        "docFile": "yau-analysis-official-syllabus.pdf",
+        "pageNum": 1,
+        "endPageNum": 3,
+        "totalPages": 3
+      }
+    },
+    {
+      "id": "ana-cram-02",
+      "categoryId": "intel",
+      "chapterId": "ch1",
+      "tier": "A",
+      "title": "模块一实分析与测度论命题画像：重估计与局部平均",
+      "prompt": "丘赛测度与积分方向最常考哪三类题？哪些基础内容很少直接单独出大题？",
+      "answerMarkdown": "- **极限定理与截断构造**：如 2026 半决赛第 1 题多项式加权三角积分递推证 $\\pi^2 \\notin \\mathbb{Q}$、2022 总决赛个人第 1 题 Brezis–Lieb 引理。\n- **Lebesgue 微分与密度点**：如 ==2022 半决赛第 3 题证明正测度实数集必含 2022 项等差数列==，直接依靠 Lebesgue 密度点定理将局部密度抬高至 $1-\\varepsilon$。\n- **极大函数与 $L^p$ 分布函数积分**：如 2025 总决赛全能赛由 Hardy–Littlewood 弱 $(1,1)$ 界配合层饼公式推 $L\\log L$ 可积性。\n- 纯抽象 $\\sigma$-代数与 Carathéodory 外测度扩张细节极少单独出大题，核心分数集中在极限定理前提核验与显式上下界放缩。",
+      "pitfall": "写实分析证明时直接把 $\\lim$ 移入积分号却未给出与 $n$ 无关的控制函数 $g \\in L^1$，属于半决赛高发硬伤扣分点。",
+      "tags": [
+        "实分析考情",
+        "密度点",
+        "极限定理",
+        "层饼公式"
+      ],
+      "cardId": "kc-ch1-1",
+      "textbookRef": {
+        "bookTitle": "2027 备赛逐日计划",
+        "topic": "模块一 实分析与测度论复习路线",
+        "pdfUrl": "materials/syllabus/yau-analysis-2027-prep-plan.pdf",
+        "docFile": "yau-analysis-2027-prep-plan.pdf",
+        "pageNum": 1,
+        "endPageNum": 12,
+        "totalPages": 68
+      }
+    },
+    {
+      "id": "ana-cram-03",
+      "categoryId": "intel",
+      "chapterId": "ch2",
+      "tier": "S",
+      "title": "模块二泛函与谱论命题画像：三大高频出题通道",
+      "prompt": "2019–2026 真题中泛函分析 14 道题集中在哪些固定母题上？",
+      "answerMarkdown": "- **通道一：Baire 纲与闭子空间有限维**。典型代表为 ==2026 与 2022 半决赛第 4 题：$C([0,1])$ 中由多项式构成的闭线性子空间必有限维==，反复检验 Baire 纲、闭图像或范数等价技巧。\n- **通道二：紧算子与 Fredholm 二择一**。如 2024 半决赛第 2 题薛定谔预解紧扰动 $T = I + (-\\Delta+1)^{-1}e^{-|x|^2}$ 在 $L^2(\\mathbb{R}^3)$ 中的可逆性，核心在核验 Hilbert–Schmidt 紧性与单射性。\n- **通道三：Hilbert 空间弱收敛与等距结构**。涵盖弱收敛列下界半连续、震荡函数弱趋于 $0$、以及 2025 总决赛 $C(K)$ 等距与自伴算子函数演算。",
+      "pitfall": "误以为无限维 Banach 空间中有界闭集一定紧，或者忘记检验算子定义域完备性就直接引用开映射定理。",
+      "tags": [
+        "泛函考情",
+        "Baire纲",
+        "Fredholm",
+        "预解紧扰动"
+      ],
+      "cardId": "kc-ch2-3",
+      "textbookRef": {
+        "bookTitle": "MIT 18.102 Functional Analysis",
+        "topic": "Ch.3.22–24 Compact Perturbations & Hilbert–Schmidt",
+        "pdfUrl": "materials/uni-notes/mit-18102-functional-analysis-lec.pdf",
+        "docFile": "mit-18102-functional-analysis-lec.pdf",
+        "pageNum": 98,
+        "endPageNum": 108,
+        "totalPages": 176
+      }
+    },
+    {
+      "id": "ana-cram-04",
+      "categoryId": "intel",
+      "chapterId": "ch3",
+      "tier": "A",
+      "title": "模块三傅里叶分析考情：从系数诊断到热核与不确定性",
+      "prompt": "傅里叶分析在丘赛中主要以独立计算出现还是与其他模块交叉出现？核心真题有哪些？",
+      "answerMarkdown": "- **系数性质逆向诊断**：如 2020 半决赛第 2 题，借助 Parseval 恒等式、系数绝对可和性、奇偶对称性与跳跃间断 $O(|n|^{-1})$ 渐近一次鉴别四组系数。\n- **好核逼近与等分布**：2020 半决赛第 1 题磨光核几乎处处收敛，2025 总决赛个人赛 Weyl 等分布定理。\n- **傅里叶变换跨模块联动**：==2023 总决赛个人第 1 题 Heisenberg 不确定性与高斯极值==，以及 ==2026 半决赛第 5 题用 Poisson 求和转化圆周周期热核的短时高斯界==。",
+      "pitfall": "混用 Stein 与 Folland 的 $2\\pi$ 归一化因子，导致 Plancherel 恒等式与 Poisson 求和公式在推导中途丢失系数。",
+      "tags": [
+        "傅里叶考情",
+        "系数诊断",
+        "Poisson求和",
+        "Weyl等分布"
+      ],
+      "cardId": "kc-ch3-1",
+      "textbookRef": {
+        "bookTitle": "Stein & Shakarchi《傅里叶分析导论》",
+        "topic": "Ch.2–3 Fourier Coefficients & Convergence",
+        "pdfUrl": "materials/textbooks/stein-shakarchi-fourier-analysis.pdf",
+        "docFile": "stein-shakarchi-fourier-analysis.pdf",
+        "pageNum": 46,
+        "endPageNum": 105,
+        "totalPages": 326
+      }
+    },
+    {
+      "id": "ana-cram-05",
+      "categoryId": "intel",
+      "chapterId": "ch5",
+      "tier": "A",
+      "title": "模块五常微分方程考情：题量精简但综合性强",
+      "prompt": "ODE 在丘赛中占比约 8.3%，常以哪四类定性或代数结构切入？",
+      "answerMarkdown": "- **全局存在与周期解**：2022 半决赛第 6 题结合一致 Lipschitz 条件与 Massera 定理，由有界正半轨推出周期解。\n- **保守系统与相平面几何**：==2020 半决赛第 5 题无阻尼 Duffing 振子 $x''+x+x^3=0$==，借首次积分能级曲线的紧性与无奇点直接证全域周期轨。\n- **矩阵指数与李代数结构**：2026 半决赛考查矩阵指数与 Baker–Campbell–Hausdorff 展开及 Lie–Trotter 乘积公式。\n- **二阶自伴边值与零点振荡**：Sturm–Liouville 特征值正交性、Rayleigh 商下界与 Sturm 比较定理。",
+      "pitfall": "遇到非线性方程的临界点特征值落在虚轴上时，误用 Hartman–Grobman 线性化判定中心，必须改用首次积分或 Lyapunov 函数。",
+      "tags": [
+        "ODE考情",
+        "Massera定理",
+        "Duffing振子",
+        "BCH公式"
+      ],
+      "cardId": "kc-ch5-1",
+      "textbookRef": {
+        "bookTitle": "Teschl《常微分方程与动力系统》",
+        "topic": "Ch.2 Initial Value Problems & Gronwall",
+        "pdfUrl": "materials/textbooks/teschl-ode-dynamical-systems.pdf",
+        "docFile": "teschl-ode-dynamical-systems.pdf",
+        "pageNum": 44,
+        "endPageNum": 68,
+        "totalPages": 364
+      }
+    },
+    {
+      "id": "ana-cram-06",
+      "categoryId": "intel",
+      "chapterId": "ch6",
+      "tier": "S",
+      "title": "模块六 PDE 与 Sobolev 压轴规律：经典与现代双线并重",
+      "prompt": "丘赛 PDE 模块 20 道真题中，经典三类方程与现代 Sobolev 理论分别常考什么？",
+      "answerMarkdown": "- **经典线性 PDE 线**：调和函数均值与 Harnack、抛物极大值原理、==2026 半决赛第 5 题周期热核谱展开与短时高斯双边估计==、波动方程能量守恒与有限传播速度。\n- **现代函数空间与不等式线**：==2025 半决赛第 2 题 $n \\ge 3$ 维 Hardy 不等式与最优常数 $\\frac{4}{(n-2)^2}$==、2019 半决赛二维 Nash 不等式、Sobolev 嵌入与 Rellich 次临界紧性。\n- **弱解与先验估计线**：Caccioppoli 局部梯度截断估计、Lax–Milgram 椭圆弱解存在唯一性以及 Liouville 退化刚性。",
+      "pitfall": "在无界区域直接套有界域的 Poincaré 不等式，或者忘记 $n=2$ 维下传统 Hardy 不等式失效、$p=n$ 时 Sobolev 不能嵌入 $L^\\infty$。",
+      "tags": [
+        "PDE考情",
+        "热核估计",
+        "Hardy不等式",
+        "Sobolev空间"
+      ],
+      "cardId": "kc-ch6-3",
+      "textbookRef": {
+        "bookTitle": "Evans《偏微分方程》2e",
+        "topic": "Ch.5 Sobolev Spaces",
+        "pdfUrl": "materials/textbooks/evans-partial-differential-equations.pdf",
+        "docFile": "evans-partial-differential-equations.pdf",
+        "pageNum": 250,
+        "endPageNum": 290,
+        "totalPages": 664
+      }
+    },
+    {
+      "id": "ana-cram-07",
+      "categoryId": "conventions",
+      "chapterId": "ch3",
+      "tier": "S",
+      "title": "傅里叶变换 $2\\pi$ 因子三种流派：Stein vs Folland vs Rudin",
+      "prompt": "默写 Stein–Shakarchi、Folland/Evans 与 Rudin 三种傅里叶变换定义下的逆变换、Plancherel、求导规则与高斯变换系数。",
+      "answerMarkdown": "考场动笔第一行必须写明所选流派，三套标准对照如下：\n- **Stein–Shakarchi 流派**：==$\\hat{f}(\\xi) = \\int_{\\mathbb{R}^n} f(x)e^{-2\\pi i x\\cdot\\xi}\\,\\mathrm{d}x$==，逆变换 $f(x)=\\int \\hat{f}(\\xi)e^{2\\pi i x\\cdot\\xi}\\,\\mathrm{d}\\xi$；Plancherel 等距无因子 $\\|\\hat{f}\\|_2 = \\|f\\|_2$；卷积 $\\widehat{f*g}=\\hat{f}\\hat{g}$；求导 $\\widehat{\\partial_j f}(\\xi) = 2\\pi i\\xi_j\\hat{f}(\\xi)$；高斯自对偶 $\\widehat{e^{-\\pi|x|^2}}(\\xi) = e^{-\\pi|\\xi|^2}$。\n- **Folland / 常见 PDE 流派**：$\\hat{f}(\\xi) = \\int_{\\mathbb{R}^n} f(x)e^{-i x\\cdot\\xi}\\,\\mathrm{d}x$，逆变换带 $(2\\pi)^{-n}$；Plancherel 为 $\\|\\hat{f}\\|_2^2 = (2\\pi)^n\\|f\\|_2^2$；卷积 $\\widehat{f*g}=\\hat{f}\\hat{g}$；求导 $\\widehat{\\partial_j f}(\\xi) = i\\xi_j\\hat{f}(\\xi)$；高斯 $\\widehat{e^{-|x|^2/2}}(\\xi) = (2\\pi)^{n/2}e^{-|\\xi|^2/2}$。\n- **Rudin / Evans 对称酉流派**：$\\hat{f}(\\xi) = (2\\pi)^{-n/2}\\int_{\\mathbb{R}^n} f(x)e^{-i x\\cdot\\xi}\\,\\mathrm{d}x$，逆变换同带 $(2\\pi)^{-n/2}$；Plancherel 等距 $\\|\\hat{f}\\|_2 = \\|f\\|_2$；==卷积会多出常数 $\\widehat{f*g} = (2\\pi)^{n/2}\\hat{f}\\hat{g}$==；求导 $\\widehat{\\partial_j f}(\\xi) = i\\xi_j\\hat{f}(\\xi)$；高斯自对偶 $\\widehat{e^{-|x|^2/2}}(\\xi) = e^{-|\\xi|^2/2}$。",
+      "pitfall": "在对称酉流派下误写 $\\widehat{f*g}=\\hat{f}\\hat{g}$ 会丢失 $(2\\pi)^{n/2}$；在 Stein 流派下求导漏掉 $2\\pi$ 会让热方程频率衰减错成 $e^{-t|\\xi|^2}$，而不是正确的 $e^{-4\\pi^2 t|\\xi|^2}$。",
+      "tags": [
+        "傅里叶约定",
+        "2pi因子",
+        "Stein",
+        "Folland",
+        "Rudin"
+      ],
+      "cardId": "kc-ch3-3",
+      "textbookRef": {
+        "bookTitle": "Stein & Shakarchi《傅里叶分析导论》",
+        "topic": "Ch.5.1 Properties of Fourier Transform & Plancherel",
+        "pdfUrl": "materials/textbooks/stein-shakarchi-fourier-analysis.pdf",
+        "docFile": "stein-shakarchi-fourier-analysis.pdf",
+        "pageNum": 148,
+        "endPageNum": 162,
+        "totalPages": 326
+      }
+    },
+    {
+      "id": "ana-cram-08",
+      "categoryId": "conventions",
+      "chapterId": "ch6",
+      "tier": "S",
+      "title": "Laplacian 符号约定：$+\\Delta$ 经典分析 vs $-\\Delta$ 正定谱算子",
+      "prompt": "为何泛函与椭圆 PDE 文献常写 $-\\Delta$ 而复分析与经典热方程写 $+\\Delta$？两种习惯下特征值、次调和与预解式符号如何对应？",
+      "answerMarkdown": "- **分析与经典 PDE 定义**：$\\Delta u := \\sum_{j=1}^n \\frac{\\partial^2 u}{\\partial x_j^2}$。分部积分得 $\\int_{\\Omega} (-\\Delta u)\\bar{u}\\,\\mathrm{d}x = \\int_{\\Omega} |\\nabla u|^2\\,\\mathrm{d}x \\ge 0$ 对 $u\\in C_c^\\infty(\\Omega)$。\n- **正定谱算子约定**：==$-\\Delta$ 是非负自伴算子，其 Dirichlet 特征值满足 $0 < \\lambda_1 < \\lambda_2 \\le \\cdots \\to +\\infty$==；而 $+\\Delta$ 是负定算子，特征值为 $-\\lambda_k < 0$。\n- **频率乘子与预解式**：在 Folland 约定下 $\\widehat{-\\Delta u}(\\xi) = |\\xi|^2\\hat{u}(\\xi)$，因此 $(-\\Delta + 1)^{-1}$ 为正定有界算子，对应乘子 $(1+|\\xi|^2)^{-1}$；若写成 $(\\Delta + 1)^{-1}$ 则在 $|\\xi|=1$ 处出现奇点。\n- **极大值与次调和符号**：$\\Delta u \\ge 0$ 为次调和函数，满足极大值原理；$-\\Delta u \\ge 0$ 为超调和函数，满足极小值原理；热方程必为 $\\partial_t u - \\Delta u = 0$，即 $\\partial_t u = +\\Delta u$。",
+      "pitfall": "套用热方程能量法时把 $\\partial_t u = \\Delta u$ 与 $-\\Delta$ 记混，会导致能量导数符号写反，错判解在正向时间指数爆破。",
+      "tags": [
+        "Laplacian符号",
+        "正定算子",
+        "次调和",
+        "预解式"
+      ],
+      "cardId": "kc-ch6-1",
+      "textbookRef": {
+        "bookTitle": "UC Davis Hunter《PDE Notes》",
+        "topic": "Ch.2.3 & 2.6 Maximum Principle & Fundamental Solution",
+        "pdfUrl": "materials/uni-notes/uc-davis-hunter-pde-notes.pdf",
+        "docFile": "uc-davis-hunter-pde-notes.pdf",
+        "pageNum": 32,
+        "endPageNum": 41,
+        "totalPages": 242
+      }
+    },
+    {
+      "id": "ana-cram-09",
+      "categoryId": "conventions",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "Fatou 引理的非负前提与不可反转的不等号方向",
+      "prompt": "Fatou 引理的标准不等号方向是什么？如果去掉非负条件或想得到反向 Fatou 不等式，分别会怎样？",
+      "answerMarkdown": "- **标准 Fatou 引理**：若可测函数列满足 ==$f_n \\ge 0$ a.e.，则 $\\int_X \\liminf_{n\\to\\infty} f_n\\,\\mathrm{d}\\mu \\le \\liminf_{n\\to\\infty} \\int_X f_n\\,\\mathrm{d}\\mu$==。记忆原则：极限过程只会损失质量，不会凭空产生质量。\n- **非负条件推广**：可放宽为存在可积下界 $f_n \\ge -g$ 其中 $g \\in L^1(X)$；若无此下界，取 $f_n = -\\frac{1}{n}\\mathbf{1}_{[0,n]}$ 在 $\\mathbb{R}$ 上有 $\\int \\liminf f_n = 0 > -1 = \\liminf \\int f_n$，结论失效。\n- **反向 Fatou 引理**：必须存在可积上界 $f_n \\le g \\in L^1(X)$，对 $g - f_n \\ge 0$ 用标准 Fatou 才得 ==$\\limsup_{n\\to\\infty} \\int_X f_n\\,\\mathrm{d}\\mu \\le \\int_X \\limsup_{n\\to\\infty} f_n\\,\\mathrm{d}\\mu$==。\n- **严格不等号三类逃逸机制**：平移逃逸 $\\mathbf{1}_{[n,n+1]}$、缩宽尖峰 $n\\mathbf{1}_{(0,1/n)}$、高宽摊平 $\\frac{1}{n}\\mathbf{1}_{[0,n]}$。",
+      "pitfall": "没有可积上界时把 $\\limsup \\int f_n \\le \\int \\limsup f_n$ 当作无条件成立，或者把标准 Fatou 的 $\\le$ 方向写反。",
+      "tags": [
+        "Fatou引理",
+        "非负前提",
+        "反向Fatou",
+        "质量逃逸"
+      ],
+      "cardId": "kc-ch1-2",
+      "textbookRef": {
+        "bookTitle": "Axler《测度、积分与实分析》",
+        "topic": "Ch.3A–3B Monotone Convergence & Fatou Lemma",
+        "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+        "docFile": "axler-measure-integration-real-analysis.pdf",
+        "pageNum": 88,
+        "endPageNum": 109,
+        "totalPages": 426
+      }
+    },
+    {
+      "id": "ana-cram-10",
+      "categoryId": "conventions",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "Fubini 绝对可积前提与 Tonelli 非负及 $\\sigma$-有限前提",
+      "prompt": "交换重积分顺序的标准两步法是什么？缺乏绝对可积或缺乏 $\\sigma$-有限性时的经典反例分别是什么？",
+      "answerMarkdown": "- **两步换序纪律**：第一步对 $|f| \\ge 0$ 用 ==Tonelli 定理，在 $(X,\\mu)$ 与 $(Y,\\nu)$ 均 $\\sigma$-有限且 $f$ 乘积可测前提下计算累次积分 $\\int_X \\left(\\int_Y |f(x,y)|\\,\\mathrm{d}\\nu\\right)\\mathrm{d}\\mu$==；第二步确认该值 $< \\infty$ 后，方可用 ==Fubini 定理交换变号或复值函数 $f$ 的积分次序==。\n- **缺乏绝对可积反例**：在 $[0,1]^2$ 上取 $f(x,y) = \\frac{x^2-y^2}{(x^2+y^2)^2}$，有 $\\int_0^1\\!\\int_0^1 f\\,\\mathrm{d}y\\,\\mathrm{d}x = \\frac{\\pi}{4}$ 而 $\\int_0^1\\!\\int_0^1 f\\,\\mathrm{d}x\\,\\mathrm{d}y = -\\frac{\\pi}{4}$。\n- **缺乏 $\\sigma$-有限反例**：在 $[0,1]^2$ 上 $X$ 取 Lebesgue 测度 $m$、$Y$ 取计数测度 $\\#$，对角线示性函数 $\\mathbf{1}_\\Delta(x,y) \\ge 0$ 满足 $\\int_0^1\\!\\int_0^1 \\mathbf{1}_\\Delta\\,\\mathrm{d}\\#\\,\\mathrm{d}m = 1$ 而 $\\int_0^1\\!\\int_0^1 \\mathbf{1}_\\Delta\\,\\mathrm{d}m\\,\\mathrm{d}\\# = 0$。",
+      "pitfall": "对带振荡因子如 $e^{-xy}\\sin x$ 的广义重积分直接套 Fubini，忘记验证 $\\iint |f| < \\infty$；若仅在有限截断 $[0,M]$ 上绝对可积，应在有限区间换序之后再取 $M\\to\\infty$。",
+      "tags": [
+        "Fubini定理",
+        "Tonelli定理",
+        "绝对可积",
+        "sigma有限"
+      ],
+      "cardId": "kc-ch1-2",
+      "textbookRef": {
+        "bookTitle": "Axler《测度、积分与实分析》",
+        "topic": "Ch.5B Tonelli & Fubini",
+        "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+        "docFile": "axler-measure-integration-real-analysis.pdf",
+        "pageNum": 144,
+        "endPageNum": 150,
+        "totalPages": 426
+      }
+    },
+    {
+      "id": "ana-cram-11",
+      "categoryId": "conventions",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "$L^p$ 对偶空间与 $p=1$、$p=\\infty$ 非自反陷阱",
+      "prompt": "何时有 $(L^p)^* \\cong L^q$？为何 $L^1$ 与 $L^\\infty$ 不是自反空间，这在抽取弱收敛子列时会带来什么后果？",
+      "answerMarkdown": "- **对偶等距同构**：设 $\\frac{1}{p}+\\frac{1}{q}=1$。当 $1 < p < \\infty$ 时对任意测度空间均有 $(L^p)^* \\cong L^q$，故 ==$L^p$ 在 $1 < p < \\infty$ 时严格自反==；当 $p=1$ 时需要测度空间 $\\sigma$-有限才成立 $(L^1)^* \\cong L^\\infty$。\n- **$p=\\infty$ 对偶严格更大**：对无原子或无限维测度空间如 $[0,1]$，由 Hahn–Banach 延拓点求值泛函 $\\delta_0$ 到 $L^\\infty([0,1])$ 可得不在 $L^1$ 中的连续线性泛函，即 ==$L^1 \\subsetneq (L^\\infty)^*$==。\n- **抽弱收敛子列后果**：在 $1 < p < \\infty$ 中，有界列必含弱收敛子列；在 $L^1$ 中有界列如 $n\\mathbf{1}_{(0,1/n)}$ 可集中为 Dirac 测度，没有 $L^1$ 弱收敛子列，必须额外验证一致可积性（Dunford–Pettis）；在 $L^\\infty$ 中则用 Banach–Alaoglu 抽取弱*收敛子列。",
+      "pitfall": "在变分法中对仅有 $L^1$ 或 $W^{1,1}$ 范数一致有界的极小化列直接抽弱收敛子列，导致极限掉出 $L^1$ 进入 Radon 测度空间或 $BV$ 空间。",
+      "tags": [
+        "Lp对偶",
+        "非自反空间",
+        "弱星收敛",
+        "Dunford-Pettis"
+      ],
+      "cardId": "kc-ch1-3",
+      "textbookRef": {
+        "bookTitle": "Axler《测度、积分与实分析》",
+        "topic": "Ch.9B Dual Space of Lp & Radon–Nikodym",
+        "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+        "docFile": "axler-measure-integration-real-analysis.pdf",
+        "pageNum": 282,
+        "endPageNum": 292,
+        "totalPages": 426
+      }
+    },
+    {
+      "id": "ana-cram-12",
+      "categoryId": "conventions",
+      "chapterId": "ch4",
+      "tier": "S",
+      "title": "全纯函数与实调和函数的局部共轭 vs 单连通全局共轭",
+      "prompt": "实调和函数何时必为全纯函数的实部？在穿孔平面或环域上构造反例并说明哪些量仍是全局单值全纯的。",
+      "answerMarkdown": "- **局部与单连通情形**：任意实调和函数 $u$ 在任意圆盘或单连通区域 $\\Omega \\subset \\mathbb{C}$ 上均存在调和共轭 $v$（差一实常数唯一），使 $f = u + iv$ 在 $\\Omega$ 内全纯。\n- **多连通区域的拓扑障碍**：==在非单连通区域中，实调和函数未必有单值全局调和共轭==。典范反例为 $\\mathbb{C}\\setminus\\{0\\}$ 上的 $u(z) = \\ln|z|$，其局部共轭 $\\arg z$ 沿单位圆周积分产生周期 $2\\pi \\ne 0$。\n- **全局单值的替代对象**：即使 $u$ 无全局共轭，其 Wirtinger 导数 ==$g(z) := 2\\partial_z u = u_x - i u_y$ 仍在整个 $\\Omega$ 上全局单值全纯==；$u$ 存在全局共轭的充要条件是 $\\operatorname{Im}\\oint_\\gamma g(z)\\,\\mathrm{d}z = 0$ 对 $\\Omega$ 内所有闭曲线成立。\n- **穿孔圆盘分解定理**：环域 $r_1 < |z| < r_2$ 上任意实调和函数均可唯一写成 $u(z) = c\\ln|z| + \\operatorname{Re} f(z)$，其中 $f$ 在环域内全纯。",
+      "pitfall": "在环域 $r_1 < |z| < r_2$ 证调和函数性质时直接设 $u = \\operatorname{Re} f$，漏掉了对数项 $c\\ln|z|$，导致整个三圆定理或极值比较证明残缺。",
+      "tags": [
+        "调和共轭",
+        "单连通",
+        "环域分解",
+        "对数项"
+      ],
+      "cardId": "kc-ch4-3",
+      "textbookRef": {
+        "bookTitle": "Ahlfors《复分析》3e",
+        "topic": "Ch.4.6 Harmonic Functions & Mean Value Property",
+        "pdfUrl": "materials/textbooks/ahlfors-complex-analysis-3e.pdf",
+        "docFile": "ahlfors-complex-analysis-3e.pdf",
+        "pageNum": 178,
+        "endPageNum": 190,
+        "totalPages": 347
+      }
+    },
+    {
+      "id": "ana-cram-13",
+      "categoryId": "conventions",
+      "chapterId": "ch4",
+      "tier": "S",
+      "title": "Wirtinger 导数与 Cauchy–Pompeiu $\\bar\\partial$ 公式符号陷阱",
+      "prompt": "写出 $\\partial_z, \\partial_{\\bar z}$ 定义、Laplacian 换算、$\\mathrm{d}\\zeta\\wedge\\mathrm{d}\\bar\\zeta$ 系数，以及 Cauchy–Pompeiu 非齐次积分公式的精确正负号。",
+      "answerMarkdown": "- **Wirtinger 算子定义**：$\\partial_z = \\frac{1}{2}(\\partial_x - i\\partial_y)$，$\\partial_{\\bar z} = \\frac{1}{2}(\\partial_x + i\\partial_y)$，满足 $\\mathrm{d}f = \\partial_z f\\,\\mathrm{d}z + \\partial_{\\bar z} f\\,\\mathrm{d}\\bar z$ 与 ==$\\Delta = 4\\partial_z\\partial_{\\bar z}$==。\n- **面积微分形式符号**：由 $\\mathrm{d}\\zeta = \\mathrm{d}x + i\\,\\mathrm{d}y$ 与 $\\mathrm{d}\\bar\\zeta = \\mathrm{d}x - i\\,\\mathrm{d}y$ 得 ==$\\mathrm{d}\\zeta \\wedge \\mathrm{d}\\bar\\zeta = -2i\\,\\mathrm{d}x\\wedge\\mathrm{d}y$==（注意负号！）。\n- **Cauchy–Pompeiu 公式**：对 $f \\in C^1(\\bar\\Omega)$ 与 $z \\in \\Omega$：\n$$f(z) = \\frac{1}{2\\pi i}\\int_{\\partial\\Omega}\\frac{f(\\zeta)}{\\zeta - z}\\,\\mathrm{d}\\zeta - \\frac{1}{\\pi}\\iint_{\\Omega}\\frac{\\partial_{\\bar\\zeta} f(\\zeta)}{\\zeta - z}\\,\\mathrm{d}x\\,\\mathrm{d}y.$$\n- 若改写为微分形式，因 $-\\frac{1}{\\pi}\\,\\mathrm{d}x\\wedge\\mathrm{d}y = \\frac{1}{2\\pi i}\\,\\mathrm{d}\\bar\\zeta\\wedge\\mathrm{d}\\zeta = -\\frac{1}{2\\pi i}\\,\\mathrm{d}\\zeta\\wedge\\mathrm{d}\\bar\\zeta$，特别当 $f \\in C_c^1(\\mathbb{C})$ 时围道项消失，说明 ==$E(z)=\\frac{1}{\\pi z}$ 是 $\\partial_{\\bar z}$ 的基本解==。",
+      "pitfall": "在 $\\mathrm{d}\\zeta\\wedge\\mathrm{d}\\bar\\zeta = -2i\\,\\mathrm{d}x\\wedge\\mathrm{d}y$ 与 Stokes 定理挖去小圆盘内圈定向反向两处负号相乘时出错，把面积项写成 $+\\frac{1}{\\pi}$。",
+      "tags": [
+        "Wirtinger导数",
+        "Cauchy-Pompeiu",
+        "dbar方程",
+        "符号陷阱"
+      ],
+      "cardId": "kc-ch4-1",
+      "textbookRef": {
+        "bookTitle": "Ahlfors《复分析》3e",
+        "topic": "Ch.2.1 Wirtinger Derivatives",
+        "pdfUrl": "materials/textbooks/ahlfors-complex-analysis-3e.pdf",
+        "docFile": "ahlfors-complex-analysis-3e.pdf",
+        "pageNum": 37,
+        "endPageNum": 45,
+        "totalPages": 347
+      }
+    },
+    {
+      "id": "ana-cram-14",
+      "categoryId": "conventions",
+      "chapterId": "ch5",
+      "tier": "A",
+      "title": "Gronwall 不等式微分形式与积分形式的前提区别",
+      "prompt": "Gronwall 微分形式与积分形式在系数非负性、常数单调性和时间方向上各自有哪些限制？",
+      "answerMarkdown": "- **微分形式**：若 $y'(t) \\le a(t)y(t) + b(t)$（$t \\ge t_0$），乘积分因子 $e^{-A(t)}$（$A(t)=\\int_{t_0}^t a(s)\\,\\mathrm{d}s$）立得\n$$y(t) \\le y(t_0)e^{A(t)} + \\int_{t_0}^t b(s)e^{A(t)-A(s)}\\,\\mathrm{d}s.$$\n  ==微分形式对 $a(t), b(t), y(t)$ 的正负号没有任何限制==。\n- **积分形式**：若 $u(t) \\le \\alpha(t) + \\int_{t_0}^t \\beta(s)u(s)\\,\\mathrm{d}s$（$t \\ge t_0$），==必须要求核函数 $\\beta(s) \\ge 0$== 才能导出 $u(t) \\le \\alpha(t) + \\int_{t_0}^t \\alpha(s)\\beta(s)e^{\\int_s^t \\beta}\\,\\mathrm{d}s$。\n- **简化版额外条件**：只有当 $\\alpha(t)$ 在 $[t_0, T]$ 上单调不减时，才能进一步化简为 ==$u(t) \\le \\alpha(t)\\exp\\left(\\int_{t_0}^t \\beta(s)\\,\\mathrm{d}s\\right)$==。\n- **反向时间处理**：对 $t < t_0$ 必须改写绝对值积分 $\\left|\\int_{t_0}^t\\right| = \\int_t^{t_0}$，否则积分上下限倒置会改变不等号方向。",
+      "pitfall": "在积分型 Gronwall 中忽略 $\\beta(s) \\ge 0$ 或对递减的 $\\alpha(t)$ 直接写出 $u(t) \\le \\alpha(t)e^{\\int\\beta}$ 造成不等式错误。",
+      "tags": [
+        "Gronwall不等式",
+        "积分形式",
+        "微分形式",
+        "时间方向"
+      ],
+      "cardId": "kc-ch5-1",
+      "textbookRef": {
+        "bookTitle": "Teschl《常微分方程与动力系统》",
+        "topic": "Ch.2 Gronwall's Lemma",
+        "pdfUrl": "materials/textbooks/teschl-ode-dynamical-systems.pdf",
+        "docFile": "teschl-ode-dynamical-systems.pdf",
+        "pageNum": 48,
+        "endPageNum": 56,
+        "totalPages": 364
+      }
+    },
+    {
+      "id": "ana-cram-15",
+      "categoryId": "conventions",
+      "chapterId": "ch6",
+      "tier": "S",
+      "title": "Sobolev 临界指标 $p^*=\\frac{np}{n-p}$ 的维数分段陷阱",
+      "prompt": "如何按 $p < n$、$p = n$、$p > n$ 三段判定 $W^{1,p}(\\Omega)$ 的嵌入目标？临界 $p=n$ 为何不能嵌入 $L^\\infty$？",
+      "answerMarkdown": "- **尺度缩放定指标**：令 $u_\\lambda(x)=u(\\lambda x)$，比较 $\\|u_\\lambda\\|_{L^q} = \\lambda^{-n/q}\\|u\\|_{L^q}$ 与 $\\|\\nabla u_\\lambda\\|_{L^p} = \\lambda^{1-n/p}\\|\\nabla u\\|_{L^p}$，相等给出 ==$\\frac{1}{p^*} = \\frac{1}{p} - \\frac{1}{n}$，即 $p^* = \\frac{np}{n-p}$ 仅在 $1 \\le p < n$ 时有意义==。\n- **$p < n$ 次维数段**：Gagliardo–Nirenberg–Sobolev 嵌入 $W^{1,p}(\\mathbb{R}^n) \\hookrightarrow L^{p^*}(\\mathbb{R}^n)$；有界光滑域上对所有 $q \\in [1, p^*]$ 连续嵌入，对 $q < p^*$ 紧嵌入。\n- **$p = n$ 临界段陷阱**：==$W^{1,n}$ 不能嵌入 $L^\\infty$==！标准反例为 $B_{1/e}(0) \\subset \\mathbb{R}^n$ 上的 $u(x) = \\ln\\ln\\frac{1}{|x|}$（当 $n\\ge 2$ 时 $|\\nabla u(x)| = \\frac{1}{|x|\\ln(1/|x|)} \\in L^n$，但 $u$ 在原点无界）。正确嵌入为任意 $L^q$（$p \\le q < \\infty$）与 $\\mathrm{BMO}$。\n- **$p > n$ 超维数段**：Morrey 嵌入 $W^{1,p}(\\mathbb{R}^n) \\hookrightarrow C^{0,\\,1-n/p}(\\mathbb{R}^n)$，存在 Hölder 连续代表元。",
+      "pitfall": "在二维 $n=2$ 的 $H^1 = W^{1,2}$ 空间中误以为函数自动有界连续，实际上仅 $n=1$ 时 $H^1(\\mathbb{R}) \\hookrightarrow C^{0,1/2}$。",
+      "tags": [
+        "Sobolev嵌入",
+        "临界指标",
+        "Morrey不等式",
+        "无界反例"
+      ],
+      "cardId": "kc-ch6-3",
+      "textbookRef": {
+        "bookTitle": "UC Davis Hunter《PDE Notes》",
+        "topic": "Ch.3.7–3.8 Sobolev Embedding p<n & p>n",
+        "pdfUrl": "materials/uni-notes/uc-davis-hunter-pde-notes.pdf",
+        "docFile": "uc-davis-hunter-pde-notes.pdf",
+        "pageNum": 65,
+        "endPageNum": 77,
+        "totalPages": 242
+      }
+    },
+    {
+      "id": "ana-cram-16",
+      "categoryId": "conventions",
+      "chapterId": "ch2",
+      "tier": "A",
+      "title": "一致有界性原理、开映射与闭图像定理的完备性前提",
+      "prompt": "Banach 四大定理中哪几个依赖完备性？分别要求定义域还是双方完备？写出两个非完备空间的失效反例。",
+      "answerMarkdown": "- **完备性要求清单**：Hahn–Banach 不需要完备性；==一致有界性原理只需定义域 $X$ 完备==，目标空间 $Y$ 仅需赋范；==开映射定理、逆算子定理与闭图像定理均要求 $X$ 与 $Y$ 双方都是 Banach 空间==。\n- **一致有界性失效反例**：取有限支集序列空间 $c_{00}$ 配 $\\|\\cdot\\|_\\infty$（不完备），定义 $T_n(x) = n x_n$。对每个固定 $x\\in c_{00}$ 当 $n$ 足够大时 $T_n(x)=0$ 故逐点有界，但 $\\|T_n\\| = n \\to \\infty$。\n- **闭图像定理失效反例**：取 $X = C^1([0,1])$ 配 $\\|\\cdot\\|_\\infty$（不完备），$Y = C([0,1])$ 配 $\\|\\cdot\\|_\\infty$，微分算子 $D(f)=f'$ 的图像闭合（因 $f_n\\to f, f_n'\\to g$ 一致推 $f'=g$），却不是有界算子。",
+      "pitfall": "遇到稠密子空间（如 $C^\\infty$ 或多项式空间）配 $L^p$ 或 $C^0$ 范数时直接套用闭图像或一致有界性，忘记该子空间本身不完备。",
+      "tags": [
+        "Banach完备性",
+        "一致有界性",
+        "闭图像定理",
+        "非完备反例"
+      ],
+      "cardId": "kc-ch2-1",
+      "textbookRef": {
+        "bookTitle": "Axler《测度、积分与实分析》",
+        "topic": "Ch.6E Baire Category, Uniform Boundedness & Closed Graph",
+        "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+        "docFile": "axler-measure-integration-real-analysis.pdf",
+        "pageNum": 199,
+        "endPageNum": 206,
+        "totalPages": 426
+      }
+    },
+    {
+      "id": "ana-cram-17",
+      "categoryId": "corollaries",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "Egorov / Lusin 定理与四种收敛关系的反例清单",
+      "prompt": "陈述 Egorov 与 Lusin 定理的有限测度前提，并给出逐点、依测度、$L^p$ 收敛互不蕴含的三大标准反例。",
+      "answerMarkdown": "- **Egorov 定理**：设 $\\mu(X) < \\infty$ 且 $f_n \\to f$ a.e.，则对任意 $\\varepsilon > 0$ 存在可测集 $E$ 满足 ==$\\mu(X\\setminus E) < \\varepsilon$ 且 $f_n \\to f$ 在 $E$ 上一致收敛==。\n- **Lusin 定理**：若 $f$ 在有限测度集 $E \\subset \\mathbb{R}^n$ 上可测且几乎处处有限，则对任意 $\\varepsilon > 0$ 存在闭集 $F \\subset E$ 满足 $\\mu(E\\setminus F) < \\varepsilon$ 且 $f|_F$ 连续。\n- **Riesz 子列定理**：==依测度收敛必含几乎处处收敛子列==；在有限测度集上 a.e. 收敛推依测度收敛。\n- **三大必背反例**：打字机列（$L^p$ 与依测度趋 $0$ 但处处不收敛）；平移逃逸 $\\mathbf{1}_{[n,n+1]}$（$\\mathbb{R}$ 上 a.e. 趋 $0$ 但不依测度收敛且 Egorov 失效）；缩宽尖峰 $n\\mathbf{1}_{(0,1/n)}$（a.e. 与依测度趋 $0$ 但 $\\|f_n\\|_1 = 1$）。",
+      "pitfall": "在无限测度空间 $\\mathbb{R}$ 上直接对 a.e. 收敛列套 Egorov 定理，或者忽略 Riesz 子列定理只给出子列收敛，不是全列收敛。",
+      "tags": [
+        "Egorov定理",
+        "Lusin定理",
+        "打字机列",
+        "收敛反例"
+      ],
+      "cardId": "kc-ch1-1",
+      "textbookRef": {
+        "bookTitle": "Axler《测度、积分与实分析》",
+        "topic": "Ch.2E Egorov's Theorem",
+        "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+        "docFile": "axler-measure-integration-real-analysis.pdf",
+        "pageNum": 77,
+        "endPageNum": 81,
+        "totalPages": 426
+      }
+    },
+    {
+      "id": "ana-cram-18",
+      "categoryId": "corollaries",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "Young 卷积不等式与 Hardy–Littlewood 极大函数弱 $(1,1)$ 界",
+      "prompt": "写出 Young 卷积不等式的指标关系、$p,p'$ 共轭特例，以及 Hardy–Littlewood 极大算子的弱 $(1,1)$ 与强 $(p,p)$ 估计。",
+      "answerMarkdown": "- **Young 卷积不等式**：若 $1 \\le p, q, r \\le \\infty$ 满足 ==$\\frac{1}{p} + \\frac{1}{q} = 1 + \\frac{1}{r}$==，则对 $f\\in L^p(\\mathbb{R}^n), g\\in L^q(\\mathbb{R}^n)$ 有\n$$\\|f * g\\|_{L^r} \\le \\|f\\|_{L^p}\\|g\\|_{L^q}.$$\n  两高频特例：$p=1$ 得 $\\|f*g\\|_q \\le \\|f\\|_1\\|g\\|_q$；共轭指标 $q=p'$ 得 $f*g \\in C_0(\\mathbb{R}^n)$ 且 $\\|f*g\\|_\\infty \\le \\|f\\|_p\\|g\\|_{p'}$。\n- **Hardy–Littlewood 极大算子**：$Mf(x) := \\sup_{r>0} \\frac{1}{|B(x,r)|}\\int_{B(x,r)} |f(y)|\\,\\mathrm{d}y$。\n- **弱 $(1,1)$ 与强 $(p,p)$ 界**：由 Vitali $3$-倍半径覆盖引理得 ==$|\\{x\\in\\mathbb{R}^n : Mf(x) > \\lambda\\}| \\le \\frac{3^n}{\\lambda}\\|f\\|_{L^1}$==；与显见的 $\\|Mf\\|_\\infty \\le \\|f\\|_\\infty$ 作 Marcinkiewicz 插值，对 $1 < p \\le \\infty$ 得 $\\|Mf\\|_{L^p} \\le C_{n,p}\\|f\\|_{L^p}$。",
+      "pitfall": "误以为 $M$ 在 $L^1(\\mathbb{R}^n)$ 上有强 $(1,1)$ 界；实际上对任意非零 $f\\in L^1$，当 $|x|$ 足够大时 $Mf(x) \\gtrsim |x|^{-n}$，因此 $Mf \\notin L^1(\\mathbb{R}^n)$。",
+      "tags": [
+        "Young卷积",
+        "Hardy-Littlewood",
+        "弱1-1估计",
+        "Vitali覆盖"
+      ],
+      "cardId": "kc-ch1-3",
+      "textbookRef": {
+        "bookTitle": "Axler《测度、积分与实分析》",
+        "topic": "Ch.4A Hardy–Littlewood Maximal Inequality",
+        "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+        "docFile": "axler-measure-integration-real-analysis.pdf",
+        "pageNum": 116,
+        "endPageNum": 130,
+        "totalPages": 426
+      }
+    },
+    {
+      "id": "ana-cram-19",
+      "categoryId": "corollaries",
+      "chapterId": "ch2",
+      "tier": "S",
+      "title": "Riesz 紧性引理：闭单位球紧 $\\iff$ 有限维",
+      "prompt": "陈述 Riesz 引理的精确表述，并说明如何用它导出无限维赋范空间闭单位球不紧，以及丘赛中如何借此判定闭子空间有限维。",
+      "answerMarkdown": "- **Riesz 引理**：设 $Y$ 是赋范空间 $X$ 的真闭子空间，则对任意 $\\theta \\in (0,1)$ 存在单位向量 $x \\in X$ 满足 ==$\\|x\\| = 1$ 且 $\\operatorname{dist}(x, Y) = \\inf_{y\\in Y}\\|x-y\\| \\ge \\theta$==。\n- **紧性等价刻画**：==赋范空间 $X$ 的闭单位球紧（或 $X$ 局部紧）当且仅当 $\\dim X < \\infty$==。证明思路：若无限维则递归构造单位列 $\\{x_n\\}$ 满足 $\\|x_n - x_m\\| \\ge \\frac{1}{2}$，无任何 Cauchy 子列。\n- **丘赛高阶变体**：要证闭子空间 $V \\subset C([0,1])$ 或 $V \\subset L^2$ 有限维，只需证明 $V$ 的闭单位球紧（如借助 Arzelà–Ascoli 等度连续性、紧算子值域包含关系，或核验 $V$ 落在 $L^\\infty$ 中得出正交基逐点平方和界）。",
+      "pitfall": "在一般非自反 Banach 空间中，$\\operatorname{dist}(x,Y)=1$ 未必能取到等号，$\\theta=1$ 只在 $Y$ 有限维或 $X$ 自反时保证可达，证明时务必取严格小于 $1$ 的 $\\theta$ 如 $\\theta=\\frac{1}{2}$。",
+      "tags": [
+        "Riesz引理",
+        "有限维",
+        "闭单位球紧",
+        "泛函刚性"
+      ],
+      "cardId": "kc-ch2-1",
+      "textbookRef": {
+        "bookTitle": "Axler《测度、积分与实分析》",
+        "topic": "Ch.6C Finite-Dimensional Normed Spaces",
+        "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+        "docFile": "axler-measure-integration-real-analysis.pdf",
+        "pageNum": 178,
+        "endPageNum": 188,
+        "totalPages": 426
+      }
+    },
+    {
+      "id": "ana-cram-20",
+      "categoryId": "corollaries",
+      "chapterId": "ch2",
+      "tier": "S",
+      "title": "Fredholm 二择一与紧算子谱仅在 $0$ 聚集",
+      "prompt": "紧算子 $K$ 对应的 $\\lambda I - K$（$\\lambda \\ne 0$）满足什么二择一性质？紧算子谱结构与 Hilbert–Schmidt 判紧准则是什么？",
+      "answerMarkdown": "- **Fredholm 二择一**：设 $K \\in \\mathcal{K}(X)$ 为 Banach 空间上紧算子，$\\lambda \\ne 0$。则 $\\dim\\ker(\\lambda I - K) = \\dim\\ker(\\lambda I - K^*) < \\infty$，$\\operatorname{ran}(\\lambda I - K)$ 闭，且 ==$\\lambda I - K$ 单射 $\\iff$ 满射 $\\iff$ 存在有界逆==。\n- **紧算子谱结构**：==$\\sigma(K)\\setminus\\{0\\}$ 全部由有限重特征值组成，至多可数，唯一可能的聚点为 $0$==；当 $\\dim X = \\infty$ 时 $0 \\in \\sigma(K)$ 恒成立（但 $0$ 未必是特征值，如 Volterra 积分算子谱为 $\\{0\\}$ 且无特征值）。\n- **Hilbert–Schmidt 判紧捷径**：若 $L^2(\\Omega)$ 上积分算子 $Ku(x) = \\int_\\Omega k(x,y)u(y)\\,\\mathrm{d}y$ 满足 ==$\\|K\\|_{\\mathrm{HS}}^2 = \\iint |k(x,y)|^2\\,\\mathrm{d}x\\,\\mathrm{d}y < \\infty$==，则 $K$ 为有限秩算子的算子范数极限，立即推出 $K$ 紧（2024 P2 核心步骤）。",
+      "pitfall": "对一般有界算子如右移算子 $S$，单射并不推出满射；只有形如 $\\lambda I - K$ 的紧扰动（且 $\\lambda\\ne 0$）才能由单射直接推出有界可逆。",
+      "tags": [
+        "Fredholm二择一",
+        "紧算子谱",
+        "Hilbert-Schmidt",
+        "Volterra算子"
+      ],
+      "cardId": "kc-ch2-3",
+      "textbookRef": {
+        "bookTitle": "Axler《测度、积分与实分析》",
+        "topic": "Ch.10C Compact Operators & Fredholm Alternative",
+        "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+        "docFile": "axler-measure-integration-real-analysis.pdf",
+        "pageNum": 327,
+        "endPageNum": 338,
+        "totalPages": 426
+      }
+    },
+    {
+      "id": "ana-cram-21",
+      "categoryId": "corollaries",
+      "chapterId": "ch3",
+      "tier": "S",
+      "title": "Parseval / Plancherel 恒等式与 Poisson 求和公式",
+      "prompt": "默写周期 Parseval 恒等式、Wirtinger 等周推论以及 Poisson 求和公式的精确表述与充分衰减条件。",
+      "answerMarkdown": "- **Parseval 恒等式**：对 $f \\in L^2(\\mathbb{T})$（周期 $1$），==$\\int_0^1 |f(x)|^2\\,\\mathrm{d}x = \\sum_{n\\in\\mathbb{Z}} |\\hat{f}(n)|^2$==；对 $f \\in C^1(\\mathbb{T})$ 立即得 $\\|f'\\|_2^2 = 4\\pi^2\\sum_{n\\in\\mathbb{Z}} n^2|\\hat{f}(n)|^2$，若 $\\hat{f}(0)=0$ 则立得 Wirtinger 不等式 $\\|f'\\|_2 \\ge 2\\pi\\|f\\|_2$。\n- **Plancherel 等距**：在 Stein 约定下傅里叶变换唯一延拓为 $L^2(\\mathbb{R}^n)$ 上的酉同构，满足 $\\langle f,g\\rangle = \\langle \\hat{f},\\hat{g}\\rangle$ 与 $\\|f\\|_2 = \\|\\hat{f}\\|_2$。\n- **Poisson 求和公式**：若存在 $\\delta>0$ 使 $|f(x)| \\le C(1+|x|)^{-1-\\delta}$ 且 $|\\hat{f}(\\xi)| \\le C(1+|\\xi|)^{-1-\\delta}$，则对所有 $x\\in\\mathbb{R}$ 有\n$$\\sum_{n\\in\\mathbb{Z}} f(x+n) = \\sum_{k\\in\\mathbb{Z}} \\hat{f}(k) e^{2\\pi i k x}.$$\n- **热核模变换推论**：取 $f_t(x) = (4\\pi t)^{-1/2}e^{-x^2/(4t)}$ 得 ==$\\sum_{n\\in\\mathbb{Z}} (4\\pi t)^{-1/2}e^{-(x+n)^2/(4t)} = \\sum_{k\\in\\mathbb{Z}} e^{-4\\pi^2 k^2 t} e^{2\\pi i k x}$==，将短时发散谱级数化为指数收敛高斯和（2026 P5）。",
+      "pitfall": "在非 Stein 约定下套用 Poisson 求和时忘记 $2\\pi$ 缩放因子：在 Folland 约定 $\\hat{f}(\\xi)=\\int f(x)e^{-ix\\xi}\\,\\mathrm{d}x$ 下右侧须写作 $\\sum_{k\\in\\mathbb{Z}} \\hat{f}(2\\pi k)e^{2\\pi ikx}$。",
+      "tags": [
+        "Parseval",
+        "Plancherel",
+        "Poisson求和",
+        "Wirtinger不等式"
+      ],
+      "cardId": "kc-ch3-3",
+      "textbookRef": {
+        "bookTitle": "Stein & Shakarchi《傅里叶分析导论》",
+        "topic": "Ch.5.3 Poisson Summation & Heat Kernels",
+        "pdfUrl": "materials/textbooks/stein-shakarchi-fourier-analysis.pdf",
+        "docFile": "stein-shakarchi-fourier-analysis.pdf",
+        "pageNum": 170,
+        "endPageNum": 175,
+        "totalPages": 326
+      }
+    },
+    {
+      "id": "ana-cram-22",
+      "categoryId": "corollaries",
+      "chapterId": "ch3",
+      "tier": "S",
+      "title": "Heisenberg 不确定性常数 $\\frac{1}{4\\pi}$ 与高斯极值刻画",
+      "prompt": "写出 Heisenberg 不确定性原理在 Stein 约定与实空间导数形式下的最优下界、三步证明以及等号成立的充要条件。",
+      "answerMarkdown": "- **实空间不变量形式（与 $2\\pi$ 约定无关）**：对 $f \\in \\mathcal{S}(\\mathbb{R})$ 有 ==$\\|x f\\|_{L^2} \\cdot \\|f'\\|_{L^2} \\ge \\frac{1}{2}\\|f\\|_{L^2}^2$==。\n- **频域标准形式（Stein 约定）**：由 Plancherel $\\|f'\\|_2 = 2\\pi\\|\\xi\\hat{f}\\|_2$ 得\n$$\\left(\\int_{\\mathbb{R}} x^2 |f(x)|^2\\,\\mathrm{d}x\\right)^{1/2} \\left(\\int_{\\mathbb{R}} \\xi^2 |\\hat{f}(\\xi)|^2\\,\\mathrm{d}\\xi\\right)^{1/2} \\ge \\frac{1}{4\\pi}\\|f\\|_{L^2}^2.$$\n  方差乘积下界为 $\\frac{1}{16\\pi^2}$（若取 Folland 约定 $\\hat{f}(\\xi)=\\int f e^{-ix\\xi}$ 则标准差乘积下界为 $\\frac{1}{2}$）。\n- **三行证明与等号条件**：分部积分得 $\\|f\\|_2^2 = \\int (x)'|f|^2 = -2\\operatorname{Re}\\int x f(x)\\overline{f'(x)}\\,\\mathrm{d}x \\le 2\\|xf\\|_2\\|f'\\|_2$；==等号成立当且仅当 $f'(x) = -\\alpha x f(x)$（$\\alpha > 0$），即 $f(x) = C e^{-\\alpha x^2/2}$==（平移与调制后为 $C e^{2\\pi i \\xi_0 x} e^{-\\alpha(x-x_0)^2/2}$）。",
+      "pitfall": "混淆标准差乘积下界 $\\frac{1}{4\\pi}$ 与方差乘积下界 $\\frac{1}{16\\pi^2}$，或者在实空间求极值函数时忘记 $\\alpha$ 必须严格为正才能使 $f \\in L^2(\\mathbb{R})$。",
+      "tags": [
+        "Heisenberg不确定性",
+        "最优常数",
+        "高斯极值",
+        "2023总决赛"
+      ],
+      "cardId": "kc-ch3-3",
+      "textbookRef": {
+        "bookTitle": "Stein & Shakarchi《傅里叶分析导论》",
+        "topic": "Ch.5.4 The Heisenberg Uncertainty Principle",
+        "pdfUrl": "materials/textbooks/stein-shakarchi-fourier-analysis.pdf",
+        "docFile": "stein-shakarchi-fourier-analysis.pdf",
+        "pageNum": 175,
+        "endPageNum": 179,
+        "totalPages": 326
+      }
+    },
+    {
+      "id": "ana-cram-23",
+      "categoryId": "corollaries",
+      "chapterId": "ch4",
+      "tier": "S",
+      "title": "Schwarz–Pick 引理与有限 Blaschke 乘积",
+      "prompt": "默写 Schwarz–Pick 的两点形式与微分形式、盘自同构表达式，以及过原点有限 Blaschke 乘积的测度保持性质。",
+      "answerMarkdown": "- **Schwarz–Pick 定理**：设 $f: \\mathbb{D} \\to \\mathbb{D}$ 全纯，则对任意 $z,w\\in\\mathbb{D}$ 有\n$$\\left|\\frac{f(z)-f(w)}{1-\\overline{f(w)}f(z)}\\right| \\le \\left|\\frac{z-w}{1-\\bar{w}z}\\right|, \\qquad \\frac{|f'(z)|}{1-|f(z)|^2} \\le \\frac{1}{1-|z|^2}.$$\n  ==任意两点（$z\\ne w$）或任意一点导数取等，当且仅当 $f \\in \\operatorname{Aut}(\\mathbb{D})$==，即 $f(z) = e^{i\\theta}\\frac{z-a}{1-\\bar a z}$（$|a|<1$）。\n- **有限 Blaschke 乘积**：$B(z) = e^{i\\theta}\\prod_{j=1}^m \\frac{z-a_j}{1-\\bar a_j z}$（$|a_j|<1$）刻画了单位圆盘 $\\mathbb{D}$ 上全部连续至 $\\partial\\mathbb{D}$ 且在 $S^1$ 上模恒为 $1$ 的全纯函数。\n- **保测推论（2020 P6）**：若 $B(0)=0$，由均值定理对任意连续函数 $g\\in C(S^1)$ 有 $\\int_{S^1} g(B(e^{i\\theta}))\\,\\frac{\\mathrm{d}\\theta}{2\\pi} = \\int_{S^1} g(e^{i\\theta})\\,\\frac{\\mathrm{d}\\theta}{2\\pi}$，即 ==$B$ 严格保持单位圆周上的归一化弧长测度==。",
+      "pitfall": "应用原始 Schwarz 引理时忘记核验 $f(0)=0$；若 $f(0) \\ne 0$，必须复合盘自同构 $\\varphi_{f(0)}$ 把像拉回原点后再估计，或直接写 Schwarz–Pick 形式。",
+      "tags": [
+        "Schwarz-Pick",
+        "Blaschke乘积",
+        "盘自同构",
+        "保测映射"
+      ],
+      "cardId": "kc-ch4-3",
+      "textbookRef": {
+        "bookTitle": "Ahlfors《复分析》3e",
+        "topic": "Ch.4.3 Schwarz's Lemma",
+        "pdfUrl": "materials/textbooks/ahlfors-complex-analysis-3e.pdf",
+        "docFile": "ahlfors-complex-analysis-3e.pdf",
+        "pageNum": 150,
+        "endPageNum": 153,
+        "totalPages": 347
+      }
+    },
+    {
+      "id": "ana-cram-24",
+      "categoryId": "corollaries",
+      "chapterId": "ch4",
+      "tier": "S",
+      "title": "Rouché 零点计数与 Hadamard 三圆 / 三线最大模定理",
+      "prompt": "Rouché 定理的边界不等式有何严格要求？写出 Hadamard 三圆定理的对数凸公式及其对穿孔平面次调和函数的刚性推论。",
+      "answerMarkdown": "- **Rouché 定理**：若 $f,g$ 在光滑 Jordan 曲线 $\\gamma=\\partial\\Omega$ 及内部全纯，且在 $\\gamma$ 上满足 ==$|g(z)| < |f(z)|$==（或对称条件 $|f+g| < |f|+|g|$），则 $f$ 与 $f+g$ 在 $\\Omega$ 内计重数的零点个数相同。\n- **Hadamard 三圆定理**：设 $f$ 在闭环域 $r_1 \\le |z| \\le r_2$ 全纯，$M(r) = \\max_{|z|=r}|f(z)|$，则 ==$\\log M(r)$ 是 $\\log r$ 的凸函数==：\n$$M(r)^{\\log(r_2/r_1)} \\le M(r_1)^{\\log(r_2/r)} M(r_2)^{\\log(r/r_1)}, \\qquad r_1 < r < r_2.$$\n- **次调和三圆与穿孔刚性（2025 P3）**：对环域上次调和函数 $u$，$M_u(r)=\\max_{|z|=r}u(z)$ 仍是 $\\log r$ 的凸函数。若 $u$ 在 $\\mathbb{C}\\setminus\\{0\\}$ 次调和且上方有界，令 $r_1\\to 0^+$ 与 $r_2\\to\\infty$ 立即推出 $M_u(r)$ 恒为常数，结合强极大值原理得 $u$ 为常数。\n- **Hadamard 三线定理**：在带状域 $0 \\le \\operatorname{Re} z \\le 1$ 连续、内部全纯且有界的函数，满足 $M(x) \\le M(0)^{1-x}M(1)^x$。",
+      "pitfall": "在 Rouché 定理中边界只证出 $|g| \\le |f|$ 而不排除取等点，可能漏掉落在边界 $\\gamma$ 上的零点；无界带状域用三线定理必须有全局有界性或次双指数增长前提。",
+      "tags": [
+        "Rouche定理",
+        "Hadamard三圆",
+        "三线定理",
+        "次调和刚性"
+      ],
+      "cardId": "kc-ch4-2",
+      "textbookRef": {
+        "bookTitle": "Howell《复分析开放教材》",
+        "topic": "Ch.8.7 Argument Principle & Rouché",
+        "pdfUrl": "materials/textbooks/howell-complex-analysis.pdf",
+        "docFile": "howell-complex-analysis.pdf",
+        "pageNum": 282,
+        "endPageNum": 288,
+        "totalPages": 471
+      }
+    },
+    {
+      "id": "ana-cram-25",
+      "categoryId": "corollaries",
+      "chapterId": "ch5",
+      "tier": "A",
+      "title": "Liouville 朗斯基行列式公式 $W'(t) = \\operatorname{tr}A(t)\\,W(t)$",
+      "prompt": "写出线性系统基本解矩阵行列式满足的 Liouville 公式、二阶标量 Abel 公式以及非线性相流体积演变规律。",
+      "answerMarkdown": "- **Liouville 公式**：设 $\\Phi'(t) = A(t)\\Phi(t)$ 且 $W(t) = \\det\\Phi(t)$，则\n$$W'(t) = \\operatorname{tr}A(t)\\,W(t), \\qquad W(t) = W(t_0)\\exp\\left(\\int_{t_0}^t \\operatorname{tr}A(s)\\,\\mathrm{d}s\\right).$$\n  ==由此推出 $W(t)$ 要么处处非零，要么恒为零==，常用于检验解组线性无关性与 Floquet 乘子之积 $\\prod \\mu_k = \\exp\\left(\\int_0^T \\operatorname{tr}A(s)\\,\\mathrm{d}s\\right)$。\n- **二阶 Abel 公式**：对 $y'' + p(t)y' + q(t)y = 0$，朗斯基行列式 $W = y_1 y_2' - y_1' y_2$ 满足 $W(t) = W(t_0)\\exp\\left(-\\int_{t_0}^t p(s)\\,\\mathrm{d}s\\right)$。\n- **非线性相流体积定理**：对 $x' = F(x)$，流映射 $\\phi_t$ 的雅可比行列式满足 $\\frac{\\mathrm{d}}{\\mathrm{d}t}\\det D\\phi_t(x) = (\\operatorname{div} F)(\\phi_t(x))\\det D\\phi_t(x)$，故无散场与哈密顿系统严格保相空间体积。",
+      "pitfall": "在二阶方程 $a(t)y'' + b(t)y' + c(t)y = 0$ 未除以首项系数 $a(t)$ 就直接写 $\\exp(-\\int b)$，忘记取 $p(t) = b(t)/a(t)$。",
+      "tags": [
+        "Liouville公式",
+        "朗斯基行列式",
+        "Abel公式",
+        "保体积相流"
+      ],
+      "cardId": "kc-ch5-1",
+      "textbookRef": {
+        "bookTitle": "Teschl《常微分方程与动力系统》",
+        "topic": "Ch.3.4 Liouville's Formula",
+        "pdfUrl": "materials/textbooks/teschl-ode-dynamical-systems.pdf",
+        "docFile": "teschl-ode-dynamical-systems.pdf",
+        "pageNum": 88,
+        "endPageNum": 95,
+        "totalPages": 364
+      }
+    },
+    {
+      "id": "ana-cram-26",
+      "categoryId": "corollaries",
+      "chapterId": "ch5",
+      "tier": "S",
+      "title": "Poincaré–Bendixson 平面极限环与 Bendixson–Dulac 散度判据",
+      "prompt": "Poincaré–Bendixson 定理为何仅适用于二维平面？如何用 Bendixson–Dulac 判据迅速排除闭轨？",
+      "answerMarkdown": "- **Poincaré–Bendixson 定理**：在 ==二维平面 $\\mathbb{R}^2$==（依赖 Jordan 曲线定理）的 $C^1$ 自治系统中，若正半轨线 $\\gamma^+(x_0)$ 保持在紧集内且其 $\\omega$-极限集 $\\omega(x_0)$ 不含平衡点，则 ==$\\omega(x_0)$ 必为一条周期轨==。\n- **构造极限环标准做法**：寻找环形区域 $R = \\{r_1 \\le r \\le r_2\\}$，验证内部无平衡点且向量场在内外圈均指向 $R$ 内部，即得至少存在一条周期轨。\n- **Bendixson–Dulac 排闭轨判据**：在 ==单连通平面区域 $D \\subset \\mathbb{R}^2$== 中，若存在 $C^1$ 函数 $B(x,y)$ 使得\n$$\\operatorname{div}(B F) = \\frac{\\partial(BP)}{\\partial x} + \\frac{\\partial(BQ)}{\\partial y}$$\n  在 $D$ 上严格不变号且不恒为零，则由 Green 公式知 ==$D$ 内不存在完全落于其中的周期轨或奇异闭环==。",
+      "pitfall": "在三维空间 $\\mathbb{R}^3$（如 Lorenz 混沌吸引子）或环面 $T^2$（无理斜率线性流）误套 Poincaré–Bendixson；或在非单连通环域误用 Bendixson–Dulac 排闭轨。",
+      "tags": [
+        "Poincare-Bendixson",
+        "极限环",
+        "Bendixson-Dulac",
+        "单连通"
+      ],
+      "cardId": "kc-ch5-2",
+      "textbookRef": {
+        "bookTitle": "Teschl《常微分方程与动力系统》",
+        "topic": "Ch.7 Planar Dynamical Systems & Bendixson–Dulac",
+        "pdfUrl": "materials/textbooks/teschl-ode-dynamical-systems.pdf",
+        "docFile": "teschl-ode-dynamical-systems.pdf",
+        "pageNum": 220,
+        "endPageNum": 239,
+        "totalPages": 364
+      }
+    },
+    {
+      "id": "ana-cram-27",
+      "categoryId": "corollaries",
+      "chapterId": "ch6",
+      "tier": "S",
+      "title": "热核基本解 $(4\\pi t)^{-n/2}e^{-|x|^2/(4t)}$、调和均值与 Harnack 不等式",
+      "prompt": "默写 $\\mathbb{R}^n$ 热核基本解及 $L^1 \\to L^\\infty$ 衰减率，并写出正调和函数球面均值公式与 Harnack 不等式的精确球内常数。",
+      "answerMarkdown": "- **自由热核基本解**：$\\partial_t u - \\Delta u = 0$ 在 $\\mathbb{R}^n\\times(0,\\infty)$ 上的基本解为 ==$\\Phi(x,t) = (4\\pi t)^{-n/2}e^{-|x|^2/(4t)}$==，满足 $\\Phi > 0$、$\\int_{\\mathbb{R}^n}\\Phi(x,t)\\,\\mathrm{d}x = 1$、半群卷积 $\\Phi_t * \\Phi_s = \\Phi_{t+s}$ 与光滑化衰减 $\\|u(\\cdot,t)\\|_{L^\\infty} \\le (4\\pi t)^{-n/2}\\|u_0\\|_{L^1}$。\n- **调和函数均值定理**：若 $\\Delta u = 0$ 在 $\\Omega$ 内，则对任意 $\\overline{B(x_0,r)} \\subset \\Omega$ 有\n$$u(x_0) = \\frac{1}{|\\partial B(x_0,r)|}\\int_{\\partial B(x_0,r)} u\\,\\mathrm{d}S = \\frac{1}{|B(x_0,r)|}\\int_{B(x_0,r)} u\\,\\mathrm{d}x.$$\n- **Harnack 不等式**：若 $u \\ge 0$ 在 $B_R(x_0)$ 内调和，则对 $|x-x_0| = r < R$ 由 Poisson 核比值立得 ==$\\frac{R^{n-2}(R-r)}{(R+r)^{n-1}}u(x_0) \\le u(x) \\le \\frac{R^{n-2}(R+r)}{(R-r)^{n-1}}u(x_0)$==；令 $R\\to\\infty$ 立即秒证全空间有下界调和函数必为常数。",
+      "pitfall": "热核指数中把分母 $4t$ 错写成 $2t$ 或把维数因子 $(4\\pi t)^{-n/2}$ 漏掉 $4$；应用 Harnack 不等式时忘记检验 $u \\ge 0$ 的非负前提。",
+      "tags": [
+        "热核基本解",
+        "调和均值",
+        "Harnack不等式",
+        "Liouville定理"
+      ],
+      "cardId": "kc-ch6-2",
+      "textbookRef": {
+        "bookTitle": "UC Davis Hunter《PDE Notes》",
+        "topic": "Ch.5.1 Linear Heat Equation & Fundamental Solution",
+        "pdfUrl": "materials/uni-notes/uc-davis-hunter-pde-notes.pdf",
+        "docFile": "uc-davis-hunter-pde-notes.pdf",
+        "pageNum": 133,
+        "endPageNum": 143,
+        "totalPages": 242
+      }
+    },
+    {
+      "id": "ana-cram-28",
+      "categoryId": "corollaries",
+      "chapterId": "ch6",
+      "tier": "S",
+      "title": "Hardy 不等式最优常数 $\\frac{(n-2)^2}{4}$ 与 Rellich 紧嵌入",
+      "prompt": "写出 $n \\ge 3$ 维 Hardy 不等式及其一行平方展开证明，说明最优常数能否取到，并陈述 Rellich–Kondrachov 紧嵌入的严格次临界条件。",
+      "answerMarkdown": "- **高维 Hardy 不等式（2025 P2）**：对 $n \\ge 3$ 与任意 $u \\in C_c^\\infty(\\mathbb{R}^n)$（及 $\\dot{H}^1(\\mathbb{R}^n)$）有\n$$\\int_{\\mathbb{R}^n} |\\nabla u(x)|^2\\,\\mathrm{d}x \\ge \\frac{(n-2)^2}{4}\\int_{\\mathbb{R}^n} \\frac{|u(x)|^2}{|x|^2}\\,\\mathrm{d}x.$$\n  等价写为 $\\int \\frac{|u|^2}{|x|^2}\\,\\mathrm{d}x \\le \\frac{4}{(n-2)^2}\\int |\\nabla u|^2\\,\\mathrm{d}x$。\n- **一行平方展开证法**：展开 $0 \\le \\int_{\\mathbb{R}^n}\\left|\\nabla u + \\frac{n-2}{2}\\frac{x}{|x|^2}u\\right|^2\\,\\mathrm{d}x$，交叉项利用 $\\operatorname{div}\\left(\\frac{x}{|x|^2}\\right) = \\frac{n-2}{|x|^2}$ 分部积分立得。==最优常数 $\\frac{(n-2)^2}{4}$ 在 $\\dot{H}^1(\\mathbb{R}^n)\\setminus\\{0\\}$ 中不可达到==，需用截断径向函数 $|x|^{-(n-2)/2 + \\varepsilon}$ 逼近。\n- **Rellich–Kondrachov 紧嵌入**：设 $\\Omega \\subset \\mathbb{R}^n$ 为有界 $C^1$ 区域且 $1 \\le p < n$，则 ==$W^{1,p}(\\Omega) \\hookrightarrow L^q(\\Omega)$ 对所有严格次临界 $1 \\le q < p^* = \\frac{np}{n-p}$ 是紧嵌入==；临界情形 $q = p^*$ 因缩放集中而不再紧。",
+      "pitfall": "在 $n=2$ 维时常数 $\\frac{(n-2)^2}{4}=0$ 退化，经典无权 Hardy 失效；使用 Rellich 紧性时忘记检验区域 $\\Omega$ 有界及指标严格小于 $p^*$。",
+      "tags": [
+        "Hardy不等式",
+        "最优常数",
+        "Rellich紧嵌入",
+        "2025真题"
+      ],
+      "cardId": "kc-ch6-3",
+      "textbookRef": {
+        "bookTitle": "UC Davis Hunter《PDE Notes》",
+        "topic": "Ch.3.9–3.10 Rellich Compactness Results",
+        "pdfUrl": "materials/uni-notes/uc-davis-hunter-pde-notes.pdf",
+        "docFile": "uc-davis-hunter-pde-notes.pdf",
+        "pageNum": 77,
+        "endPageNum": 81,
+        "totalPages": 242
+      }
+    },
+    {
+      "id": "ana-cram-29",
+      "categoryId": "tables",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "实分析五大收敛模式蕴含关系与反例对照表",
+      "prompt": "梳理一致、a.e.、$L^p$、依测度与 $L^p$ 弱收敛之间的蕴含链条与精确反例。",
+      "answerMarkdown": "==判断极限交换之前须锁定收敛层级，切忌跨越无蕴含关系的推导链==：\n\n| 收敛模式 | 必备定量刻画 | 无条件推出的收敛 | 失效反例与补强条件 |\n| :--- | :--- | :--- | :--- |\n| 一致收敛 | $\\sup_X |f_n-f| \\to 0$ | 逐点、a.e.、依测度 | 无限测度上不推 $L^p$：$\\frac{1}{n}\\mathbf{1}_{[0,n]}$ |\n| 几乎处处 a.e. | $\\mu(\\{f_n\\not\\to f\\})=0$ | 有限测度上推依测度 | 无界域不推依测度：$\\mathbf{1}_{[n,n+1]}$；补强靠 DCT |\n| $L^p$ 强收敛 | $\\|f_n-f\\|_p \\to 0$ | 依测度、$L^p$ 弱、含 a.e. 子列 | 全列未必 a.e.：打字机列 |\n| 依测度收敛 | $\\forall\\varepsilon>0,\\,\\mu(\\{|f_n-f|>\\varepsilon\\})\\to 0$ | 存在 a.e. 收敛子列 | 既不推 a.e. 也不推 $L^p$：$n\\mathbf{1}_{(0,1/n)}$ |\n| $L^p$ 弱收敛 | $\\forall g\\in L^q,\\,\\int f_n g \\to \\int f g$ | 范数下界 $\\|f\\|_p \\le \\liminf\\|f_n\\|_p$ | 不推依测度：$\\sin(nx)$；加范数收敛则强收敛 |\n",
+      "pitfall": "在 $L^p$（$1<p<\\infty$）中忘记 Radon–Riesz 性质：$f_n \\rightharpoonup f$ 且 $\\|f_n\\|_p \\to \\|f\\|_p$ 才等价于强收敛，单凭弱收敛不能把非线性复合 $F(f_n)$ 直接取极限。",
+      "tags": [
+        "收敛对比表",
+        "打字机列",
+        "弱收敛",
+        "Radon-Riesz"
+      ],
+      "cardId": "kc-ch1-1",
+      "textbookRef": {
+        "bookTitle": "Axler《测度、积分与实分析》",
+        "topic": "Ch.2E–3B Egorov & Integral Convergence",
+        "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+        "docFile": "axler-measure-integration-real-analysis.pdf",
+        "pageNum": 77,
+        "endPageNum": 109,
+        "totalPages": 426
+      }
+    },
+    {
+      "id": "ana-cram-30",
+      "categoryId": "tables",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "三大积分极限定理与 Fubini–Tonelli 前提速查表",
+      "prompt": "横向对照 MCT、Fatou、DCT、Tonelli 与 Fubini 的成立前提、结论形态及考场高频扣分点。",
+      "answerMarkdown": "==积分号下取极限或交换累次积分，每一条都必须在卷面明示核验前提==：\n\n| 定理名称 | 必备前提 | 精确结论 | 高频失分陷阱 |\n| :--- | :--- | :--- | :--- |\n| 单调收敛 MCT | $0 \\le f_1 \\le f_2 \\le \\cdots$ 可测 | $\\lim\\int f_n = \\int \\lim f_n$ | 递减列须额外核验 $\\int f_1 < \\infty$ |\n| Fatou 引理 | $f_n \\ge 0$ 可测 | $\\int\\liminf f_n \\le \\liminf\\int f_n$ | 方向不可反；变号需可积下界 $-g$ |\n| 控制收敛 DCT | $f_n\\to f$ a.e. 且 $|f_n|\\le g\\in L^1$ | $\\lim\\int f_n = \\int f$ 且 $\\|f_n-f\\|_1\\to 0$ | 控制函数 $g$ 不得依赖 $n$ |\n| Tonelli 定理 | $f \\ge 0$ 乘积可测且双空间 $\\sigma$-有限 | $\\iint f = \\int\\!(\\int f\\,\\mathrm{d}\\nu)\\mathrm{d}\\mu$ | 仅限非负，允许值为 $+\\infty$ |\n| Fubini 定理 | $\\iint |f|\\,\\mathrm{d}(\\mu\\times\\nu) < \\infty$ | 几乎处处存在内积分且两次累次相等 | 跳过 Tonelli 绝对可积检验直接换序 |\n",
+      "pitfall": "遇到含参积分求导 $\\frac{\\mathrm{d}}{\\mathrm{d}t}\\int f(x,t)\\,\\mathrm{d}x$ 时，控制函数必须控制偏导数 $|\\partial_t f(x,t)| \\le g(x) \\in L^1$，不是只控制 $|f(x,t)|$。",
+      "tags": [
+        "极限定理表",
+        "MCT",
+        "DCT",
+        "Fubini-Tonelli"
+      ],
+      "cardId": "kc-ch1-2",
+      "textbookRef": {
+        "bookTitle": "Axler《测度、积分与实分析》",
+        "topic": "Ch.3A–3B & Ch.5B Limits of Integrals & Fubini",
+        "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+        "docFile": "axler-measure-integration-real-analysis.pdf",
+        "pageNum": 88,
+        "endPageNum": 150,
+        "totalPages": 426
+      }
+    },
+    {
+      "id": "ana-cram-31",
+      "categoryId": "tables",
+      "chapterId": "ch2",
+      "tier": "S",
+      "title": "Banach 四大定理与线性算子谱结构速查表",
+      "prompt": "对比 Hahn–Banach、一致有界、开映射、闭图像四大定理与点谱、连续谱、剩余谱的精确判定条件。",
+      "answerMarkdown": "==谱分析的第一步永远是区分自伴、紧算子与一般有界算子==：\n\n| 定理或谱类 | 核心前提或定义 | 关键推论 | 丘赛典型落点 |\n| :--- | :--- | :--- | :--- |\n| Hahn–Banach | 次线性泛函控制，无需完备 | 保范延拓与凸集超平面分离 | 对偶存在性、弱闭等价强闭 |\n| 一致有界性 | $X$ 完备、$\\{T_\\alpha\\}$ 逐点有界 | $\\sup_\\alpha \\|T_\\alpha\\| < \\infty$ | 傅里叶级数发散构造、弱收敛有界 |\n| 开映射 / 逆算子 | $X,Y$ 均完备、$T$ 有界满射 | $T$ 开映射；双射则 $T^{-1}$ 有界 | 两完备范数具可比性即等价 |\n| 闭图像定理 | $X,Y$ 均完备、图像闭 | $T$ 自动连续有界 | 对称算子全定义域即自动有界 |\n| 点谱 $\\sigma_p(T)$ | $\\ker(T-\\lambda I) \\ne \\{0\\}$ | $\\lambda$ 为特征值 | 紧算子所有非零谱点全属 $\\sigma_p$ |\n| 连续谱 $\\sigma_c(T)$ | 单射、值域稠密但不满 | 逆无界，近似特征列存在 | 自伴算子无剩余谱，只有 $\\sigma_p\\cup\\sigma_c$ |\n| 剩余谱 $\\sigma_r(T)$ | 单射且值域不稠密 | $\\bar{\\lambda}\\in\\sigma_p(T^*)$ | 右移算子 $0\\in\\sigma_r(S)$ |\n",
+      "pitfall": "对无界算子如微分算子误套 Hellinger–Toeplitz 定理；只有定义在整个 Hilbert 空间上的对称算子才自动有界自伴。",
+      "tags": [
+        "Banach四大定理",
+        "算子谱分类",
+        "自伴算子",
+        "对比表"
+      ],
+      "cardId": "kc-ch2-1",
+      "textbookRef": {
+        "bookTitle": "MIT 18.102 Functional Analysis",
+        "topic": "Ch.1 Banach Spaces & Ch.3 Spectrum",
+        "pdfUrl": "materials/uni-notes/mit-18102-functional-analysis-lec.pdf",
+        "docFile": "mit-18102-functional-analysis-lec.pdf",
+        "pageNum": 14,
+        "endPageNum": 34,
+        "totalPages": 176
+      }
+    },
+    {
+      "id": "ana-cram-32",
+      "categoryId": "tables",
+      "chapterId": "ch3",
+      "tier": "A",
+      "title": "傅里叶核心核函数与函数光滑度–系数衰减对照表",
+      "prompt": "对比 Dirichlet 核、Fejér 核、Poisson 核与高斯热核的 $L^1$ 范数和正性，并列出函数正则性与傅里叶系数衰减阶的对应表。",
+      "answerMarkdown": "==判定傅里叶级数收敛性，第一步查核函数是否构成好核，第二步查系数衰减阶==：\n\n| 核函数或函数类 | 表达式或定义 | 正性与 $L^1$ 范数 | 收敛与衰减性质 |\n| :--- | :--- | :--- | :--- |\n| Dirichlet 核 $D_N$ | $\\frac{\\sin((N+1/2)x)}{\\sin(x/2)}$ | 变号；$\\|D_N\\|_1 \\asymp \\frac{4}{\\pi^2}\\ln N$ | 存在连续函数逐点发散；跳点 Gibbs 过冲约 $8.95\\%$ |\n| Fejér 核 $F_N$ | $\\frac{1}{N+1}\\left(\\frac{\\sin((N+1)x/2)}{\\sin(x/2)}\\right)^2$ | 非负好核；$\\|F_N\\|_1 = 1$ | 连续函数 Cesàro 平均一致收敛 |\n| Poisson 核 $P_r$ | $\\frac{1-r^2}{1-2r\\cos x + r^2}$ | 非负好核；$\\|P_r\\|_1 = 1$ | 单位圆盘 Dirichlet 问题调和延拓 |\n| $f \\in L^1(\\mathbb{T})$ | 绝对可积 | — | $\\hat{f}(n) \\to 0$（Riemann–Lebesgue，无固定速度） |\n| 分段 $C^1$ 含跳跃 | 有限个第一类间断点 | — | $|\\hat{f}(n)| \\asymp |n|^{-1}$，跳点收敛到左右均值 |\n| $f \\in C^k(\\mathbb{T})$ | $k$ 阶连续可微 | — | $|\\hat{f}(n)| = o(|n|^{-k})$；$k\\ge 2$ 必绝对一致收敛 |\n| 解析带状延拓 | $|\\operatorname{Im} z| < a$ 全纯有界 | — | 指数衰减 $|\\hat{f}(n)| \\le C e^{-a'|n|}$ |\n",
+      "pitfall": "误把 $f \\in C(\\mathbb{T})$ 当作 $\\sum |\\hat{f}(n)| < \\infty$ 的充分条件；反过来，仅 $\\sum|\\hat{f}(n)|<\\infty$ 才保证傅里叶级数绝对一致收敛到连续函数。",
+      "tags": [
+        "Dirichlet核",
+        "Fejer核",
+        "Poisson核",
+        "系数衰减表"
+      ],
+      "cardId": "kc-ch3-1",
+      "textbookRef": {
+        "bookTitle": "Stein & Shakarchi《傅里叶分析导论》",
+        "topic": "Ch.2.4–2.5 Good Kernels & Fejér Theorem",
+        "pdfUrl": "materials/textbooks/stein-shakarchi-fourier-analysis.pdf",
+        "docFile": "stein-shakarchi-fourier-analysis.pdf",
+        "pageNum": 66,
+        "endPageNum": 75,
+        "totalPages": 326
+      }
+    },
+    {
+      "id": "ana-cram-33",
+      "categoryId": "tables",
+      "chapterId": "ch4",
+      "tier": "S",
+      "title": "复分析孤立奇点分类、留数与四大单连通自同构群对照表",
+      "prompt": "汇总三类孤立奇点的 Laurent 判别、高阶极点留数公式，以及 $\\mathbb{C}, \\mathbb{D}, \\mathbb{H}, \\widehat{\\mathbb{C}}$ 的共形自同构群。",
+      "answerMarkdown": "==共形映射题第一步识别区域拓扑类型，随后直接调用标准自同构群参数化==：\n\n| 对象或类别 | 精确特征或群表达式 | 核心定理或行为 | 考场实用公式 |\n| :--- | :--- | :--- | :--- |\n| 可去奇点 | 负幂项全为 $0$ | Riemann 判定：邻域有界即可去 | 补定义 $f(z_0)=a_0$ 后全纯 |\n| $m$ 阶极点 | $a_{-m}\\ne 0$，$n<-m$ 全为 $0$ | $|f(z)|\\to\\infty$ | $\\operatorname{Res}_{z_0} f = \\frac{1}{(m-1)!}\\lim_{z\\to z_0}\\frac{\\mathrm{d}^{m-1}}{\\mathrm{d}z^{m-1}}[(z-z_0)^m f(z)]$ |\n| 本性奇点 | 无穷多负幂项非零 | Casorati–Weierstrass 稠密；大 Picard 最多漏一值 | 留数常由展开乘积直接读 $a_{-1}$ |\n| $\\operatorname{Aut}(\\mathbb{C})$ | $az + b$（$a\\in\\mathbb{C}^*, b\\in\\mathbb{C}$） | 仅仿射线性映射 | 无穷远为单极点 |\n| $\\operatorname{Aut}(\\mathbb{D})$ | $e^{i\\theta}\\frac{z-a}{1-\\bar a z}$（$|a|<1$） | 保持双曲度量与圆周 | 3 个实自由度，可固定 $a\\mapsto 0$ 与切向 |\n| $\\operatorname{Aut}(\\mathbb{H})$ | $\\frac{az+b}{cz+d}$，$\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}\\in\\operatorname{PSL}(2,\\mathbb{R})$ | Cayley 变换 $z\\mapsto\\frac{z-i}{z+i}$ 映 $\\mathbb{H}\\to\\mathbb{D}$ | 实轴映为实轴，保持上半平面定向 |\n| $\\operatorname{Aut}(\\widehat{\\mathbb{C}})$ | Möbius 变换 $\\operatorname{PSL}(2,\\mathbb{C})$ | 唯一将任意三异点映为指定三异点 | 保交比与广义圆 |\n",
+      "pitfall": "在 $\\operatorname{Aut}(\\mathbb{H})$ 中错用行列式 $ad-bc < 0$ 的实矩阵会把上半平面映到下半平面；算二阶以上极点留数时常漏除 $(m-1)!$。",
+      "tags": [
+        "孤立奇点",
+        "留数公式",
+        "自同构群",
+        "共形映射表"
+      ],
+      "cardId": "kc-ch4-2",
+      "textbookRef": {
+        "bookTitle": "Ahlfors《复分析》3e",
+        "topic": "Ch.4.3 Singularities & Ch.4.5 Calculus of Residues",
+        "pdfUrl": "materials/textbooks/ahlfors-complex-analysis-3e.pdf",
+        "docFile": "ahlfors-complex-analysis-3e.pdf",
+        "pageNum": 140,
+        "endPageNum": 177,
+        "totalPages": 347
+      }
+    },
+    {
+      "id": "ana-cram-34",
+      "categoryId": "tables",
+      "chapterId": "ch5",
+      "tier": "A",
+      "title": "平面平衡点线性分类与非线性稳定性判据对照表",
+      "prompt": "用迹 $\\tau = \\operatorname{tr} A$ 与行列式 $\\Delta = \\det A$ 完整分类二维线性平衡点，并标出哪些情形不能依赖线性化判断非线性稳定性。",
+      "answerMarkdown": "==记住判别线 $\\tau^2 - 4\\Delta = 0$ 与非双曲警戒线 $\\tau = 0$ 或 $\\Delta = 0$==：\n\n| 平衡点类型 | $\\tau=\\operatorname{tr} A$ 与 $\\Delta=\\det A$ 条件 | 线性化拓扑等价性 | 非线性系统定性策略 |\n| :--- | :--- | :--- | :--- |\n| 鞍点 | $\\Delta < 0$（一正一负实根） | 双曲，Hartman–Grobman 成立 | 存在局部稳定与不稳定流形 |\n| 稳定节点 | $\\Delta > 0,\\; \\tau < 0,\\; \\tau^2 \\ge 4\\Delta$ | 双曲，渐近稳定 | 直接由线性部分定渐近稳定 |\n| 不稳定节点 | $\\Delta > 0,\\; \\tau > 0,\\; \\tau^2 \\ge 4\\Delta$ | 双曲，不稳定 | 直接由线性部分定不稳定 |\n| 稳定 / 不稳定焦点 | $\\Delta > 0,\\; \\tau^2 < 4\\Delta,\\; \\tau \\ne 0$ | 双曲，螺线收敛或发散 | 符号看 $\\tau<0$ 或 $\\tau>0$ |\n| 中心 | $\\Delta > 0,\\; \\tau = 0$（纯虚特征值） | **非双曲，线性化失效** | 须用首次积分、对称性或 Lyapunov 判定中心/焦点 |\n| 退化奇点 | $\\Delta = 0$（含零特征值） | **非双曲，线性化失效** | 中心流形约化或直接构造 Lyapunov 函数 |\n",
+      "pitfall": "看到特征值 $\\pm i$ 就断定非线性系统原点是中心；例如 $x'=-y-x^3, y'=x-y^3$ 线性部分为中心，但非线性系统取 $V=x^2+y^2$ 得 $\\dot{V}=-2(x^4+y^4)<0$，实为渐近稳定焦点。",
+      "tags": [
+        "相平面分类",
+        "Hartman-Grobman",
+        "非双曲点",
+        "Lyapunov"
+      ],
+      "cardId": "kc-ch5-2",
+      "textbookRef": {
+        "bookTitle": "Teschl《常微分方程与动力系统》",
+        "topic": "Ch.9 Stability, Hartman–Grobman & Lyapunov",
+        "pdfUrl": "materials/textbooks/teschl-ode-dynamical-systems.pdf",
+        "docFile": "teschl-ode-dynamical-systems.pdf",
+        "pageNum": 264,
+        "endPageNum": 286,
+        "totalPages": 364
+      }
+    },
+    {
+      "id": "ana-cram-35",
+      "categoryId": "tables",
+      "chapterId": "ch6",
+      "tier": "S",
+      "title": "三大经典线性 PDE 与一阶守恒律全景对比表",
+      "prompt": "从基本解、传播速度、光滑化效应和唯一性工具四个维度对比 Laplace、热、波动与 Burgers 方程。",
+      "answerMarkdown": "==三大线性 PDE 的物理机制截然不同，唯一性证明工具必须对号入座==：\n\n| 方程类型 | $\\mathbb{R}^n$ 基本解或显式解 | 传播速度与光滑性 | 唯一性与核心估计 |\n| :--- | :--- | :--- | :--- |\n| Laplace $-\\Delta u = 0$ | $n=2:\\,-\\frac{1}{2\\pi}\\ln|x|$；$n\\ge 3:\\,\\frac{1}{n(n-2)\\alpha(n)}|x|^{2-n}$ | 实解析（局部光滑化） | 均值定理、极值原理、Dirichlet 能量 $\\int|\\nabla u|^2$ |\n| 热方程 $u_t - \\Delta u = 0$ | $(4\\pi t)^{-n/2}e^{-|x|^2/(4t)}$ | **无穷速传播**；$t>0$ 立即 $C^\\infty$ | 抛物极值原理、Tychonoff 生长界 $e^{a|x|^2}$、能量衰减 |\n| 波动方程 $u_{tt} - c^2\\Delta u = 0$ | 1D d'Alembert；3D Kirchhoff 球面平均 | **有限速 $c$**；不光滑化；$n\\ge 3$ 奇数有强 Huygens | 守恒能量 $\\frac{1}{2}\\int(u_t^2+c^2|\\nabla u|^2)$ 与依赖锥唯一性 |\n| 无粘 Burgers $u_t + u u_x = 0$ | 隐式特征线 $u(x,t)=g(x-u t)$ | 有限时间 $T^* = (-\\inf g')^{-1}$ 出现激波 | Rankine–Hugoniot 跳条件与 Lax 熵条件 |\n",
+      "pitfall": "把二维波动方程误认为满足强 Huygens 原理；实际上由降维法知二维波动方程存在尾波效应，只有三维及以上奇数维才满足强 Huygens 原理。",
+      "tags": [
+        "三大PDE对比",
+        "基本解",
+        "有限传播速度",
+        "Huygens原理"
+      ],
+      "cardId": "kc-ch6-2",
+      "textbookRef": {
+        "bookTitle": "Evans《偏微分方程》2e",
+        "topic": "Ch.2 Laplace, Heat & Wave Equations",
+        "pdfUrl": "materials/textbooks/evans-partial-differential-equations.pdf",
+        "docFile": "evans-partial-differential-equations.pdf",
+        "pageNum": 55,
+        "endPageNum": 85,
+        "totalPages": 664
+      }
+    },
+    {
+      "id": "ana-cram-36",
+      "categoryId": "tables",
+      "chapterId": "ch6",
+      "tier": "S",
+      "title": "Sobolev 嵌入、Rellich 紧性与迹定理指标速查表",
+      "prompt": "一张表梳理 $W^{1,p}(\\Omega)$ 在 $p<n, p=n, p>n$ 及 $H_0^1$、迹算子、$H^{-1}$ 上的全部核心不等式与反例。",
+      "answerMarkdown": "==有界光滑域 $\\Omega \\subset \\mathbb{R}^n$ 上做变分与非线性 PDE 估计时，直接核对下表==：\n\n| 空间或参数区间 | 连续嵌入目标 | 紧嵌入范围 | 核心常数值与陷阱 |\n| :--- | :--- | :--- | :--- |\n| $1 \\le p < n$ | $W^{1,p}(\\Omega) \\hookrightarrow L^{p^*}(\\Omega)$，$p^*=\\frac{np}{n-p}$ | 严格次临界 $1 \\le q < p^*$ | 临界 $q=p^*$ 不紧；缩放集中反例 |\n| $p = n$ | $W^{1,n}(\\Omega) \\hookrightarrow L^q(\\Omega)$（$\\forall q < \\infty$） | 全部 $1 \\le q < \\infty$ | **不嵌入 $L^\\infty$**：$\\ln\\ln(1/|x|)$ |\n| $p > n$ | $W^{1,p}(\\Omega) \\hookrightarrow C^{0,\\,1-n/p}(\\bar\\Omega)$ | $C^{0,\\gamma}(\\bar\\Omega)$（$0\\le\\gamma < 1-n/p$） | 由 Arzelà–Ascoli 推紧性 |\n| $H_0^1(\\Omega)$ | Poincaré：$\\|u\\|_{L^2} \\le C_\\Omega \\|\\nabla u\\|_{L^2}$ | $H_0^1 \\hookrightarrow L^2$ 紧 | 仅需在一个方向有界；$C_\\Omega = \\lambda_1^{-1/2}$ |\n| 迹算子 $T$ | $W^{1,p}(\\Omega) \\to L^p(\\partial\\Omega)$ 有界 | $H^1(\\Omega)\\to L^2(\\partial\\Omega)$ 紧 | $\\ker T = W_0^{1,p}(\\Omega)$；$L^p$ 本身无迹 |\n| 对偶空间 $H^{-1}$ | $(H_0^1(\\Omega))^*$ | $L^2 \\hookrightarrow H^{-1}$ 紧 | 任何 $f\\in H^{-1}$ 可写为 $f_0 - \\operatorname{div} F$ |\n",
+      "pitfall": "在无界区域 $\\mathbb{R}^n$ 上直接套 Rellich 紧嵌入（平移不变性破坏紧性）或套标准 Poincaré 不等式（需有界或一维带状有界）。",
+      "tags": [
+        "Sobolev表",
+        "Rellich紧性",
+        "迹定理",
+        "Poincare不等式"
+      ],
+      "cardId": "kc-ch6-3",
+      "textbookRef": {
+        "bookTitle": "UC Davis Hunter《PDE Notes》",
+        "topic": "Ch.3.5–3.10 Sobolev Embeddings & Compactness",
+        "pdfUrl": "materials/uni-notes/uc-davis-hunter-pde-notes.pdf",
+        "docFile": "uc-davis-hunter-pde-notes.pdf",
+        "pageNum": 64,
+        "endPageNum": 81,
+        "totalPages": 242
+      }
+    },
+    {
+      "id": "ana-cram-37",
+      "categoryId": "playbooks",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "压轴套路一：积分无理性递推与高低切 / 远近切截断法",
+      "prompt": "遇到类似 2026 P1 无理性积分或 2025/2019 实分析不等式压轴题时，标准拆解步骤是什么？",
+      "answerMarkdown": "- **无理性递推模板（2026 P1）**：对 $I_n = \\frac{1}{n!}\\int_{-\\pi/2}^{\\pi/2} P(t)^n \\cos t\\,\\mathrm{d}t$（$P(t)=\\frac{\\pi^2}{4}-t^2$），利用 ==端点处 $P(\\pm\\frac{\\pi}{2})=0$ 连续两次分部积分消去边界项==，代入 $t^2 = \\frac{\\pi^2}{4}-P(t)$ 闭合整系数三项递推 $I_{n+1}=2(2n+1)I_n-\\pi^2 I_{n-1}$，最后由 $0 < q^n I_n \\le \\frac{2}{n!}(\\frac{q\\pi^2}{4})^n \\to 0$ 与正整数矛盾收尾。\n- **高度切分（层饼公式法）**：把 $f$ 拆成 $f_1 = f\\mathbf{1}_{\\{|f|>\\lambda/2\\}}$ 与 $f_2 = f\\mathbf{1}_{\\{|f|\\le\\lambda/2\\}}$，消去小值部分对 $\\{Mf > \\lambda\\}$ 的贡献，再套层饼公式 $\\int_0^\\infty |\\{Mf>\\lambda\\}|\\,\\mathrm{d}\\lambda$ 即得 $L\\log L$ 界。\n- **半径或频率切分优化**：在尺度 $R$ 处拆分近场与远场得到 $I \\le A R^\\alpha + B R^{-\\beta}$，对 $R$ 取极小值直接输出乘积型插值不等式（如 Nash 与 Gagliardo–Nirenberg）的最佳指数。",
+      "pitfall": "做无理性证明时忘记验证 $I_n > 0$，即严格大于 $0$ 而不是仅满足 $\\ge 0$，否则无法导出 $q^n I_n \\ge 1$ 的整数矛盾。",
+      "tags": [
+        "无理性递推",
+        "高度切分",
+        "频率优化",
+        "2026真题"
+      ],
+      "cardId": "kc-ch1-2",
+      "textbookRef": {
+        "bookTitle": "Axler《测度、积分与实分析》",
+        "topic": "Ch.3 Integration & Limit Estimates",
+        "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+        "docFile": "axler-measure-integration-real-analysis.pdf",
+        "pageNum": 88,
+        "endPageNum": 109,
+        "totalPages": 426
+      }
+    },
+    {
+      "id": "ana-cram-38",
+      "categoryId": "playbooks",
+      "chapterId": "ch2",
+      "tier": "S",
+      "title": "压轴套路二：闭子空间有限维四件套与紧扰动可逆三步法",
+      "prompt": "丘赛要求证明“某闭子空间必有限维”或“某积分/微分扰动算子可逆”时，如何快速选型并落地完整证明？",
+      "answerMarkdown": "- **闭子空间有限维四件套**：\n  1. ==Baire 纲找内点（2026/2022 P4）==：把闭子空间 $V$ 写成可数闭集并 $V = \\bigcup_{n=1}^\\infty V_n$（如次数 $\\le n$ 的多项式），由完备性必有 $V_{n_0}$ 含内点，结合线性性立得 $V = V_{n_0}$；\n  2. **Arzelà–Ascoli + Riesz 引理**：若 $V$ 的闭单位球一致有界且等度连续，则单位球紧故有限维；\n  3. **Grothendieck 正交基点估**：若闭子空间 $V \\subset L^2(\\mu)$ 落在 $L^\\infty$，由闭图像得 $\\|f\\|_\\infty \\le C\\|f\\|_2$，对任意标准正交组 $\\{e_1,\\dots,e_m\\}$ 估计 $\\sum |e_k(x)|^2 \\le C^2$ 再积分得 $m \\le C^2\\mu(X)$。\n- **算子可逆三步法（2024 P2）**：把 $T$ 写成 $I + K$；验证 $K$ 为 Hilbert–Schmidt 算子（傅里叶侧算 $\\iint |\\hat{g}(\\xi-\\eta)|^2(1+|\\xi|^2)^{-2}\\,\\mathrm{d}\\xi\\,\\mathrm{d}\\eta < \\infty$）故 $K$ 紧；由内积正定或能量符号证 $\\ker(I+K)=\\{0\\}$，套 ==Fredholm 二择一立得有界可逆==。",
+      "pitfall": "用 Grothendieck 正交基点估时直接对不可数个系数取上确界会破坏可测性，必须限定系数向量跑遍有理数球面 $\\mathbb{Q}^m \\cap S^{m-1}$ 这一可数稠密集。",
+      "tags": [
+        "有限维四件套",
+        "Fredholm三步法",
+        "Grothendieck技巧",
+        "2024真题"
+      ],
+      "cardId": "kc-ch2-3",
+      "textbookRef": {
+        "bookTitle": "Axler《测度、积分与实分析》",
+        "topic": "Ch.10C Compact Operators & Fredholm Alternative",
+        "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+        "docFile": "axler-measure-integration-real-analysis.pdf",
+        "pageNum": 327,
+        "endPageNum": 338,
+        "totalPages": 426
+      }
+    },
+    {
+      "id": "ana-cram-39",
+      "categoryId": "playbooks",
+      "chapterId": "ch3",
+      "tier": "A",
+      "title": "压轴套路三：磨光核逼近与周期傅里叶系数诊断流程",
+      "prompt": "如何构造标准磨光核 $\\rho_\\varepsilon$ 证明函数逼近，以及面对给定傅里叶系数列表时如何按四步迅速诊断原函数性质？",
+      "answerMarkdown": "- **标准磨光核三性质**：取 $\\rho \\in C_c^\\infty(B_1(0))$ 满足 $\\rho \\ge 0$ 与 $\\int\\rho = 1$，令 $\\rho_\\varepsilon(x) = \\varepsilon^{-n}\\rho(x/\\varepsilon)$。则 $f_\\varepsilon = \\rho_\\varepsilon * f \\in C^\\infty$，对 $f\\in L^p$（$1\\le p<\\infty$）有 $\\|f_\\varepsilon - f\\|_p \\to 0$，且在每个 Lebesgue 点处 ==$f_\\varepsilon(x) \\to f(x)$ 几乎处处成立==（2020 P1）。\n- **傅里叶系数四步诊断法（2020 P2）**：\n  1. **衰减底线**：检查 $\\hat{f}(n) \\to 0$（Riemann–Lebesgue 判 $L^1$）与 $\\sum |\\hat{f}(n)|^2 < \\infty$（Parseval 判 $L^2$）；\n  2. **连续与光滑**：检查 $\\sum |\\hat{f}(n)| < \\infty$（必为连续函数）与 $|\\hat{f}(n)| = O(|n|^{-k})$（关联 $C^{k-2}$ 或 Sobolev $H^s$ 正则性）；\n  3. **对称性配对**：实值函数 $\\hat{f}(-n) = \\overline{\\hat{f}(n)}$；偶函数系数纯实偶对称，奇函数系数纯虚奇对称；\n  4. **跳点渐近**：若 $f$ 仅含有限跳跃，分部积分主项为 $\\frac{1}{2\\pi i n}\\sum_j [f(x_j^+)-f(x_j^-)]e^{-2\\pi i n x_j}$。",
+      "pitfall": "误以为对 $L^\\infty(\\mathbb{R}^n)$ 函数仍有 $\\|\\rho_\\varepsilon * f - f\\|_\\infty \\to 0$；只有一致连续函数才有 $L^\\infty$ 逼近，一般 $L^\\infty$ 仅在弱*意义和 a.e. 意义收敛。",
+      "tags": [
+        "磨光核",
+        "系数诊断",
+        "2020真题",
+        "Lebesgue点"
+      ],
+      "cardId": "kc-ch3-2",
+      "textbookRef": {
+        "bookTitle": "Stein & Shakarchi《傅里叶分析导论》",
+        "topic": "Ch.3 Convergence of Fourier Series & Parseval",
+        "pdfUrl": "materials/textbooks/stein-shakarchi-fourier-analysis.pdf",
+        "docFile": "stein-shakarchi-fourier-analysis.pdf",
+        "pageNum": 90,
+        "endPageNum": 106,
+        "totalPages": 326
+      }
+    },
+    {
+      "id": "ana-cram-40",
+      "categoryId": "playbooks",
+      "chapterId": "ch4",
+      "tier": "S",
+      "title": "压轴套路四：复分析全纯刚性、阻尼因子与围道计数模板",
+      "prompt": "复分析压轴题给出增长界、穿孔域或无界带状域条件时，最稳妥的四类辅助构造是什么？",
+      "answerMarkdown": "- **多项式阶刚性**：整函数满足 $|f(z)| \\le C(1+|z|)^k$ 时，用 ==Cauchy 估计 $|f^{(m)}(0)| \\le \\frac{m!}{R^m}M(R) \\to 0$（$m>k$）== 立证 $f$ 为次数至多 $k$ 的多项式；若仅实部 $\\operatorname{Re} f(z) \\le C|z|^k$，则用 Borel–Carathéodory 或考虑 $e^{f(z)}$。\n- **无界带状 / 扇形域阻尼因子（Phragmén–Lindelöf）**：在水平带或开口角 $<\\pi/\\alpha$ 扇形内，构造 ==$F_\\varepsilon(z) = f(z) e^{-\\varepsilon z^\\alpha}$== 或 $f(z)e^{\\varepsilon z^2}$ 使无穷远处趋于 $0$，在有限截断矩形套最大模原理后再令 $\\varepsilon \\to 0^+$。\n- **零点计数双招**：边界主项压倒扰动项用 Rouché；求右半平面或象限零点数用辐角原理沿半圆弧与虚轴追踪 $\\Delta\\arg f$。\n- **单位圆盘刚性**：用盘自同构 $\\varphi_a$ 归一化参考点到原点后再套 Schwarz 引理，或拆出有限 Blaschke 因子消去全部已知零点。",
+      "pitfall": "用 Phragmén–Lindelöf 时把阻尼指数 $\\alpha$ 选得大于扇形容许临界阶 $\\pi/\\theta_0$，导致 $\\cos(\\alpha\\theta)$ 在扇形内变负，反而使阻尼因子发散。",
+      "tags": [
+        "Phragmen-Lindelof",
+        "Cauchy估计",
+        "复分析套路",
+        "Blaschke分解"
+      ],
+      "cardId": "kc-ch4-3",
+      "textbookRef": {
+        "bookTitle": "Ahlfors《复分析》3e",
+        "topic": "Ch.4.3 Maximum Principle & Phragmén–Lindelöf",
+        "pdfUrl": "materials/textbooks/ahlfors-complex-analysis-3e.pdf",
+        "docFile": "ahlfors-complex-analysis-3e.pdf",
+        "pageNum": 149,
+        "endPageNum": 153,
+        "totalPages": 347
+      }
+    },
+    {
+      "id": "ana-cram-41",
+      "categoryId": "playbooks",
+      "chapterId": "ch5",
+      "tier": "A",
+      "title": "压轴套路五：ODE 全局延拓、首次积分闭轨与 Massera 周期解",
+      "prompt": "如何系统证明非线性 ODE 解在全体实数上存在、保守振子全域周期，以及一维周期系存在周期解？",
+      "answerMarkdown": "- **全局存在排爆破标准链**：局部 Lipschitz 保证最大存在区间 $(T_-, T_+)$；要证 $T_+ = +\\infty$，只需构造径向无界能量或 Lyapunov 函数 $V(x)\\to\\infty$（$|x|\\to\\infty$），验证 ==$\\frac{\\mathrm{d}}{\\mathrm{d}t}V(x(t)) \\le C(1 + V(x(t)))$== 并套 Gronwall 推出解在有限时间保持有界，无法逃出紧集。\n- **保守系统全域周期轨（2020 P5 Duffing）**：对 $x'' + g(x) = 0$，写总能量 $E(x,y) = \\frac{1}{2}y^2 + G(x)$。若 $G(x)\\to +\\infty$（$|x|\\to\\infty$）且唯一临界点为原点极小值，则每条正能级曲线 $E=c>0$ 为紧致光滑闭曲线且不含平衡点，必为周期轨。\n- **标量周期系 Massera 定理（2022 P6）**：对 $x' = f(t,x)$（$f$ 关于 $t$ 周期 $T$），解不交性保证 Poincaré 映射 $P(x_0)=x(T;x_0)$ 严格递增；若存在有界正半轨，单调迭代列 $P^n(x_0)$ 必收敛到 $P$ 的不动点，从而给出周期解。",
+      "pitfall": "在二维及以上周期系统中直接套用标量 Massera 定理（二维需 Browder/Brouwer 不动点加正不变凸紧集，仅单条有界轨不足以单调收敛）。",
+      "tags": [
+        "全局存在性",
+        "首次积分",
+        "Massera定理",
+        "Poincare映射"
+      ],
+      "cardId": "kc-ch5-2",
+      "textbookRef": {
+        "bookTitle": "Teschl《常微分方程与动力系统》",
+        "topic": "Ch.12 Periodic Solutions & Poincaré Map",
+        "pdfUrl": "materials/textbooks/teschl-ode-dynamical-systems.pdf",
+        "docFile": "teschl-ode-dynamical-systems.pdf",
+        "pageNum": 326,
+        "endPageNum": 340,
+        "totalPages": 364
+      }
+    },
+    {
+      "id": "ana-cram-42",
+      "categoryId": "playbooks",
+      "chapterId": "ch5",
+      "tier": "A",
+      "title": "压轴套路六：Sturm–Liouville 变分特征值与 Sturm 比较证法",
+      "prompt": "遇到二阶线性 ODE 零点个数估计或特征值下界问题，如何用自伴化、Rayleigh 商和 Wronskian 积分一次解决？",
+      "answerMarkdown": "- **自伴正规化**：对 $a(x)u'' + b(x)u' + c(x)u = \\lambda u$，乘积分因子 $p(x) = \\exp\\left(\\int \\frac{b}{a}\\,\\mathrm{d}x\\right)$ 化为 ==$-(p(x)u')' + q(x)u = \\lambda w(x)u$==，立刻解锁正交性 $\\int_a^b w u_m u_n = 0$（$\\lambda_m \\ne \\lambda_n$）。\n- **Rayleigh 商估计基频**：对 Dirichlet 边值条件，乘 $u$ 分部积分得\n$$\\lambda_1 = \\inf_{u\\in H_0^1\\setminus\\{0\\}} \\frac{\\int_a^b (p|u'|^2 + q|u|^2)\\,\\mathrm{d}x}{\\int_a^b w|u|^2\\,\\mathrm{d}x}.$$\n  代入任意满足边值的测试函数（如 $\\sin\\frac{\\pi(x-a)}{b-a}$）立得 $\\lambda_1$ 显式上界。\n- **Sturm 比较 Wronskian 一步法**：比较 $u'' + q_1 u = 0$ 与 $v'' + q_2 v = 0$（$q_2 \\ge q_1$ 且不恒等），在 $u$ 的两相邻零点 $x_1 < x_2$ 间设 $u>0, v>0$，对 ==$(u'v - uv')' = (q_2 - q_1)uv \\ge 0$== 积分，左侧 $u'(x_2)v(x_2) - u'(x_1)v(x_1) \\le 0$ 导出矛盾，故 $v$ 在 $(x_1, x_2)$ 内必有零点。",
+      "pitfall": "在 Sturm 比较中误把 $q_2 \\ge q_1$ 方向搞反：势函数 $q$ 越大，解向轴弯曲越剧烈、振荡越快，相邻零点间距越小。",
+      "tags": [
+        "Sturm-Liouville",
+        "Sturm比较",
+        "Rayleigh商",
+        "零点估计"
+      ],
+      "cardId": "kc-ch5-3",
+      "textbookRef": {
+        "bookTitle": "Teschl《常微分方程与动力系统》",
+        "topic": "Ch.5 Sturm–Liouville Oscillation Theory",
+        "pdfUrl": "materials/textbooks/teschl-ode-dynamical-systems.pdf",
+        "docFile": "teschl-ode-dynamical-systems.pdf",
+        "pageNum": 170,
+        "endPageNum": 184,
+        "totalPages": 364
+      }
+    },
+    {
+      "id": "ana-cram-43",
+      "categoryId": "playbooks",
+      "chapterId": "ch6",
+      "tier": "S",
+      "title": "压轴套路七：Caccioppoli 截断能量法与 Lax–Milgram 弱解模板",
+      "prompt": "写出椭圆方程无界域梯度控制的 Caccioppoli 截断推导，以及有界域变分弱解套用 Lax–Milgram 的四步清单。",
+      "answerMarkdown": "- **Caccioppoli 局部截断模板**：对 $-\\Delta u = 0$（或散度型椭圆方程），取光滑截断 $\\eta \\in C_c^\\infty(B_{2R})$ 满足 $\\eta \\equiv 1$ on $B_R$ 且 $|\\nabla\\eta| \\le \\frac{2}{R}$。以测试函数 $\\varphi = \\eta^2 u$ 分部积分得\n$$\\int_{B_{2R}} \\eta^2 |\\nabla u|^2\\,\\mathrm{d}x = -2\\int_{B_{2R}} \\eta u \\nabla u \\cdot \\nabla\\eta\\,\\mathrm{d}x \\le \\frac{1}{2}\\int_{B_{2R}} \\eta^2|\\nabla u|^2\\,\\mathrm{d}x + 2\\int_{B_{2R}} |\\nabla\\eta|^2 u^2\\,\\mathrm{d}x.$$\n  把左侧半项吸收后立得 ==$\\int_{B_R}|\\nabla u|^2\\,\\mathrm{d}x \\le \\frac{16}{R^2}\\int_{B_{2R}\\setminus B_R}|u|^2\\,\\mathrm{d}x$==；若 $u\\in L^2(\\mathbb{R}^n)$，令 $R\\to\\infty$ 立即推出 $u \\equiv 0$。\n- **Lax–Milgram 四步标准书写**：1. 定义 Hilbert 空间 $H = H_0^1(\\Omega)$ 与双线性形式 $B[u,v]$；2. 用 Cauchy–Schwarz 证有界 $|B[u,v]| \\le C\\|u\\|_{H^1}\\|v\\|_{H^1}$；3. 用一致椭圆性加 Poincaré 不等式证矫顽 $B[u,u] \\ge \\beta\\|u\\|_{H^1}^2$；4. 验证右端泛函连续，套 Lax–Milgram 得弱解存在唯一。",
+      "pitfall": "在 Caccioppoli 推导中把测试函数选成 $\\eta u$ 而不是 $\\eta^2 u$，会导致右侧出现无法用带 $\\varepsilon$ 的 Young 不等式吸收的裸梯度项 $|\\nabla u|\\cdot|\\nabla\\eta|$。",
+      "tags": [
+        "Caccioppoli估计",
+        "截断测试函数",
+        "Lax-Milgram",
+        "Young吸收"
+      ],
+      "cardId": "kc-ch6-3",
+      "textbookRef": {
+        "bookTitle": "UC Davis Hunter《PDE Notes》",
+        "topic": "Ch.4.1–4.7 Variational Formulation & Lax–Milgram",
+        "pdfUrl": "materials/uni-notes/uc-davis-hunter-pde-notes.pdf",
+        "docFile": "uc-davis-hunter-pde-notes.pdf",
+        "pageNum": 97,
+        "endPageNum": 111,
+        "totalPages": 242
+      }
+    },
+    {
+      "id": "ana-cram-44",
+      "categoryId": "playbooks",
+      "chapterId": "ch4",
+      "tier": "S",
+      "title": "压轴套路八：清华总决赛 40 分钟演草与 30 分钟英文口试策略",
+      "prompt": "面对总决赛 4 道高难题目与评委现场追问，演草时间与英文黑板口述应如何布局以稳拿高分？",
+      "answerMarkdown": "- **40 分钟演草时间切分**：前 5 分钟通览全卷 4 题锁定 2 道最有把握的主攻题，用 25 分钟写出完备无漏洞的骨架证明，最后 10 分钟对另 2 题准备特例试探、必要条件与候选引理。\n- **30 分钟黑板英文口述四步**：\n  1. **明示前提与核心构造**：开场一句话说出核心工具，如 `We apply Fredholm alternative after verifying Hilbert–Schmidt compactness`；\n  2. **板书只写关键不等式与引理**：把冗长初等代数口述带过，确保评委一眼看到控制函数、截断核或辅助全纯函数；\n  3. ==主动回应条件退化追问==：评委极爱追问“去掉完备性/单连通/次临界会怎样”，随手备好反例库 $c_{00}$、$\\ln|z|$、$\\ln\\ln(1/|x|)$、打字机列、$\\mathbf{1}_{[n,n+1]}$；\n  4. **遇卡壳保持数学直觉输出**：立刻转向一维或光滑特例测试量纲缩放，切忌长时间沉默僵在黑板前。",
+      "pitfall": "口试时闷头在黑板上抄满初等计算而不报主思路，导致评委在 10 分钟内无法判断核心关键步是否成立，被迫频繁打断压缩剩余答题时间。",
+      "tags": [
+        "总决赛口试",
+        "英文答辩",
+        "反例库",
+        "时间管理"
+      ],
+      "cardId": "kc-ch4-1",
+      "textbookRef": {
+        "bookTitle": "2025 丘赛清华总决赛（个人赛）",
+        "topic": "2025 Analysis Individual Finals",
+        "pdfUrl": "materials/finals/individual_2025-Analysis_Individual_.pdf",
+        "docFile": "individual_2025-Analysis_Individual_.pdf",
+        "pageNum": 1,
+        "endPageNum": 1,
+        "totalPages": 1
+      }
+    }
+  ]
+}

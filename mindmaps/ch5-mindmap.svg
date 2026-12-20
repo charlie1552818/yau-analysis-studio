@@ -19,37 +19,37 @@
 <path d="M 622.4 434.0 L 660.4 434.0 L 660.4 476.0 L 698.4 476.0" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.52"/>
 <rect x="42.0" y="260.0" width="290.0" height="60" fill="#1B365D" stroke="#0F172A" stroke-width="1.2"/>
 <text x="187.0" y="296.0" text-anchor="middle" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="15.5" font-weight="700" fill="#FFFDF9">Module 5 · 常微分方程</text>
-<rect x="408.0" y="127.0" width="146.6" height="38" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.65"/>
-<text x="424.0" y="151.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#1E40AF">适定性与延拓理论</text>
-<rect x="698.4" y="88.0" width="328.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="408.0" y="127.0" width="146.6" height="38" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="适定性与延拓理论"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="适定性与延拓理论" x="424.0" y="151.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#1E40AF">适定性与延拓理论</text>
+<rect x="698.4" y="88.0" width="328.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="Picard 迭代、压缩映射存在唯一性与 Peano 存在性"/>
 <rect x="698.4" y="88.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="712.4" y="108.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Picard 迭代、压缩映射存在唯一性与 Peano 存在性</text>
-<rect x="698.4" y="130.0" width="334.1" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="Picard 迭代、压缩映射存在唯一性与 Peano 存在性" x="712.4" y="108.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Picard 迭代、压缩映射存在唯一性与 Peano 存在性</text>
+<rect x="698.4" y="130.0" width="334.1" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="Gronwall 不等式、最大存在区间与解对初值光滑依赖"/>
 <rect x="698.4" y="130.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="712.4" y="150.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18" data-latex="Gronwall 不等式 $u(t)\le C\exp(\int_{t_0}^t \beta(s)\,\mathrm{d}s)$">Gronwall 不等式、最大存在区间与解对初值光滑依赖</text>
-<rect x="698.4" y="172.0" width="343.0" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="Gronwall 不等式、最大存在区间与解对初值光滑依赖" x="712.4" y="150.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18" data-latex="Gronwall 不等式 $u(t)\le C\exp(\int_{t_0}^t \beta(s)\,\mathrm{d}s)$">Gronwall 不等式、最大存在区间与解对初值光滑依赖</text>
+<rect x="698.4" y="172.0" width="343.0" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="Liouville 朗斯基行列式公式 W&#x27;(t) = tr(A(t)) W(t)"/>
 <rect x="698.4" y="172.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="712.4" y="192.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18" data-latex="Liouville 公式 $W(t)=W(t_0)\exp(\int_{t_0}^t \operatorname{tr}A(s)\,\mathrm{d}s)$">Liouville 朗斯基行列式公式 W'(t) = tr(A(t)) W(t)</text>
-<rect x="408.0" y="271.0" width="160.7" height="38" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.65"/>
-<text x="424.0" y="295.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#0F766E">线性系统与平面相图</text>
-<rect x="698.4" y="232.0" width="361.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="Liouville 朗斯基行列式公式 W&#x27;(t) = tr(A(t)) W(t)" x="712.4" y="192.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18" data-latex="Liouville 公式 $W(t)=W(t_0)\exp(\int_{t_0}^t \operatorname{tr}A(s)\,\mathrm{d}s)$">Liouville 朗斯基行列式公式 W'(t) = tr(A(t)) W(t)</text>
+<rect x="408.0" y="271.0" width="160.7" height="38" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-2" data-node-label="线性系统与平面相图"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-2" data-node-label="线性系统与平面相图" x="424.0" y="295.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#0F766E">线性系统与平面相图</text>
+<rect x="698.4" y="232.0" width="361.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-2" data-node-label="常系数矩阵指数 exp(tA)、Jordan 块与稳定/不稳定流形"/>
 <rect x="698.4" y="232.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="712.4" y="252.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">常系数矩阵指数 exp(tA)、Jordan 块与稳定/不稳定流形</text>
-<rect x="698.4" y="274.0" width="285.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-2" data-node-label="常系数矩阵指数 exp(tA)、Jordan 块与稳定/不稳定流形" x="712.4" y="252.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">常系数矩阵指数 exp(tA)、Jordan 块与稳定/不稳定流形</text>
+<rect x="698.4" y="274.0" width="285.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-2" data-node-label="周期系统 Floquet 乘子与 Hill 方程参数共振"/>
 <rect x="698.4" y="274.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="712.4" y="294.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">周期系统 Floquet 乘子与 Hill 方程参数共振</text>
-<rect x="698.4" y="316.0" width="393.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-2" data-node-label="周期系统 Floquet 乘子与 Hill 方程参数共振" x="712.4" y="294.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">周期系统 Floquet 乘子与 Hill 方程参数共振</text>
+<rect x="698.4" y="316.0" width="393.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-2" data-node-label="Lyapunov 直接法、LaSalle 不变原理与 Poincaré-Bendixson"/>
 <rect x="698.4" y="316.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="712.4" y="336.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Lyapunov 直接法、LaSalle 不变原理与 Poincaré-Bendixson</text>
-<rect x="408.0" y="415.0" width="214.4" height="38" fill="#FFFBEB" stroke="#B45309" stroke-width="1.65"/>
-<text x="424.0" y="439.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#B45309">二阶振荡与 Sturm-Liouville</text>
-<rect x="698.4" y="376.0" width="228.4" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-2" data-node-label="Lyapunov 直接法、LaSalle 不变原理与 Poincaré-Bendixson" x="712.4" y="336.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Lyapunov 直接法、LaSalle 不变原理与 Poincaré-Bendixson</text>
+<rect x="408.0" y="415.0" width="214.4" height="38" fill="#FFFBEB" stroke="#B45309" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-3" data-node-label="二阶振荡与 Sturm-Liouville"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-3" data-node-label="二阶振荡与 Sturm-Liouville" x="424.0" y="439.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#B45309">二阶振荡与 Sturm-Liouville</text>
+<rect x="698.4" y="376.0" width="228.4" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-3" data-node-label="Sturm 比较定理与零点交错分离性"/>
 <rect x="698.4" y="376.0" width="3.5" height="32" fill="#B45309"/>
-<text x="712.4" y="396.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Sturm 比较定理与零点交错分离性</text>
-<rect x="698.4" y="418.0" width="344.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-3" data-node-label="Sturm 比较定理与零点交错分离性" x="712.4" y="396.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Sturm 比较定理与零点交错分离性</text>
+<rect x="698.4" y="418.0" width="344.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-3" data-node-label="正则 Sturm-Liouville 自伴性、实特征值与正交完备性"/>
 <rect x="698.4" y="418.0" width="3.5" height="32" fill="#B45309"/>
-<text x="712.4" y="438.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">正则 Sturm-Liouville 自伴性、实特征值与正交完备性</text>
-<rect x="698.4" y="460.0" width="241.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-3" data-node-label="正则 Sturm-Liouville 自伴性、实特征值与正交完备性" x="712.4" y="438.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">正则 Sturm-Liouville 自伴性、实特征值与正交完备性</text>
+<rect x="698.4" y="460.0" width="241.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-3" data-node-label="Green 函数构造与一维特征函数展开"/>
 <rect x="698.4" y="460.0" width="3.5" height="32" fill="#B45309"/>
-<text x="712.4" y="480.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Green 函数构造与一维特征函数展开</text>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-3" data-node-label="Green 函数构造与一维特征函数展开" x="712.4" y="480.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Green 函数构造与一维特征函数展开</text>
 </svg>
