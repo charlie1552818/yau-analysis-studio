@@ -1,0 +1,819 @@
+{
+  "version": "2026-12-20-v1",
+  "siteId": "yau-analysis-studio",
+  "title": "丘赛分析与微分方程四大核心通法专题",
+  "subtitle": "以 2026 第十七届丘赛半决赛第 1 题（积分递推与 $\\pi^2$ 无理性）为起点母题，贯通测度极限、复围道计数、能量极值估计与紧性变分弱解四大通用引擎",
+  "sidebarTitle": "四大核心通法",
+  "sidebarSubtitle": "2026 半决赛第 1 题 · 分析四大引擎",
+  "anchorPaperId": 1,
+  "anchorQuestionIndex": 0,
+  "anchorQuestionId": "ana-wr-2026-q1",
+  "anchorQuestionLabel": "2026 半决赛第 1 题（$I_n$ 递推与 $\\pi^2\\notin\\mathbb{Q}$）",
+  "selectionMatrix": {
+    "title": "考场 4 大分析与微分方程工具选型速查矩阵",
+    "headers": [
+      "题型与分析结构特征",
+      "首选主力通法",
+      "快速验算 / 补强工具",
+      "高频扣分与避坑点"
+    ],
+    "rows": [
+      [
+        "积分极限交换、含参渐近、正测度结构、$L^p$ 极值与无理性估计",
+        "01 积分极限定理与截断逼近（DCT / Fatou / MCT）",
+        "Tonelli 先验绝对可积 + 磨光核 / 端点分部积分",
+        "套 DCT 必须显式写出与 $n$ 无关的可积大帽子 $g\\in L^1$；Fatou 不等号方向永为 $\\int\\liminf \\le \\liminf\\int$"
+      ],
+      [
+        "全纯/亚纯零点计数、整函数刚性、圆盘/环域模估计、广义积分",
+        "02 复围道、Rouché 零点计数与 Schwarz 引理",
+        "调和延拓均值定理 + Hadamard 三圆/三线比较",
+        "Rouché 须在边界验证严格不等式 $|g| < |f|$；无界带状域先乘阻尼因子 $e^{\\varepsilon z^2}$ 再用最大模"
+      ],
+      [
+        "ODE 全局存在唯一、PDE 有限传播速度、局部梯度估计、比较刚性",
+        "03 能量估计、极值原理与 Gronwall 唯一性",
+        "光滑截断 $\\eta^2 u$ + 带 $\\varepsilon$ 的 Young 吸收",
+        "仅局部 Lipschitz 不保全局存在，须由 Gronwall 或守恒能量排爆破；能量交叉项别忘调 $\\varepsilon$ 吸收至左侧"
+      ],
+      [
+        "闭子空间有限维、积分/微分算子可逆、非线性 PDE 弱解存在性",
+        "04 紧性论证（Arzelà–Ascoli / Rellich）与变分弱解",
+        "Baire 纲定理 + Fredholm 二择一 + Hilbert–Schmidt",
+        "无限维闭单位球不紧，抽强收敛子列必须核对等度连续或次临界 $q < p^*$；无界算子自伴须证 $D(A^*)=D(A)$"
+      ]
+    ]
+  },
+  "methods": [
+    {
+      "id": "ana-cm-01-limit-truncation",
+      "code": "01",
+      "shortTitle": "积分极限定理与截断逼近",
+      "sidebarHint": "DCT / Fatou / MCT 与分部递推",
+      "title": "1. 积分极限定理与截断逼近（DCT / Fatou / MCT）",
+      "badge": "实分析基石 · 首选",
+      "tone": "accent",
+      "summary": "针对丘赛高频的积分极限、渐近估计与无理性证明（如 2026 P1），通过端点归零分部积分、尺度截断分解与控制收敛/Fatou 夹逼，把复杂极限化为可精确控界的初等积分。",
+      "derivationMarkdown": "### 核心定位：2026 半决赛第 1 题与实分析积分估计的统一骨架\n\n无论面对 2026 第十七届半决赛第 1 题的递推积分 $I_n = \\frac{1}{n!}\\int_{-\\pi/2}^{\\pi/2}(\\frac{\\pi^2}{4}-t^2)^n\\cos t\\,\\mathrm{d}t$，还是 2020 P1 的磨光逼近、2022 Ind P1 的 Brezis–Lieb 引理、2025 Overall P1 的 $L\\log L$ 极大函数估计，实分析的核心操作都可以归结为**三条纪律**：\n\n#### 1. 端点归零分部积分 + 阶乘压制（2026 P1 完整示范）\n记 $P(t) = \\frac{\\pi^2}{4} - t^2$，在端点 $t=\\pm\\frac{\\pi}{2}$ 处 $P(\\pm\\frac{\\pi}{2})=0$。连续两次分部积分消去边界项：\n$$I_{n+1} = \\frac{2}{n!}\\int_{-\\pi/2}^{\\pi/2}\\left(P(t)^n - 2nt^2 P(t)^{n-1}\\right)\\cos t\\,\\mathrm{d}t.$$\n代入代数恒等式 $t^2 = \\frac{\\pi^2}{4} - P(t)$ 立即闭合为三项整系数递推 $I_{n+1} = 2(2n+1)I_n - \\pi^2 I_{n-1}$。配合初值 $I_0=2, I_1=4$ 推出 $I_n\\in\\mathbb{Z}[\\pi^2]$（次数 $\\le\\lfloor n/2\\rfloor$）。若 $\\pi^2=p/q$，则 $q^n I_n\\in\\mathbb{Z}_+$，却又满足直接上界：\n$$0 < q^n I_n \\le \\frac{2}{n!}\\left(\\frac{q\\pi^2}{4}\\right)^n \\xrightarrow{n\\to\\infty} 0,$$\n阶乘 $n!$ 压死任意指数增长，即刻导出矛盾!\n\n#### 2. 三大极限定理的精准分工与反例排雷\n- **单调收敛定理（MCT）**：非负单增 $0\\le f_n \\uparrow f \\implies \\int f_n \\to \\int f$（允许 $+\\infty$）。递减列须额外核对 $\\int f_1 < \\infty$。\n- **Fatou 引理**：仅需 $f_n\\ge 0$ 即得 $\\int\\liminf f_n \\le \\liminf\\int f_n$。当出现质量平移逃逸（$\\mathbf{1}_{[n,n+1]}$）或缩宽尖峰（$n\\mathbf{1}_{(0,1/n)}$）时取严格不等号；常用于由稠密光滑逼近列把 $H^1$ 范数或 Hardy 不等式下传至极限函数（2025 P2）。\n- **控制收敛定理（DCT）**：须显式构造与 $n$ 无关的可积上控制函数 $|f_n|\\le g\\in L^1$。在 Brezis–Lieb 引理中，借助初等截断 $W_k^\\varepsilon := (||f_k|^q-|f_k-f|^q-|f|^q| - \\varepsilon|f_k-f|^q)_+ \\le C_\\varepsilon|f|^q\\in L^1$，人为造出固定大帽子 $C_\\varepsilon|f|^q$ 后套 DCT，再令 $\\varepsilon\\to 0$!\n\n#### 3. 截断切分技巧（高低切 / 近远切）\n- **高度切分**（2025 Overall P1）：将 $f$ 按阈值 $\\lambda/2$ 切为 $f\\mathbf{1}_{\\{|f|>\\lambda/2\\}} + f\\mathbf{1}_{\\{|f|\\le\\lambda/2\\}}$，把弱 $(1,1)$ 估计配合层饼公式 $\\int_0^\\infty |\\{Mf>\\lambda\\}|\\,\\mathrm{d}\\lambda$ 积分出 $L\\log L$ 界。\n- **空间/频域切分**（2019 P2 2D Nash 不等式、2024 Ind P4 驻相估计）：在半径 $R$（或 $\\delta=\\lambda^{-1/2}$）处把积分拆成近场直接估与远场分部积分/高阶范数估，再对切分半径做均值不等式优化即出最佳常数与最佳衰减阶。",
+      "textbookRefs": [
+        {
+          "id": "ana-cm1-axler-ch3",
+          "bookTitle": "Axler《测度、积分与实分析》",
+          "section": "Ch.3A–3B MCT, Fatou & Dominated Convergence Theorem",
+          "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+          "docFile": "axler-measure-integration-real-analysis.pdf",
+          "pageNum": 88,
+          "endPageNum": 109,
+          "totalPages": 426,
+          "highlightNote": "PDF 第 88–109 页系统呈现单调收敛、Fatou 引理、有界与控制收敛定理的完整证明与经典反例。",
+          "previewClips": [
+            {
+              "page": 92,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            },
+            {
+              "page": 105,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            }
+          ]
+        },
+        {
+          "id": "ana-cm1-ustc-yu",
+          "bookTitle": "中科大于树澄《实分析讲义》",
+          "section": "Lebesgue 积分极限定理、Fubini 与磨光逼近",
+          "pdfUrl": "materials/uni-notes/ustc-yu-shucheng-real-analysis.pdf",
+          "docFile": "ustc-yu-shucheng-real-analysis.pdf",
+          "pageNum": 61,
+          "endPageNum": 88,
+          "totalPages": 155,
+          "highlightNote": "中文讲义清晰归纳积分收敛定理、$L^p$ 不等式与 Fubini 换序检验流程，适合快速对照。",
+          "previewClips": [
+            {
+              "page": 65,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            },
+            {
+              "page": 84,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            }
+          ]
+        },
+        {
+          "id": "ana-cm1-xie1",
+          "bookTitle": "谢惠民《数学分析习题课讲义》上册",
+          "section": "第 2 章 数列极限、Stolz 与阶乘/积分渐近估计",
+          "pdfUrl": "materials/textbooks/xie-huimin-analysis-problems-vol1.pdf",
+          "docFile": "xie-huimin-analysis-problems-vol1.pdf",
+          "pageNum": 29,
+          "endPageNum": 53,
+          "totalPages": 442,
+          "highlightNote": "收录大量经典积分递推与阶乘阶数比较技巧，直连 2026 P1 无理性证明思路。",
+          "previewClips": [
+            {
+              "page": 43,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            },
+            {
+              "page": 48,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "rudin-pma-sol-0066",
+          "bookId": "rudin-pma-sol",
+          "bookTitle": "Rudin《数学分析原理》全题与解答",
+          "chapterTitle": "Chapter",
+          "number": "Problem 6.10",
+          "title": "Problem 6.10 · Problem 6.10: Let p, q ∈(1, ∞) satisfy 1 p + 1 q",
+          "reason": "【$L^p$ 估计核心】Rudin PMA Problem 6.10：从 Young 不等式导出 Hölder 不等式（附同页完整详答）",
+          "pdfPath": "materials/textbooks/rudin-pma-full-solutions.pdf",
+          "page": 57,
+          "totalPages": 107,
+          "clips": [
+            {
+              "page": 57,
+              "y0": 0.1795,
+              "y1": 0.4295
+            }
+          ],
+          "hasSolution": true,
+          "solutionPdfPath": "materials/textbooks/rudin-pma-full-solutions.pdf",
+          "solutionPage": 57,
+          "solutionTotalPages": 107,
+          "solutionLabel": "同页附完整解答 · P.57",
+          "solutionClips": [
+            {
+              "page": 57,
+              "y0": 0.1795,
+              "y1": 0.4295
+            }
+          ]
+        },
+        {
+          "id": "rudin-pma-sol-0072",
+          "bookId": "rudin-pma-sol",
+          "bookTitle": "Rudin《数学分析原理》全题与解答",
+          "chapterTitle": "Chapter",
+          "number": "Problem 7.5",
+          "title": "Problem 7.5 · Problem 7.5: For x ∈(0, 1) and n ∈N, define fn(x",
+          "reason": "【极限交换反例】Rudin PMA Problem 7.5：构造移动窄峰函数列对比逐点收敛与一致收敛（附详答）",
+          "pdfPath": "materials/textbooks/rudin-pma-full-solutions.pdf",
+          "page": 68,
+          "totalPages": 107,
+          "clips": [
+            {
+              "page": 68,
+              "y0": 0.5363,
+              "y1": 0.8245
+            }
+          ],
+          "hasSolution": true,
+          "solutionPdfPath": "materials/textbooks/rudin-pma-full-solutions.pdf",
+          "solutionPage": 68,
+          "solutionTotalPages": 107,
+          "solutionLabel": "同页附完整解答 · P.68",
+          "solutionClips": [
+            {
+              "page": 68,
+              "y0": 0.5363,
+              "y1": 0.8245
+            }
+          ]
+        },
+        {
+          "id": "stein-fourier-0033",
+          "bookId": "stein-fourier",
+          "bookTitle": "Stein & Shakarchi《傅里叶分析导论》",
+          "chapterTitle": "Chapter",
+          "number": "Problem 15",
+          "title": "Problem 15 · 15. Prove that the Fej´er kernel is given by FN(",
+          "reason": "【好核逼近计算】Stein Ch.2 Ex.15：推导 Fejér 核闭合公式并验证非负归一化好核条件",
+          "pdfPath": "materials/textbooks/stein-shakarchi-fourier-analysis.pdf",
+          "page": 80,
+          "totalPages": 326,
+          "clips": [
+            {
+              "page": 80,
+              "y0": 0.1396,
+              "y1": 0.4759
+            }
+          ],
+          "hasSolution": false
+        },
+        {
+          "id": "stein-fourier-0084",
+          "bookId": "stein-fourier",
+          "bookTitle": "Stein & Shakarchi《傅里叶分析导论》",
+          "chapterTitle": "Chapter",
+          "number": "Problem 11",
+          "title": "Problem 11 · 11. Show that if u(x, t) = (f ∗Ht)(x) where Ht i",
+          "reason": "【热核磨光逼近】Stein Ch.4 Ex.11：证明热核卷积 $H_t*f$ 在 $L^2$ 与连续点处逼近初值",
+          "pdfPath": "materials/textbooks/stein-shakarchi-fourier-analysis.pdf",
+          "page": 141,
+          "totalPages": 326,
+          "clips": [
+            {
+              "page": 141,
+              "y0": 0.3455,
+              "y1": 0.4476
+            }
+          ],
+          "hasSolution": false
+        }
+      ]
+    },
+    {
+      "id": "ana-cm-02-complex-contour-rouche",
+      "code": "02",
+      "shortTitle": "复围道、Rouché 计数与 Schwarz 引理",
+      "sidebarHint": "辐角原理 / 三圆三线 / Blaschke",
+      "title": "2. 复围道、Rouché 零点计数与 Schwarz 引理",
+      "badge": "复分析核心引擎",
+      "tone": "info",
+      "summary": "利用全纯与调和函数的超强刚性，把零点计数、整函数唯一性、环形/带状域模增长估计与边界测度问题转化为围道留数、辐角绕数、径向调和比较与圆盘自同构。",
+      "derivationMarkdown": "### 核心定位：把局部解析性放大为全局几何刚性\n\n复分析在丘赛笔试与总决赛中占比高达 $20\\%$ 以上（2026 P3、2025 P3/P4、2023 P5、2022 P2、2021 P4/P5、2020 P4/P6），其核心工具高度浓缩为四大套路：\n\n#### 1. 辐角原理与 Rouché 零点计数\n对无边界零极点的亚纯函数 $f$：\n$$\\frac{1}{2\\pi i}\\oint_{\\partial\\Omega}\\frac{f'(z)}{f(z)}\\,\\mathrm{d}z = N_0 - N_p.$$\n只要在边界 $\\partial\\Omega$ 上严格满足 $|g(z)| < |f(z)|$，连续同伦 $f_t = f + tg$（$t\\in[0,1]$）永不触碰原点，绕数恒为整数故保持不变，从而 $Z_{f+g} = Z_f$。做题时务必先选出边界上**模长绝对占优的单主项** $f$，再验算余项 $|g| < |f|$。\n\n#### 2. Schwarz 引理、圆盘自同构与 Blaschke 乘积（2020 P6 / 2022 Ind P2）\n单位圆盘的双全纯自同构全部形如 $\\varphi_a(z) = e^{i\\theta}\\frac{z-a}{1-\\bar{a}z}$（$|a|<1$）。\n- **Riemann 映射满射性**：若 $f:\\Omega\\to\\mathbb{D}$ 漏掉一点 $w_0$，经 $\\varphi_{w_0}$ 移到原点开平方再移回，由 Schwarz 引理 $|\\Psi'(0)| < 1$ 严格增大 $|f'(z_0)|$，导出矛盾!\n- **过原点 Blaschke 乘积保 $S^1$ 测度（2020 P6）**：任取 $\\phi\\in C(S^1)$ 作圆盘调和延拓 $\\tilde{\\phi}$，因全纯复合保调和且 $f(0)=0$，均值性质一行给出 $\\frac{1}{2\\pi}\\int_{S^1}\\phi\\circ f = (\\tilde{\\phi}\\circ f)(0) = \\tilde{\\phi}(0) = \\frac{1}{2\\pi}\\int_{S^1}\\phi$。\n\n#### 3. 次调和比较与 Hadamard 三圆 / 三线定理（2025 P3 / 2021 P5）\n- **环形域三圆定理**：减掉在内外圆周上取值相等的径向调和函数 $a\\ln|z|+b$，套次调和极大值原理即得 $M(r)$ 关于 $\\ln r$ 凸；二维中 $\\ln r$ 在 $0$ 与 $\\infty$ 双端发散，立即锁死穿孔平面 $\\mathbb{R}^2\\setminus\\{0\\}$ 上有上界次调和函数必恒常。\n- **无界带状域三线定理**：归一化边界上界为 $1$ 后，乘高斯阻尼 $e^{\\varepsilon(z^2-1)}$ 压制 $y\\to\\pm\\infty$，对有界矩形套最大模后再令 $\\varepsilon\\to 0^+$。\n\n#### 4. Cauchy–Pompeiu 非齐次 $\\bar{\\partial}$ 公式（2026 P3）\n牢记面积元换算 $\\mathrm{d}\\zeta\\wedge\\mathrm{d}\\bar{\\zeta} = -2i\\,\\mathrm{d}x\\wedge\\mathrm{d}y$，用光滑截断拆出紧支主部并挖去 $\\varepsilon$-小圆盘套 Stokes 定理，边界负定向与外微分符号双重抵消，精确恢复 $\\partial_{\\bar{z}}g = f$。",
+      "textbookRefs": [
+        {
+          "id": "ana-cm2-ahlfors-res",
+          "bookTitle": "Ahlfors《复分析》3e",
+          "section": "Ch.4.5–4.6 Calculus of Residues, Argument Principle & Harmonic Functions",
+          "pdfUrl": "materials/textbooks/ahlfors-complex-analysis-3e.pdf",
+          "docFile": "ahlfors-complex-analysis-3e.pdf",
+          "pageNum": 164,
+          "endPageNum": 190,
+          "totalPages": 347,
+          "highlightNote": "官方指定复分析圣经：第 164–190 页覆盖留数、辐角原理、Rouché、均值定理与圆盘 Poisson 积分。",
+          "previewClips": [
+            {
+              "page": 169,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            },
+            {
+              "page": 185,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            }
+          ]
+        },
+        {
+          "id": "ana-cm2-howell-rouche",
+          "bookTitle": "Howell《复分析开放教材》",
+          "section": "Ch.8.7 Argument Principle & Rouché + Ch.9.2 Bilinear Maps",
+          "pdfUrl": "materials/textbooks/howell-complex-analysis.pdf",
+          "docFile": "howell-complex-analysis.pdf",
+          "pageNum": 282,
+          "endPageNum": 301,
+          "totalPages": 471,
+          "highlightNote": "附大量 Rouché 零点计数与 Möbius 保圆共形映射图解例题。",
+          "previewClips": [
+            {
+              "page": 282,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            },
+            {
+              "page": 295,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            }
+          ]
+        },
+        {
+          "id": "ana-cm2-ahlfors-rmt",
+          "bookTitle": "Ahlfors《复分析》3e",
+          "section": "Ch.6.1 Conformal Mapping & Riemann Mapping Theorem",
+          "pdfUrl": "materials/textbooks/ahlfors-complex-analysis-3e.pdf",
+          "docFile": "ahlfors-complex-analysis-3e.pdf",
+          "pageNum": 245,
+          "endPageNum": 264,
+          "totalPages": 347,
+          "highlightNote": "PDF 第 245–264 页完整证明 Riemann 映射定理与次调和 Perron 方法解 Dirichlet 问题。",
+          "previewClips": [
+            {
+              "page": 245,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            },
+            {
+              "page": 261,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ahlfors-complex-0206",
+          "bookId": "ahlfors-complex",
+          "bookTitle": "Ahlfors《复分析》3e",
+          "chapterTitle": "4 Complex Integration",
+          "number": "Ch.4 Problem 2",
+          "title": "Ch.4 Problem 2 · z gg and apply Rouche's theorem. 2. How many roo",
+          "reason": "【Rouché 经典母题】Ahlfors Ch.4.5 Ex.2：利用 Rouché 定理精确判定 $z^4 - 6z + 3 = 0$ 在环形域内的根数",
+          "pdfPath": "materials/textbooks/ahlfors-complex-analysis-3e.pdf",
+          "page": 170,
+          "totalPages": 347,
+          "clips": [
+            {
+              "page": 170,
+              "y0": 0.65,
+              "y1": 0.7303
+            }
+          ],
+          "hasSolution": false
+        },
+        {
+          "id": "ahlfors-complex-0190",
+          "bookId": "ahlfors-complex",
+          "bookTitle": "Ahlfors《复分析》3e",
+          "chapterTitle": "4 Complex Integration",
+          "number": "Ch.4 Problem 5",
+          "title": "Ch.4 Problem 5 · upper half plane. 5. Prove by use of Schwarz's l",
+          "reason": "【Schwarz 引理刚性】Ahlfors Ch.4.3 Ex.5：用 Schwarz 引理刻画单位圆盘全部双全纯自同构",
+          "pdfPath": "materials/textbooks/ahlfors-complex-analysis-3e.pdf",
+          "page": 152,
+          "totalPages": 347,
+          "clips": [
+            {
+              "page": 152,
+              "y0": 0.575,
+              "y1": 0.825
+            }
+          ],
+          "hasSolution": false
+        },
+        {
+          "id": "ahlfors-complex-0304",
+          "bookId": "ahlfors-complex",
+          "bookTitle": "Ahlfors《复分析》3e",
+          "chapterTitle": "6 Conformal Mapping. Dirichlet's Problem",
+          "number": "Ch.6 Problem 4",
+          "title": "Ch.6 Problem 4 · the following is true: 4. If v is sub harmonic, ",
+          "reason": "【次调和 Poisson 修正】Ahlfors Ch.6.4 Ex.4：次调和函数经圆盘 Poisson 替换仍保持次调和（直通 2025 P3）",
+          "pdfPath": "materials/textbooks/ahlfors-complex-analysis-3e.pdf",
+          "page": 263,
+          "totalPages": 347,
+          "clips": [
+            {
+              "page": 263,
+              "y0": 0.3151,
+              "y1": 0.9057
+            }
+          ],
+          "hasSolution": false
+        },
+        {
+          "id": "howell-complex-0383",
+          "bookId": "howell-complex",
+          "bookTitle": "Howell《复分析开放教材》",
+          "chapterTitle": "Applications of Harmonic Functions",
+          "number": "Problem 2",
+          "title": "Problem 2 · 2. Use Poisson’s integral formula to find the ha",
+          "reason": "【上半平面 Poisson 核】Howell Ch.10 Ex.2：用上半平面 Poisson 积分求解分段常数 Dirichlet 问题（直通 2025 Ind P2）",
+          "pdfPath": "materials/textbooks/howell-complex-analysis.pdf",
+          "page": 329,
+          "totalPages": 471,
+          "clips": [
+            {
+              "page": 329,
+              "y0": 0.2494,
+              "y1": 0.377
+            }
+          ],
+          "hasSolution": false
+        }
+      ]
+    },
+    {
+      "id": "ana-cm-03-energy-maximum-gronwall",
+      "code": "03",
+      "shortTitle": "能量估计、极值原理与 Gronwall 唯一性",
+      "sidebarHint": "先验界 / 截断能量 / 光锥有限速度",
+      "title": "3. 能量估计、极值原理与 Gronwall 唯一性",
+      "badge": "ODE & PDE 主力通法",
+      "tone": "success",
+      "summary": "绕开显式求解，通过乘子分部积分构造能量泛函、用 Gronwall 闭合指数先验界、用极值原理与屏障函数压制解的振幅，一步通吃全局存在、唯一性、有限传播速度与稳定性。",
+      "derivationMarkdown": "### 核心定位：不解出方程也能精确掌控解的全局行为\n\n现代 ODE 与 PDE 竞赛题极少允许求闭式通解，绝大多数证明（2022 P6、2020 P3/P5、2023 P2/P6、2024 Ind P2/P3、2022 Ind P4、2019 Team P5）依靠**三大先验控制工具**：\n\n#### 1. Gronwall 不等式：从局部存在到全局存在与唯一性\n若 $u(t)\\ge 0$ 满足 $u'(t)\\le a(t)u(t) + b(t)$，则\n$$u(t) \\le e^{\\int_0^t a(s)\\,\\mathrm{d}s}\\left(u(0) + \\int_0^t b(s)e^{-\\int_0^s a(\\tau)\\,\\mathrm{d}\\tau}\\,\\mathrm{d}s\\right).$$\n- **ODE 全局存在（2022 P6）**：由 $|\\partial_y f|\\le C$ 得 $|y'|\\le C|y|+M$，Gronwall 给出任意有限区间上的一致界，直接排除有限时间爆破。\n- **变系数波动方程能量稳定（2022 Ind P4）**：乘 $-\\partial_t\\phi$ 分部积分得 $E'(t) \\le C_1\\|F\\|_2 E^{1/2} + C_2\\|\\partial g\\|_\\infty E$，对 $E^{1/2}$ 用 Gronwall 即得唯一性与连续依赖。\n\n#### 2. 乘子能量法 + 光滑截断（Caccioppoli 与有限波速）\n- **局部梯度 Caccioppoli 估计（2020 P3）**：对 $-\\Delta u \\le u^2$ 乘以 $\\eta^2 u$ 分部积分，用 $2\\eta u|\\nabla\\eta||\\nabla u| \\le \\frac{1}{2}\\eta^2|\\nabla u|^2 + 2|\\nabla\\eta|^2 u^2$ 把半数梯度能量吸收回左边，再用 4D Sobolev $H_0^1\\hookrightarrow L^4$ 与小范数 $\\|u\\|_{L^2}\\le\\varepsilon$ 闭合!\n- **波动方程有限传播速度（2019 Team P5）**：在反向收缩光锥 $|x-x_0|\\le t_0-t$ 上定义局部能量 $E(t)=\\int(\\frac{1}{2}u_t^2+\\frac{1}{2}|\\nabla u|^2+\\frac{1}{4}u^4)$，球面边界通量 $u_t\\nabla u\\cdot\\nu - \\frac{1}{2}(u_t^2+|\\nabla u|^2) \\le 0$ 保证 $E'(t)\\le 0$，由 $E(0)=0$ 锁定锥内解恒零!\n\n#### 3. 极值原理与屏障函数（Comparison / Barrier）\n- **椭圆穿孔比较（2024 Ind P3）**：加 $\\varepsilon\\Phi(|x|)$ 把奇点顶成 $+\\infty$，套极小值原理再令 $\\varepsilon\\to 0^+$。\n- **抛物对流扩散指数上界（2023 P6）**：用磨光核光滑化 $1$-Lipschitz 权重 $\\Phi_1 = \\Phi*\\rho$，构造指数上屏障 $W = e^{Ct + ((A+1)t+\\Phi_1+1)/\\mu}$ 验证 $\\mathcal{L}W > 0$，套抛物极值原理一步出全局界。\n- **非双曲 ODE Lyapunov 函数（2023 Ind P3）**：沿慢流形构造正定 $V = \\frac{1}{2}x^2 + \\frac{1}{2}(y+2x^2)^2$，算得 $\\dot{V} \\le -\\frac{1}{4}x^4 - \\frac{1}{8}w^2 < 0$，无需高深定理即证渐近稳定！",
+      "textbookRefs": [
+        {
+          "id": "ana-cm3-teschl-ch2",
+          "bookTitle": "Teschl《常微分方程与动力系统》",
+          "section": "Ch.2 Initial Value Problems, Gronwall & Uniqueness",
+          "pdfUrl": "materials/textbooks/teschl-ode-dynamical-systems.pdf",
+          "docFile": "teschl-ode-dynamical-systems.pdf",
+          "pageNum": 44,
+          "endPageNum": 68,
+          "totalPages": 364,
+          "highlightNote": "PDF 第 44–68 页严谨建立 Picard–Lindelöf、Gronwall 引理、最大存在区间与初值连续依赖性。",
+          "previewClips": [
+            {
+              "page": 49,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            },
+            {
+              "page": 54,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            }
+          ]
+        },
+        {
+          "id": "ana-cm3-hunter-ch27",
+          "bookTitle": "UC Davis Hunter《PDE Notes》",
+          "section": "Ch.2.3 Maximum Principle & Ch.7 Wave Equation Energy",
+          "pdfUrl": "materials/uni-notes/uc-davis-hunter-pde-notes.pdf",
+          "docFile": "uc-davis-hunter-pde-notes.pdf",
+          "pageNum": 32,
+          "endPageNum": 41,
+          "totalPages": 242,
+          "highlightNote": "第 32–41 页精讲椭圆极值原理与基本解，第 217–228 页完整呈现波动方程能量法唯一性。",
+          "previewClips": [
+            {
+              "page": 32,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            },
+            {
+              "page": 37,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            }
+          ]
+        },
+        {
+          "id": "ana-cm3-evans-energy",
+          "bookTitle": "Evans《偏微分方程》2e",
+          "section": "Ch.2 Laplace, Heat & Wave Equations Energy & Maximum Principles",
+          "pdfUrl": "materials/textbooks/evans-partial-differential-equations.pdf",
+          "docFile": "evans-partial-differential-equations.pdf",
+          "pageNum": 55,
+          "endPageNum": 85,
+          "totalPages": 664,
+          "highlightNote": "官方指定 PDE 经典教材，完整覆盖热方程强极值原理与波动方程有限传播速度能量证明。",
+          "previewClips": [
+            {
+              "page": 60,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            },
+            {
+              "page": 75,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "rudin-pma-sol-0061",
+          "bookId": "rudin-pma-sol",
+          "bookTitle": "Rudin《数学分析原理》全题与解答",
+          "chapterTitle": "Chapter",
+          "number": "Problem 5.26",
+          "title": "Problem 5.26 · Problem 5.26: Let f : [a, b] →R be differentiabl",
+          "reason": "【一维 Gronwall 雏形】Rudin PMA Problem 5.26：由 $|f'(x)|\\le A|f(x)|, f(a)=0$ 证明 $f\\equiv 0$（附详答）",
+          "pdfPath": "materials/textbooks/rudin-pma-full-solutions.pdf",
+          "page": 52,
+          "totalPages": 107,
+          "clips": [
+            {
+              "page": 52,
+              "y0": 0.783,
+              "y1": 0.95
+            }
+          ],
+          "hasSolution": true,
+          "solutionPdfPath": "materials/textbooks/rudin-pma-full-solutions.pdf",
+          "solutionPage": 52,
+          "solutionTotalPages": 107,
+          "solutionLabel": "同页附完整解答 · P.52",
+          "solutionClips": [
+            {
+              "page": 52,
+              "y0": 0.783,
+              "y1": 0.95
+            }
+          ]
+        },
+        {
+          "id": "teschl-ode-0185",
+          "bookId": "teschl-ode",
+          "bookTitle": "Teschl《常微分方程与动力系统》",
+          "chapterTitle": "Part 2. Dynamical systems",
+          "number": "Problem 6.27",
+          "title": "Problem 6.27 · Problem 6.27. Consider a more general system wit",
+          "reason": "【Lyapunov 能量耗散】Teschl Problem 6.27：用总能量作 Lyapunov 函数证明非线性阻尼振子的全局渐近稳定",
+          "pdfPath": "materials/textbooks/teschl-ode-dynamical-systems.pdf",
+          "page": 218,
+          "totalPages": 364,
+          "clips": [
+            {
+              "page": 218,
+              "y0": 0.7204,
+              "y1": 0.95
+            }
+          ],
+          "hasSolution": false
+        },
+        {
+          "id": "teschl-ode-0150",
+          "bookId": "teschl-ode",
+          "bookTitle": "Teschl《常微分方程与动力系统》",
+          "chapterTitle": "Part 1. Classical theory",
+          "number": "Problem 5.26",
+          "title": "Problem 5.26 · 5 2 Problem 5.26. Consider the equation −u′′ + q",
+          "reason": "【1D 椭圆极值原理】Teschl Problem 5.26：对 $-u''+qu=0$（$q>0$）证非零解至多一个零点（直通 2023 P2 变分打靶！）",
+          "pdfPath": "materials/textbooks/teschl-ode-dynamical-systems.pdf",
+          "page": 185,
+          "totalPages": 364,
+          "clips": [
+            {
+              "page": 185,
+              "y0": 0.5622,
+              "y1": 0.623
+            }
+          ],
+          "hasSolution": false
+        },
+        {
+          "id": "stein-fourier-0130",
+          "bookId": "stein-fourier",
+          "bookTitle": "Stein & Shakarchi《傅里叶分析导论》",
+          "chapterTitle": "Chapter",
+          "number": "Problem 7",
+          "title": "Problem 7 · 7. Consider the time-dependent heat equation in ",
+          "reason": "【高维热方程基本解】Stein Ch.6 Problem 7：构造 $\\mathbb{R}^d$ 热方程基本解并分析衰减与正则化",
+          "pdfPath": "materials/textbooks/stein-shakarchi-fourier-analysis.pdf",
+          "page": 226,
+          "totalPages": 326,
+          "clips": [
+            {
+              "page": 226,
+              "y0": 0.4721,
+              "y1": 0.7154
+            }
+          ],
+          "hasSolution": false
+        }
+      ]
+    },
+    {
+      "id": "ana-cm-04-compactness-variational",
+      "code": "04",
+      "shortTitle": "紧性论证与变分弱解",
+      "sidebarHint": "Arzelà–Ascoli / Rellich / Fredholm",
+      "title": "4. 紧性论证（Arzelà–Ascoli / Rellich）与变分弱解",
+      "badge": "压轴提分利器",
+      "tone": "warn",
+      "summary": "在无限维函数空间中，有界列未必有强收敛子列。通过 Arzelà–Ascoli、Rellich–Kondrachov 紧嵌入、Hilbert–Schmidt 算子与自反空间弱紧性，解决闭子空间有限维、算子可逆与非线性 PDE 弱解存在性。",
+      "derivationMarkdown": "### 核心定位：攻克无限维空间中「存在性」与「有限维」的终极钥匙\n\n在有限维 $\\mathbb{R}^n$ 中 Heine–Borel 免费赠送紧致性；进入无限维 $C([0,1])$、$L^2$ 与 $H_0^1$ 后，一切存在性定理的真正瓶颈都是**如何从有界列里抽出收敛子列**：\n\n#### 1. 三套紧性武器库一览\n| 所在空间 | 核心紧性判别法 | 丘赛代表真题 |\n| :--- | :--- | :--- |\n| $C(K)$（一致范数） | **Arzelà–Ascoli**：一致有界 + 等度连续（常由 Banach–Steinhaus 得一致 Lipschitz 常数） | 2026 P4 / 2022 P4（闭多项式子空间有限维） |\n| $L^2(\\Omega)$ / 算子 $\\mathcal{B}(H)$ | **Hilbert–Schmidt** ($K\\in L^2$) 或有限秩范数逼近 + **Fredholm 二择一** | 2024 P2（$I+(-\\Delta+1)^{-1}V$ 可逆）、2022 Overall P2 |\n| $H_0^1(\\Omega)$（有界光滑域） | **Rellich–Kondrachov 紧嵌入**：$H_0^1(\\Omega)\\Subset L^q(\\Omega)$（$q < \\frac{2n}{n-2}$；2D 允许一切 $q<\\infty$） | 2019 P5、2021 P6、2023 Team P3（加 $|x|^2$ 控尾部） |\n\n#### 2. 非线性椭圆 PDE 直接变分法四步模板（2019 P5 / 2021 P6）\n以 $-\\Delta u + \\varepsilon\\sin u = f$（$u\\in H_0^1(\\Omega)$）为例：\n1. **构造能量泛函**：$E(u) = \\int_\\Omega(\\frac{1}{2}|\\nabla u|^2 - \\varepsilon\\cos u - fu)\\,\\mathrm{d}x$；\n2. **证强制下有界**：由 Poincaré 不等式 $\\|u\\|_2^2 \\le \\lambda_1^{-1}\\|\\nabla u\\|_2^2$ 与 Young 不等式推出 $E(u)\\ge \\frac{1}{4}\\|\\nabla u\\|_2^2 - C$；\n3. **取极小化列并借弱紧 + 紧嵌入过极限**：$u_k$ 在 Hilbert 空间 $H_0^1$ 有界 $\\implies$ 抽子列 $u_k\\rightharpoonup u$ 于 $H_0^1$，同时由 Rellich 紧嵌入 $u_k\\to u$ 强收敛于 $L^2$！梯度范数弱下半连续，非线性项借强收敛直接过极限，故 $E(u) = \\inf E$；\n4. **变分一阶条件与唯一性**：$\\left.\\frac{\\mathrm{d}}{\\mathrm{d}t}\\right|_{t=0} E(u+t\\varphi) = 0$ 即弱解方程；再用两解相减测试 + $|\\varepsilon|<\\lambda_1(\\Omega)$（或严格凸性）锁死唯一解。\n\n#### 3. 全空间 $\\mathbb{R}^n$ 紧性丢失的补救（2023 Team P3）\n无界区域上 Rellich 紧嵌入失效（平移泡逃逸）。补救办法是「**对角线局部 Rellich + 势阱尾部一致紧**」：由 $\\int |x|^2 |g_n|^2 \\le C$ 得外球尾部 $\\int_{|x|>R}|g_n|^2 \\le C/R^2 \\to 0$ 一致趋零，与每个有限球 $B_R$ 上的 Rellich 强收敛拼合即得全空间 $L^2(\\mathbb{R}^3)$ 强收敛子列！",
+      "textbookRefs": [
+        {
+          "id": "ana-cm4-axler-compact",
+          "bookTitle": "Axler《测度、积分与实分析》",
+          "section": "Ch.10C–10D Compact Operators, Fredholm & Spectral Theorem",
+          "pdfUrl": "materials/textbooks/axler-measure-integration-real-analysis.pdf",
+          "docFile": "axler-measure-integration-real-analysis.pdf",
+          "pageNum": 327,
+          "endPageNum": 350,
+          "totalPages": 426,
+          "highlightNote": "PDF 第 327–350 页条理极清地证明紧算子理想、Fredholm 二择一与紧自伴算子谱定理。",
+          "previewClips": [
+            {
+              "page": 331,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            },
+            {
+              "page": 341,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            }
+          ]
+        },
+        {
+          "id": "ana-cm4-hunter-var",
+          "bookTitle": "UC Davis Hunter《PDE Notes》",
+          "section": "Ch.3.10 Rellich Compactness & Ch.4.2–4.9 Variational & Fredholm",
+          "pdfUrl": "materials/uni-notes/uc-davis-hunter-pde-notes.pdf",
+          "docFile": "uc-davis-hunter-pde-notes.pdf",
+          "pageNum": 79,
+          "endPageNum": 115,
+          "totalPages": 242,
+          "highlightNote": "覆盖 Rellich–Kondrachov 紧嵌入、Poincaré 不等式、变分弱解、Lax–Milgram 与椭圆预解紧性。",
+          "previewClips": [
+            {
+              "page": 79,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            },
+            {
+              "page": 99,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            }
+          ]
+        },
+        {
+          "id": "ana-cm4-mit18102",
+          "bookTitle": "MIT 18.102 Functional Analysis",
+          "section": "Ch.3.12–3.18 Compactness, Equi-Small Tails & Spectral Theorem",
+          "pdfUrl": "materials/uni-notes/mit-18102-functional-analysis-lec.pdf",
+          "docFile": "mit-18102-functional-analysis-lec.pdf",
+          "pageNum": 75,
+          "endPageNum": 92,
+          "totalPages": 176,
+          "highlightNote": "精妙讲授 Hilbert 空间一致小尾紧性判别（直通 2023 Team P3！）与紧自伴谱分解。",
+          "previewClips": [
+            {
+              "page": 75,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            },
+            {
+              "page": 89,
+              "y0": 0.04,
+              "y1": 0.96,
+              "x0": 0.04,
+              "x1": 0.96
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "rudin-pma-sol-0077",
+          "bookId": "rudin-pma-sol",
+          "bookTitle": "Rudin《数学分析原理》全题与解答",
+          "chapterTitle": "Chapter",
+          "number": "Problem 7.16",
+          "title": "Problem 7.16 · Problem 7.16: Let K be a compact metric space, a",
+          "reason": "【Arzelà–Ascoli 原书母题】Rudin PMA Problem 7.16：紧度量空间上一致有界等度连续函数列抽一致收敛子列（附详答）",
+          "pdfPath": "materials/textbooks/rudin-pma-full-solutions.pdf",
+          "page": 75,
+          "totalPages": 107,
+          "clips": [
+            {
+              "page": 75,
+              "y0": 0.3327,
+              "y1": 0.7962
+            }
+          ],
+          "hasSolution": true,
+          "solutionPdfPath": "materials/textbooks/rudin-pma-full-solutions.pdf",
+          "solutionPage": 75,
+          "solutionTotalPages": 107,
+          "solutionLabel": "同页附完整解答 · P.75",
+          "solutionClips": [
+            {
+              "page": 75,
+              "y0": 0.3327,
+              "y1": 0.7962
+            }
+          ]
+        },
+        {
+          "id": "rudin-pma-sol-0028",
+          "bookId": "rudin-pma-sol",
+          "bookTitle": "Rudin《数学分析原理》全题与解答",
+          "chapterTitle": "Chapter",
+          "number": "Problem 3.22",
+          "title": "Problem 3.22 · Problem 3.22: Prove the Baire Category Theorem: ",
+          "reason": "【Baire 纲定理完整证法】Rudin PMA Problem 3.22：完备度量空间中可数稠密开集之交仍稠密（2026 P4 核心，附详答）",
+          "pdfPath": "materials/textbooks/rudin-pma-full-solutions.pdf",
+          "page": 17,
+          "totalPages": 107,
+          "clips": [
+            {
+              "page": 17,
+              "y0": 0.5248,
+              "y1": 0.7748
+            }
+          ],
+          "hasSolution": true,
+          "solutionPdfPath": "materials/textbooks/rudin-pma-full-solutions.pdf",
+          "solutionPage": 17,
+          "solutionTotalPages": 107,
+          "solutionLabel": "同页附完整解答 · P.17",
+          "solutionClips": [
+            {
+              "page": 17,
+              "y0": 0.5248,
+              "y1": 0.7748
+            }
+          ]
+        },
+        {
+          "id": "rudin-pma-sol-0067",
+          "bookId": "rudin-pma-sol",
+          "bookTitle": "Rudin《数学分析原理》全题与解答",
+          "chapterTitle": "Chapter",
+          "number": "Problem 6.15",
+          "title": "Problem 6.15 · Problem 6.15: Let f : [a, b] →R be a continuousl",
+          "reason": "【一维 Poincaré/Wirtinger 变分界】Rudin PMA Problem 6.15：零边值 $C^1$ 函数的梯度控制 $L^2$ 范数（变分强制性核心，附详答）",
+          "pdfPath": "materials/textbooks/rudin-pma-full-solutions.pdf",
+          "page": 61,
+          "totalPages": 107,
+          "clips": [
+            {
+              "page": 61,
+              "y0": 0.332,
+              "y1": 0.582
+            }
+          ],
+          "hasSolution": true,
+          "solutionPdfPath": "materials/textbooks/rudin-pma-full-solutions.pdf",
+          "solutionPage": 61,
+          "solutionTotalPages": 107,
+          "solutionLabel": "同页附完整解答 · P.61",
+          "solutionClips": [
+            {
+              "page": 61,
+              "y0": 0.332,
+              "y1": 0.582
+            }
+          ]
+        },
+        {
+          "id": "teschl-ode-0145",
+          "bookId": "teschl-ode",
+          "bookTitle": "Teschl《常微分方程与动力系统》",
+          "chapterTitle": "Part 1. Classical theory",
+          "number": "Problem 5.21",
+          "title": "Problem 5.21 · Problem 5.21 (Periodic boundary conditions). Sho",
+          "reason": "【周期自伴算子直击 2026 P5】Teschl Problem 5.21：周期边值条件下的二阶微分算子自伴性与谱分解",
+          "pdfPath": "materials/textbooks/teschl-ode-dynamical-systems.pdf",
+          "page": 176,
+          "totalPages": 364,
+          "clips": [
+            {
+              "page": 176,
+              "y0": 0.6162,
+              "y1": 0.6992
+            }
+          ],
+          "hasSolution": false
+        }
+      ]
+    }
+  ]
+}
