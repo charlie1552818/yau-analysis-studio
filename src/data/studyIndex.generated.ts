@@ -56,11 +56,11 @@ export const STUDY_INDEX: StudyIndex = {
     {
       "id": "ch1",
       "num": 1,
-      "title": "测度论、Lebesgue 积分与 $L^p$ 空间（Measure Theory & Integration）",
-      "syllabusScope": "Borel/Lebesgue 测度、MCT/Fatou/DCT、Fubini–Tonelli、$L^p$ 空间与对偶、Jensen、Radon–Nikodym、Lebesgue 微分定理与 BMO",
+      "title": "测度论、Lebesgue 积分与 Lᵖ 空间（Measure Theory & Integration）",
+      "syllabusScope": "Borel/Lebesgue 测度、MCT/Fatou/DCT、Fubini–Tonelli、Lᵖ 空间与对偶、Jensen、Radon–Nikodym、Lebesgue 微分定理与 BMO",
       "pptSource": "ustc-yu-shucheng-real-analysis.pdf",
       "recommendedExercises": "2026 P1 + 2025 P5/P6 + 2022 P1/P3 + Axler Ch.2–5,7,9",
-      "summary": "官方大纲指定 Rudin RCA 与 Stein–Shakarchi Real Analysis，并配 Axler 全本与中科大实分析讲义；高频考积分收敛控制、Lebesgue 密度点、$L^p$ 插值对偶与极大函数。"
+      "summary": "官方大纲指定 Rudin RCA 与 Stein–Shakarchi Real Analysis，并配 Axler 全本与中科大实分析讲义；高频考积分收敛控制、Lebesgue 密度点、Lᵖ 插值对偶与极大函数。"
     },
     {
       "id": "ch2",
@@ -78,16 +78,16 @@ export const STUDY_INDEX: StudyIndex = {
       "syllabusScope": "傅里叶级数、Dirichlet 与 Fejér 好核逼近、Parseval 与均方收敛、Schwartz 空间与 Plancherel 定理、卷积光滑化、Poisson 求和与不确定性原理",
       "pptSource": "stanford-ee261-fourier-book.pdf",
       "recommendedExercises": "2020 P1/P2 + 2021 P1/P3 + 2024 P3/P5 + 2023 Ind P1 + Stein Fourier",
-      "summary": "官方大纲指定 Stein & Shakarchi《傅里叶分析导论》；半决赛与总决赛反复考查系数衰减诊断、卷积恒等逼近、Weyl 等分布、Heisenberg 不确定性与频域 $L^2$ 估计。"
+      "summary": "官方大纲指定 Stein & Shakarchi《傅里叶分析导论》；半决赛与总决赛反复考查系数衰减诊断、卷积恒等逼近、Weyl 等分布、Heisenberg 不确定性与频域 L² 估计。"
     },
     {
       "id": "ch4",
       "num": 4,
       "title": "复分析、留数、调和函数与共形映射（Complex Analysis）",
-      "syllabusScope": "全纯与亚纯函数、Cauchy 积分与 $\\bar{\\partial}$ 公式、留数与 Rouché 零点计数、调和/次调和函数与最大模、Schwarz 引理、共形映射、Riemann 映射与 Picard 定理",
+      "syllabusScope": "全纯与亚纯函数、Cauchy 积分与 ∂̄ 公式、留数与 Rouché 零点计数、调和/次调和函数与最大模、Schwarz 引理、共形映射、Riemann 映射与 Picard 定理",
       "pptSource": "uc-irvine-math147-complex-analysis.pdf",
       "recommendedExercises": "2026 P3 + 2025 P3/P4 + 2020 P4/P6 + 2021 P4/P5 + Ahlfors Ch.3–6",
-      "summary": "官方大纲指定 Ahlfors《复分析》3e；高频题型涵盖三圆/三线最大模技巧、Blaschke 乘积保测度、Cauchy–Pompeiu 非齐次 $\\bar{\\partial}$ 方程、整函数刚性与 Riemann 映射。"
+      "summary": "官方大纲指定 Ahlfors《复分析》3e；高频题型涵盖三圆/三线最大模技巧、Blaschke 乘积保测度、Cauchy–Pompeiu 非齐次 ∂̄ 方程、整函数刚性与 Riemann 映射。"
     },
     {
       "id": "ch5",
