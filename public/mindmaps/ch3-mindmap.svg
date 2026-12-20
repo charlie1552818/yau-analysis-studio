@@ -19,37 +19,37 @@
 <path d="M 597.1 434.0 L 635.1 434.0 L 635.1 476.0 L 673.1 476.0" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.52"/>
 <rect x="42.0" y="260.0" width="290.0" height="60" fill="#1B365D" stroke="#0F172A" stroke-width="1.2"/>
 <text x="187.0" y="296.0" text-anchor="middle" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="15.5" font-weight="700" fill="#FFFDF9">Module 3 · 傅里叶分析</text>
-<rect x="408.0" y="127.0" width="160.7" height="38" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.65"/>
-<text x="424.0" y="151.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#1E40AF">傅里叶级数与求和核</text>
-<rect x="673.1" y="88.0" width="391.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="408.0" y="127.0" width="160.7" height="38" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="傅里叶级数与求和核"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="傅里叶级数与求和核" x="424.0" y="151.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#1E40AF">傅里叶级数与求和核</text>
+<rect x="673.1" y="88.0" width="391.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="良好核族、Fejér 核 Cesàro 一致逼近与 Weierstrass 定理"/>
 <rect x="673.1" y="88.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="687.1" y="108.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">良好核族、Fejér 核 Cesàro 一致逼近与 Weierstrass 定理</text>
-<rect x="673.1" y="130.0" width="253.0" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="良好核族、Fejér 核 Cesàro 一致逼近与 Weierstrass 定理" x="687.1" y="108.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">良好核族、Fejér 核 Cesàro 一致逼近与 Weierstrass 定理</text>
+<rect x="673.1" y="130.0" width="253.0" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="Poisson 核与单位圆盘 Dirichlet 问题"/>
 <rect x="673.1" y="130.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="687.1" y="150.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Poisson 核与单位圆盘 Dirichlet 问题</text>
-<rect x="673.1" y="172.0" width="363.4" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="Poisson 核与单位圆盘 Dirichlet 问题" x="687.1" y="150.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Poisson 核与单位圆盘 Dirichlet 问题</text>
+<rect x="673.1" y="172.0" width="363.4" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="Riemann-Lebesgue 引理、Parseval 恒等式与等周不等式"/>
 <rect x="673.1" y="172.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="687.1" y="192.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18" data-latex="Parseval 恒等式 $\frac{1}{2\pi}\int |f|^2 = \sum |\hat f(n)|^2$">Riemann-Lebesgue 引理、Parseval 恒等式与等周不等式</text>
-<rect x="408.0" y="271.0" width="160.7" height="38" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.65"/>
-<text x="424.0" y="295.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#0F766E">欧氏空间傅里叶变换</text>
-<rect x="673.1" y="232.0" width="327.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="Riemann-Lebesgue 引理、Parseval 恒等式与等周不等式" x="687.1" y="192.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18" data-latex="Parseval 恒等式 $\frac{1}{2\pi}\int |f|^2 = \sum |\hat f(n)|^2$">Riemann-Lebesgue 引理、Parseval 恒等式与等周不等式</text>
+<rect x="408.0" y="271.0" width="160.7" height="38" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-2" data-node-label="欧氏空间傅里叶变换"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-2" data-node-label="欧氏空间傅里叶变换" x="424.0" y="295.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#0F766E">欧氏空间傅里叶变换</text>
+<rect x="673.1" y="232.0" width="327.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-2" data-node-label="Schwartz 速降函数空间 S(R^d) 与高斯函数不变性"/>
 <rect x="673.1" y="232.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="687.1" y="252.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Schwartz 速降函数空间 S(R^d) 与高斯函数不变性</text>
-<rect x="673.1" y="274.0" width="309.9" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-2" data-node-label="Schwartz 速降函数空间 S(R^d) 与高斯函数不变性" x="687.1" y="252.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Schwartz 速降函数空间 S(R^d) 与高斯函数不变性</text>
+<rect x="673.1" y="274.0" width="309.9" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-2" data-node-label="傅里叶反演公式、Plancherel 幺正性与卷积定理"/>
 <rect x="673.1" y="274.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="687.1" y="294.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18" data-latex="Plancherel 幺正性 $\|\hat f\|_{L^2} = \|f\|_{L^2}$">傅里叶反演公式、Plancherel 幺正性与卷积定理</text>
-<rect x="673.1" y="316.0" width="352.0" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-2" data-node-label="傅里叶反演公式、Plancherel 幺正性与卷积定理" x="687.1" y="294.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18" data-latex="Plancherel 幺正性 $\|\hat f\|_{L^2} = \|f\|_{L^2}$">傅里叶反演公式、Plancherel 幺正性与卷积定理</text>
+<rect x="673.1" y="316.0" width="352.0" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-2" data-node-label="Heisenberg 不确定性原理与 Hausdorff-Young 不等式"/>
 <rect x="673.1" y="316.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="687.1" y="336.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Heisenberg 不确定性原理与 Hausdorff-Young 不等式</text>
-<rect x="408.0" y="415.0" width="189.1" height="38" fill="#FFFBEB" stroke="#B45309" stroke-width="1.65"/>
-<text x="424.0" y="439.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#B45309">Poisson 求和与极大函数</text>
-<rect x="673.1" y="376.0" width="364.5" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-2" data-node-label="Heisenberg 不确定性原理与 Hausdorff-Young 不等式" x="687.1" y="336.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Heisenberg 不确定性原理与 Hausdorff-Young 不等式</text>
+<rect x="408.0" y="415.0" width="189.1" height="38" fill="#FFFBEB" stroke="#B45309" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-3" data-node-label="Poisson 求和与极大函数"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-3" data-node-label="Poisson 求和与极大函数" x="424.0" y="439.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#B45309">Poisson 求和与极大函数</text>
+<rect x="673.1" y="376.0" width="364.5" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-3" data-node-label="Poisson 求和公式 Σ f(n) = Σ f̂(n) 与 θ 函数模变换"/>
 <rect x="673.1" y="376.0" width="3.5" height="32" fill="#B45309"/>
-<text x="687.1" y="396.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18" data-latex="Poisson 求和 $\sum_{n\in\mathbb{Z}} f(n) = \sum_{k\in\mathbb{Z}}\hat f(k)$">Poisson 求和公式 Σ f(n) = Σ f̂(n) 与 θ 函数模变换</text>
-<rect x="673.1" y="418.0" width="380.4" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-3" data-node-label="Poisson 求和公式 Σ f(n) = Σ f̂(n) 与 θ 函数模变换" x="687.1" y="396.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18" data-latex="Poisson 求和 $\sum_{n\in\mathbb{Z}} f(n) = \sum_{k\in\mathbb{Z}}\hat f(k)$">Poisson 求和公式 Σ f(n) = Σ f̂(n) 与 θ 函数模变换</text>
+<rect x="673.1" y="418.0" width="380.4" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-3" data-node-label="Vitali 覆盖引理与 Hardy-Littlewood 极大函数弱 (1,1) 估计"/>
 <rect x="673.1" y="418.0" width="3.5" height="32" fill="#B45309"/>
-<text x="687.1" y="438.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Vitali 覆盖引理与 Hardy-Littlewood 极大函数弱 (1,1) 估计</text>
-<rect x="673.1" y="460.0" width="277.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-3" data-node-label="Vitali 覆盖引理与 Hardy-Littlewood 极大函数弱 (1,1) 估计" x="687.1" y="438.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Vitali 覆盖引理与 Hardy-Littlewood 极大函数弱 (1,1) 估计</text>
+<rect x="673.1" y="460.0" width="277.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-3" data-node-label="Lebesgue 微分定理与 Hilbert 变换有界性"/>
 <rect x="673.1" y="460.0" width="3.5" height="32" fill="#B45309"/>
-<text x="687.1" y="480.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Lebesgue 微分定理与 Hilbert 变换有界性</text>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-3" data-node-label="Lebesgue 微分定理与 Hilbert 变换有界性" x="687.1" y="480.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Lebesgue 微分定理与 Hilbert 变换有界性</text>
 </svg>

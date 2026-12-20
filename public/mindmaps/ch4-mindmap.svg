@@ -19,37 +19,37 @@
 <path d="M 582.8 434.0 L 634.8 434.0 L 634.8 476.0 L 686.9 476.0" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.52"/>
 <rect x="42.0" y="260.0" width="290.0" height="60" fill="#1B365D" stroke="#0F172A" stroke-width="1.2"/>
 <text x="187.0" y="296.0" text-anchor="middle" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="15.5" font-weight="700" fill="#FFFDF9">Module 4 · 复分析</text>
-<rect x="408.0" y="127.0" width="189.1" height="38" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.65"/>
-<text x="424.0" y="151.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#1E40AF">全纯函数与 Cauchy 理论</text>
-<rect x="686.9" y="88.0" width="363.2" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="408.0" y="127.0" width="189.1" height="38" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="全纯函数与 Cauchy 理论"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="全纯函数与 Cauchy 理论" x="424.0" y="151.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#1E40AF">全纯函数与 Cauchy 理论</text>
+<rect x="686.9" y="88.0" width="363.2" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Cauchy-Riemann 方程、Cauchy 积分公式与解析无限可微"/>
 <rect x="686.9" y="88.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="700.9" y="108.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Cauchy-Riemann 方程、Cauchy 积分公式与解析无限可微</text>
-<rect x="686.9" y="130.0" width="282.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Cauchy-Riemann 方程、Cauchy 积分公式与解析无限可微" x="700.9" y="108.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Cauchy-Riemann 方程、Cauchy 积分公式与解析无限可微</text>
+<rect x="686.9" y="130.0" width="282.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Liouville 定理、Morera 定理与唯一性定理"/>
 <rect x="686.9" y="130.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="700.9" y="150.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Liouville 定理、Morera 定理与唯一性定理</text>
-<rect x="686.9" y="172.0" width="347.5" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Liouville 定理、Morera 定理与唯一性定理" x="700.9" y="150.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Liouville 定理、Morera 定理与唯一性定理</text>
+<rect x="686.9" y="172.0" width="347.5" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="最大模原理、Schwarz 引理与 Schwarz-Pick 双曲收缩"/>
 <rect x="686.9" y="172.0" width="3.5" height="32" fill="#1E40AF"/>
-<text x="700.9" y="192.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18" data-latex="Schwarz 引理 $|f(z)|\le |z|$ 与 $|f'(0)|\le 1$">最大模原理、Schwarz 引理与 Schwarz-Pick 双曲收缩</text>
-<rect x="408.0" y="271.0" width="202.9" height="38" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.65"/>
-<text x="424.0" y="295.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#0F766E">孤立奇点、留数与零点计数</text>
-<rect x="686.9" y="232.0" width="327.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="最大模原理、Schwarz 引理与 Schwarz-Pick 双曲收缩" x="700.9" y="192.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18" data-latex="Schwarz 引理 $|f(z)|\le |z|$ 与 $|f'(0)|\le 1$">最大模原理、Schwarz 引理与 Schwarz-Pick 双曲收缩</text>
+<rect x="408.0" y="271.0" width="202.9" height="38" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="孤立奇点、留数与零点计数"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="孤立奇点、留数与零点计数" x="424.0" y="295.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#0F766E">孤立奇点、留数与零点计数</text>
+<rect x="686.9" y="232.0" width="327.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="Casorati-Weierstrass 本性奇点与 Laurent 展开"/>
 <rect x="686.9" y="232.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="700.9" y="252.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Casorati-Weierstrass 本性奇点与 Laurent 展开</text>
-<rect x="686.9" y="274.0" width="299.9" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="Casorati-Weierstrass 本性奇点与 Laurent 展开" x="700.9" y="252.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Casorati-Weierstrass 本性奇点与 Laurent 展开</text>
+<rect x="686.9" y="274.0" width="299.9" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="留数定理、Jordan 引理与多值支割线围道积分"/>
 <rect x="686.9" y="274.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="700.9" y="294.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">留数定理、Jordan 引理与多值支割线围道积分</text>
-<rect x="686.9" y="316.0" width="297.2" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="留数定理、Jordan 引理与多值支割线围道积分" x="700.9" y="294.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">留数定理、Jordan 引理与多值支割线围道积分</text>
+<rect x="686.9" y="316.0" width="297.2" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="辐角原理、Rouché 定理与 Hurwitz 零点极限"/>
 <rect x="686.9" y="316.0" width="3.5" height="32" fill="#0F766E"/>
-<text x="700.9" y="336.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">辐角原理、Rouché 定理与 Hurwitz 零点极限</text>
-<rect x="408.0" y="415.0" width="174.8" height="38" fill="#FFFBEB" stroke="#B45309" stroke-width="1.65"/>
-<text x="424.0" y="439.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#B45309">共形映射与整函数乘积</text>
-<rect x="686.9" y="376.0" width="296.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="辐角原理、Rouché 定理与 Hurwitz 零点极限" x="700.9" y="336.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">辐角原理、Rouché 定理与 Hurwitz 零点极限</text>
+<rect x="408.0" y="415.0" width="174.8" height="38" fill="#FFFBEB" stroke="#B45309" stroke-width="1.65" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="共形映射与整函数乘积"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="共形映射与整函数乘积" x="424.0" y="439.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#B45309">共形映射与整函数乘积</text>
+<rect x="686.9" y="376.0" width="296.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="分式线性变换 Möbius 群、保圆性与跨比不变"/>
 <rect x="686.9" y="376.0" width="3.5" height="32" fill="#B45309"/>
-<text x="700.9" y="396.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">分式线性变换 Möbius 群、保圆性与跨比不变</text>
-<rect x="686.9" y="418.0" width="265.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="分式线性变换 Möbius 群、保圆性与跨比不变" x="700.9" y="396.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">分式线性变换 Möbius 群、保圆性与跨比不变</text>
+<rect x="686.9" y="418.0" width="265.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Montel 正规族定理与 Riemann 映射定理"/>
 <rect x="686.9" y="418.0" width="3.5" height="32" fill="#B45309"/>
-<text x="700.9" y="438.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Montel 正规族定理与 Riemann 映射定理</text>
-<rect x="686.9" y="460.0" width="368.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Montel 正规族定理与 Riemann 映射定理" x="700.9" y="438.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Montel 正规族定理与 Riemann 映射定理</text>
+<rect x="686.9" y="460.0" width="368.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Weierstrass 无穷乘积、Mittag-Leffler、Γ 与 ζ 延拓"/>
 <rect x="686.9" y="460.0" width="3.5" height="32" fill="#B45309"/>
-<text x="700.9" y="480.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Weierstrass 无穷乘积、Mittag-Leffler、Γ 与 ζ 延拓</text>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Weierstrass 无穷乘积、Mittag-Leffler、Γ 与 ζ 延拓" x="700.9" y="480.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Weierstrass 无穷乘积、Mittag-Leffler、Γ 与 ζ 延拓</text>
 </svg>
