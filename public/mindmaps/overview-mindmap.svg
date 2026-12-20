@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1131 1000" width="1131" height="1000">
+<rect width="1131" height="1000" fill="#FAF7F0"/>
+<rect x="16" y="16" width="1099" height="968" fill="#FFFDF9" stroke="#E2D9C8" stroke-width="1.2"/>
+<text x="42" y="48" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="19.5" font-weight="700" fill="#1B365D">丘成桐大学生数学竞赛 · 分析与微分方程全景图谱</text>
+<text x="42" y="70" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.2" fill="#64748B">依据官方《Syllabus on Analysis and Differential Equations》6 大模块与经典名著构建</text>
+<line x1="42" y1="80" x2="1089" y2="80" stroke="#E7DFCE" stroke-width="1"/>
+<path d="M 332.0 506.0 L 370.0 506.0 L 370.0 146.0 L 408.0 146.0" fill="none" stroke="#1E40AF" stroke-width="2.0" stroke-opacity="0.72"/>
+<path d="M 612.8 146.0 L 661.0 146.0 L 661.0 104.0 L 709.1 104.0" fill="none" stroke="#1E40AF" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 612.8 146.0 L 661.0 146.0 L 661.0 146.0 L 709.1 146.0" fill="none" stroke="#1E40AF" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 612.8 146.0 L 661.0 146.0 L 661.0 188.0 L 709.1 188.0" fill="none" stroke="#1E40AF" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 332.0 506.0 L 370.0 506.0 L 370.0 290.0 L 408.0 290.0" fill="none" stroke="#0F766E" stroke-width="2.0" stroke-opacity="0.72"/>
+<path d="M 571.9 290.0 L 640.5 290.0 L 640.5 248.0 L 709.1 248.0" fill="none" stroke="#0F766E" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 571.9 290.0 L 640.5 290.0 L 640.5 290.0 L 709.1 290.0" fill="none" stroke="#0F766E" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 571.9 290.0 L 640.5 290.0 L 640.5 332.0 L 709.1 332.0" fill="none" stroke="#0F766E" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 332.0 506.0 L 370.0 506.0 L 370.0 434.0 L 408.0 434.0" fill="none" stroke="#B45309" stroke-width="2.0" stroke-opacity="0.72"/>
+<path d="M 600.0 434.0 L 654.6 434.0 L 654.6 392.0 L 709.1 392.0" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 600.0 434.0 L 654.6 434.0 L 654.6 434.0 L 709.1 434.0" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 600.0 434.0 L 654.6 434.0 L 654.6 476.0 L 709.1 476.0" fill="none" stroke="#B45309" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 332.0 506.0 L 370.0 506.0 L 370.0 578.0 L 408.0 578.0" fill="none" stroke="#6D28D9" stroke-width="2.0" stroke-opacity="0.72"/>
+<path d="M 571.9 578.0 L 640.5 578.0 L 640.5 536.0 L 709.1 536.0" fill="none" stroke="#6D28D9" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 571.9 578.0 L 640.5 578.0 L 640.5 578.0 L 709.1 578.0" fill="none" stroke="#6D28D9" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 571.9 578.0 L 640.5 578.0 L 640.5 620.0 L 709.1 620.0" fill="none" stroke="#6D28D9" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 332.0 506.0 L 370.0 506.0 L 370.0 722.0 L 408.0 722.0" fill="none" stroke="#BE123C" stroke-width="2.0" stroke-opacity="0.72"/>
+<path d="M 600.0 722.0 L 654.6 722.0 L 654.6 680.0 L 709.1 680.0" fill="none" stroke="#BE123C" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 600.0 722.0 L 654.6 722.0 L 654.6 722.0 L 709.1 722.0" fill="none" stroke="#BE123C" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 600.0 722.0 L 654.6 722.0 L 654.6 764.0 L 709.1 764.0" fill="none" stroke="#BE123C" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 332.0 506.0 L 370.0 506.0 L 370.0 866.0 L 408.0 866.0" fill="none" stroke="#0369A1" stroke-width="2.0" stroke-opacity="0.72"/>
+<path d="M 633.1 866.0 L 671.1 866.0 L 671.1 824.0 L 709.1 824.0" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 633.1 866.0 L 671.1 866.0 L 671.1 866.0 L 709.1 866.0" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.52"/>
+<path d="M 633.1 866.0 L 671.1 866.0 L 671.1 908.0 L 709.1 908.0" fill="none" stroke="#0369A1" stroke-width="1.35" stroke-opacity="0.52"/>
+<rect x="42.0" y="476.0" width="290.0" height="60" fill="#1B365D" stroke="#0F172A" stroke-width="1.2"/>
+<text x="187.0" y="512.0" text-anchor="middle" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="15.5" font-weight="700" fill="#FFFDF9">丘赛 · 分析与微分方程</text>
+<rect x="408.0" y="127.0" width="204.8" height="38" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.65"/>
+<text x="424.0" y="151.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#1E40AF">1. 测度论与 Lebesgue 积分</text>
+<rect x="709.1" y="88.0" width="297.2" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="88.0" width="3.5" height="32" fill="#1E40AF"/>
+<text x="723.1" y="108.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">外测度、Carathéodory 扩张与可测函数逼近</text>
+<rect x="709.1" y="130.0" width="282.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="130.0" width="3.5" height="32" fill="#1E40AF"/>
+<text x="723.1" y="150.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">单调收敛 MCT、Fatou 引理与控制收敛 DCT</text>
+<rect x="709.1" y="172.0" width="326.3" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="172.0" width="3.5" height="32" fill="#1E40AF"/>
+<text x="723.1" y="192.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Fubini-Tonelli 定理、Radon-Nikodym 与 L^p 空间</text>
+<rect x="408.0" y="271.0" width="163.9" height="38" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.65"/>
+<text x="424.0" y="295.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#0F766E">2. 泛函分析与谱理论</text>
+<rect x="709.1" y="232.0" width="318.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="232.0" width="3.5" height="32" fill="#0F766E"/>
+<text x="723.1" y="252.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Hahn-Banach、一致有界性、开映射与闭图像定理</text>
+<rect x="709.1" y="274.0" width="287.1" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="274.0" width="3.5" height="32" fill="#0F766E"/>
+<text x="723.1" y="294.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Hilbert 空间正交投影、Riesz 表示与弱紧性</text>
+<rect x="709.1" y="316.0" width="359.0" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="316.0" width="3.5" height="32" fill="#0F766E"/>
+<text x="723.1" y="336.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">紧自伴算子 Hilbert-Schmidt 谱分解与 Fredholm 二择一</text>
+<rect x="408.0" y="415.0" width="192.0" height="38" fill="#FFFBEB" stroke="#B45309" stroke-width="1.65"/>
+<text x="424.0" y="439.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#B45309">3. 傅里叶分析与调和逼近</text>
+<rect x="709.1" y="376.0" width="348.9" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="376.0" width="3.5" height="32" fill="#B45309"/>
+<text x="723.1" y="396.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">傅里叶级数 Fejér 核、Dirichlet 核与 Parseval 等式</text>
+<rect x="709.1" y="418.0" width="350.5" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="418.0" width="3.5" height="32" fill="#B45309"/>
+<text x="723.1" y="438.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Schwartz 空间、Plancherel 定理与 Poisson 求和公式</text>
+<rect x="709.1" y="460.0" width="329.1" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="460.0" width="3.5" height="32" fill="#B45309"/>
+<text x="723.1" y="480.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Hardy-Littlewood 极大函数与 Lebesgue 微分定理</text>
+<rect x="408.0" y="559.0" width="163.9" height="38" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.65"/>
+<text x="424.0" y="583.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#6D28D9">4. 复分析与共形映射</text>
+<rect x="709.1" y="520.0" width="338.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="520.0" width="3.5" height="32" fill="#6D28D9"/>
+<text x="723.1" y="540.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Cauchy 积分定理、Morera、Liouville 与最大模原理</text>
+<rect x="709.1" y="562.0" width="338.7" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="562.0" width="3.5" height="32" fill="#6D28D9"/>
+<text x="723.1" y="582.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Laurent 级数、留数计算、辐角原理与 Rouché 定理</text>
+<rect x="709.1" y="604.0" width="345.8" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="604.0" width="3.5" height="32" fill="#6D28D9"/>
+<text x="723.1" y="624.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Schwarz 引理、Riemann 映射定理与调和函数解析延拓</text>
+<rect x="408.0" y="703.0" width="192.0" height="38" fill="#FFF1F2" stroke="#BE123C" stroke-width="1.65"/>
+<text x="424.0" y="727.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#BE123C">5. 常微分方程与动力系统</text>
+<rect x="709.1" y="664.0" width="344.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="664.0" width="3.5" height="32" fill="#BE123C"/>
+<text x="723.1" y="684.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Picard-Lindelöf 局部存在唯一性与 Gronwall 不等式</text>
+<rect x="709.1" y="706.0" width="344.5" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="706.0" width="3.5" height="32" fill="#BE123C"/>
+<text x="723.1" y="726.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">线性系统基本矩阵、Floquet 理论与 Lyapunov 稳定性</text>
+<rect x="709.1" y="748.0" width="362.1" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="748.0" width="3.5" height="32" fill="#BE123C"/>
+<text x="723.1" y="768.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">Poincaré-Bendixson 定理与 Sturm-Liouville 边值问题</text>
+<rect x="408.0" y="847.0" width="225.1" height="38" fill="#F0F9FF" stroke="#0369A1" stroke-width="1.65"/>
+<text x="424.0" y="871.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="700" fill="#0369A1">6. 偏微分方程与 Sobolev 空间</text>
+<rect x="709.1" y="808.0" width="329.6" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="808.0" width="3.5" height="32" fill="#0369A1"/>
+<text x="723.1" y="828.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">调和函数均值性、极大值原理、能量法与热核基本解</text>
+<rect x="709.1" y="850.0" width="353.2" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="850.0" width="3.5" height="32" fill="#0369A1"/>
+<text x="723.1" y="870.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">波动方程 d'Alembert / Kirchhoff 公式与有限传播速度</text>
+<rect x="709.1" y="892.0" width="362.9" height="32" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="709.1" y="892.0" width="3.5" height="32" fill="#0369A1"/>
+<text x="723.1" y="912.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.6" fill="#1E1B18">广义函数、Sobolev 嵌入定理、Rellich 紧性与椭圆正则性</text>
+</svg>

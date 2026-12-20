@@ -1,0 +1,98 @@
+[
+  {
+    "chapterId": "ch1",
+    "layerTag": "Module 1 · Measure Theory & Lp Spaces",
+    "sections": [
+      "Lebesgue 外测度、Borel $\\sigma$-代数、Egorov 与 Luzin 定理、正测度集 Lebesgue 密度点（2022 P3）",
+      "积分三大极限定理（MCT / Fatou / DCT）、Tonelli–Fubini 换序与 $I_n$ 递推积分估计（2026 P1）",
+      "$L^p$ 完备性与 Hölder/Minkowski/Jensen 不等式、Radon–Nikodym 分解、Hardy–Littlewood 极大函数与 $\\mathrm{BMO}$（2025 P6）"
+    ],
+    "formulas": [
+      "Fatou：$\\int \\liminf f_n \\le \\liminf \\int f_n$；Hölder：$\\|fg\\|_1 \\le \\|f\\|_p\\|g\\|_q\\;\\left(\\frac{1}{p}+\\frac{1}{q}=1\\right)$",
+      "弱 $(1,1)$ 极大估计：$|\\{Mf>\\lambda\\}| \\le \\frac{C_n}{\\lambda}\\|f\\|_{L^1}$；$\\|f\\|_{\\mathrm{BMO}} = \\sup_Q \\frac{1}{|Q|}\\int_Q |f-f_Q|$"
+    ],
+    "examTraps": "套用 DCT 前必须显式写出与 $n$ 无关的可积控制函数 $g\\in L^1$；换积分次序须先用 Tonelli 检验 $\\iint |f| < \\infty$，不可对非绝对可积函数直接换序。",
+    "pptFile": "ustc-yu-shucheng-real-analysis.pdf",
+    "textbookDoc": "axler-measure-integration-real-analysis.pdf"
+  },
+  {
+    "chapterId": "ch2",
+    "layerTag": "Module 2 · Functional Analysis & Spectral Theory",
+    "sections": [
+      "Banach 空间四大基石：Hahn–Banach、一致有界（Banach–Steinhaus）、开映射与闭图像定理（2026 P4 / 2022 P4）",
+      "Hilbert 空间正交投影、Riesz 表示、弱收敛与自反空间紧性、Arzelà–Ascoli 判别法（2023 P4 / 2025 Ind P3）",
+      "紧算子理想、Riesz–Fredholm 二择一、自伴算子谱定理与预解式紧性（2024 P2 / 2023 Team P3）"
+    ],
+    "formulas": [
+      "Fredholm 二择一（$K$ 紧）：$\\ker(I-K)=\\{0\\} \\iff (I-K)^{-1}\\in\\mathcal{B}(H)$",
+      "自伴算子预解式：$\\|(T-\\lambda I)^{-1}\\| = \\operatorname{dist}(\\lambda,\\sigma(T))^{-1}$；弱收敛 $\\|x\\| \\le \\liminf \\|x_n\\|$"
+    ],
+    "examTraps": "一致有界与闭图像定理都依赖定义域的 Banach 完备性；无限维空间中单位球闭且有界但不再紧致，必须借助 Arzelà–Ascoli、紧算子或弱紧性提取收敛子列。",
+    "pptFile": "mit-18102-functional-analysis-lec.pdf",
+    "textbookDoc": "axler-measure-integration-real-analysis.pdf"
+  },
+  {
+    "chapterId": "ch3",
+    "layerTag": "Module 3 · Fourier Analysis & Approximation",
+    "sections": [
+      "傅里叶级数、Dirichlet 核 Gibbs 过冲与 Fejér 核 Cesàro 一致逼近、Riemann–Lebesgue 与系数衰减诊断（2020 P2）",
+      "Parseval 恒等式、Weyl 等分布定理（2025 Ind P1）与磨光核 $\\chi_\\varepsilon*f$ 几乎处处收敛（2020 P1 / 2021 P3）",
+      "Schwartz 空间、Plancherel 等距、Poisson 求和、Heisenberg 不确定性（2023 Ind P1）与双线性频域估计（2024 P3）"
+    ],
+    "formulas": [
+      "Fejér 核：$F_N(x) = \\frac{1}{N}\\left(\\frac{\\sin(Nx/2)}{\\sin(x/2)}\\right)^2 \\ge 0$；Poisson 求和：$\\sum_{n\\in\\mathbb{Z}} f(x+n) = \\sum_{k\\in\\mathbb{Z}} \\hat{f}(k)e^{2\\pi ikx}$",
+      "Heisenberg 不确定性：$\\left(\\int_{\\mathbb{R}} x^2|\\psi|^2\\,\\mathrm{d}x\\right)\\left(\\int_{\\mathbb{R}} |\\psi'|^2\\,\\mathrm{d}x\\right) \\ge \\frac{1}{4}\\|\\psi\\|_2^4$"
+    ],
+    "examTraps": "不同教材的傅里叶变换 $2\\pi$ 因子位置不同（Stein 放在指数，Evans 放在逆变换），动笔前须写明归一化约定；分段光滑函数在跳跃点处的系数按 $O(1/|k|)$ 衰减，绝非 $O(1/k^2)$。",
+    "pptFile": "stanford-ee261-fourier-book.pdf",
+    "textbookDoc": "stein-shakarchi-fourier-analysis.pdf"
+  },
+  {
+    "chapterId": "ch4",
+    "layerTag": "Module 4 · Complex Analysis & Conformal Maps",
+    "sections": [
+      "全纯函数、Wirtinger 算子与 Cauchy–Pompeiu $\\bar{\\partial}$ 公式（2026 P3）、Cauchy 积分估计与 Liouville/Picard 刚性（2020 P4 / 2021 P4）",
+      "孤立奇点、Laurent 展开、留数积分、辐角原理与 Rouché 零点计数、缠绕数与正则同伦（2025 P4）",
+      "调和与次调和函数、Hadamard 三圆/三线定理（2025 P3 / 2021 P5）、Schwarz 引理、Blaschke 乘积（2020 P6）与 Riemann 映射（2022 Ind P2）"
+    ],
+    "formulas": [
+      "辐角原理：$\\frac{1}{2\\pi i}\\oint_{\\partial\\Omega}\\frac{f'}{f}\\,\\mathrm{d}z = N_0 - N_p$；Cauchy–Pompeiu：$\\partial_{\\bar{z}}\\left(\\frac{1}{2\\pi i}\\iint \\frac{f(\\zeta)}{\\zeta-z}\\,\\mathrm{d}\\zeta\\wedge\\mathrm{d}\\bar{\\zeta}\\right) = f(z)$",
+      "圆盘自同构：$\\varphi_a(z) = e^{i\\theta}\\frac{z-a}{1-\\bar{a}z}$；Hadamard 三圆：$M(r) \\le M(r_1)^{\\frac{\\ln(r_2/r)}{\\ln(r_2/r_1)}} M(r_2)^{\\frac{\\ln(r/r_1)}{\\ln(r_2/r_1)}}$"
+    ],
+    "examTraps": "复面积元 $\\mathrm{d}\\zeta\\wedge\\mathrm{d}\\bar{\\zeta} = -2i\\,\\mathrm{d}x\\wedge\\mathrm{d}y$ 含 $-2i$ 因子；使用 Rouché 定理前须验证边界上严格不等式 $|g| < |f|$；使用三线/三圆定理时无界区域须先乘阻尼因子 $e^{\\varepsilon z^2}$ 压制无穷远。",
+    "pptFile": "uc-irvine-math147-complex-analysis.pdf",
+    "textbookDoc": "ahlfors-complex-analysis-3e.pdf"
+  },
+  {
+    "chapterId": "ch5",
+    "layerTag": "Module 5 · ODEs, Phase Space & Sturm–Liouville",
+    "sections": [
+      "Picard–Lindelöf 局部存在唯一、Gronwall 不等式与全局延拓、周期系统 Massera 周期解（2022 P6）与 Euler–Cauchy 显式求解（2025 P1）",
+      "矩阵指数、Lie–Trotter 与 Baker–Campbell–Hausdorff 恒等式（2026 P2 / 2023 P1）、Liouville 朗斯基行列式与 Floquet 理论",
+      "二维相平面、哈密顿首次积分（2020 P5）、Lyapunov 函数与中心流形稳定性（2023 Ind P3）、Poincaré–Bendixson、Hopf 分岔与 Sturm–Liouville 边值（2023 P2）"
+    ],
+    "formulas": [
+      "BCH 中心对易公式：$[X,[X,Y]]=[Y,[X,Y]]=0 \\implies e^X e^Y = e^{X+Y+\\frac{1}{2}[X,Y]}$",
+      "Sturm–Liouville：$-(p(x)y')' + q(x)y = \\lambda w(x)y$；Gronwall：$y'\\le ay+b \\implies y(t)\\le e^{at}\\left(y_0+\\int_0^t b e^{-as}\\,\\mathrm{d}s\\right)$"
+    ],
+    "examTraps": "局部 Lipschitz 仅保证局部解，证明全局存在必须结合 Gronwall 或守恒能量排除有限时间爆破；线性化特征值实部为零时（非双曲点），不能套用 Hartman–Grobman，须借助 Lyapunov 函数或中心流形。",
+    "pptFile": "teschl-ode-dynamical-systems.pdf",
+    "textbookDoc": "teschl-ode-dynamical-systems.pdf"
+  },
+  {
+    "chapterId": "ch6",
+    "layerTag": "Module 6 · PDEs, Distributions & Sobolev Spaces",
+    "sections": [
+      "一阶特征线、Burgers 激波与 Rankine–Hugoniot 条件；Laplace/Poisson 方程、Green 函数、极值原理与无穷远容量渐近（2022 P5 / 2024 Ind P3）",
+      "热方程基本解、周期热核 Poisson 求和与短时高斯估计（2026 P5 / 2024 P4）；波动方程 d'Alembert/Kirchhoff 公式、有限传播速度与能量估计（2019 Team P5 / 2022 Ind P4）",
+      "广义函数与弱导数、Sobolev 嵌入与 Hardy/Gagliardo–Nirenberg 不等式（2025 P2 / 2019 P2）、Lax–Milgram 与半线性椭圆变分弱解（2021 P6 / 2020 P3 / 2019 P5）"
+    ],
+    "formulas": [
+      "Hardy 最优常数（$n\\ge 3$）：$\\int_{\\mathbb{R}^n}\\frac{u^2}{|x|^2}\\,\\mathrm{d}x \\le \\frac{4}{(n-2)^2}\\int_{\\mathbb{R}^n}|\\nabla u|^2\\,\\mathrm{d}x$",
+      "热核：$\\Phi_H(x,t)=(4\\pi t)^{-n/2}e^{-|x|^2/(4t)}$；波动能量：$E(t)=\\frac{1}{2}\\int (u_t^2 + c^2|\\nabla u|^2)\\,\\mathrm{d}x$"
+    ],
+    "examTraps": "使用能量法证明局部估计（如 Caccioppoli / 有限传播速度）须选光滑截断函数 $\\eta$ 并用带 $\\varepsilon$ 的 Young 不等式吸收梯度交叉项；变分法构造弱解时务必核对泛函强制性（Poincaré）与次临界紧嵌入（Rellich）。",
+    "pptFile": "uc-davis-hunter-pde-notes.pdf",
+    "textbookDoc": "stanford-ee261-fourier-book.pdf"
+  }
+]
