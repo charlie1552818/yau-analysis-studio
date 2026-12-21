@@ -920,7 +920,7 @@ function AnaPdeHeatWaveLab({ onJumpToExam }: LabWidgetProps) {
         {/* Probe vertical line at x=3.2 */}
         <line x1={pdeData.mX(3.2)} y1="36" x2={pdeData.mX(3.2)} y2="246" stroke={PALETTE.amber} strokeWidth="1.2" strokeDasharray="3 3" />
         <text x={pdeData.mX(3.2) - 2} y="48" textAnchor="end" fontSize="9.5" fontFamily={MONO_FONT} fill={PALETTE.amber}>
-          探针 x=3.2
+          采样点 x=3.2
         </text>
         <path d={pdeData.u0Path} fill="none" stroke={PALETTE.muted} strokeWidth="1.2" strokeDasharray="4 3" />
         <path d={pdeData.wavePath} fill="none" stroke={PALETTE.blue} strokeWidth="2.1" />
