@@ -68,44 +68,44 @@ const RAW = {
   },
   "examSprintTip": "冲刺建议：每套半决赛笔试严格限时 2 小时全英文独立书写证明，总决赛阶段按「40 分钟演草 + 30 分钟黑板英文口述」重点演练定理条件核验、反例构造与能量估计。",
   "eyebrowBadge": "丘成桐大学生数学竞赛 · 分析与微分方程方向（华罗庚奖）备考工作台",
-  "heroLead": "严格对照官方《Syllabus on Analysis and Differential Equations》6 大模块，全本上线本地 91 份权威经典教材、MIT/Stanford/UC Davis/UC Irvine/中科大高阶讲义与 2010–2026 历年真题（Axler / Rudin / Stein–Shakarchi / Ahlfors / Teschl / Evans / Arnold / 陶哲轩 / 谢惠民 / MIT 18.102 / Hunter PDE），精排 2019–2026 全部 20 套笔试与清华总决赛原卷。",
-  "heroDetails": "一站汇聚本地 91 份官方真题与核心专著讲义（229.88 MB）：含 16 部经典教材全本、12 份顶尖高校深度讲义及习题解答、30 份历年半决赛笔试卷（含 2020–2022 官方标准解答）与 31 份清华总决赛真题，全部支持站内 PDF.js 高清翻页、页码锚点精读与全文检索；题库精排 26 套卷共 144 题（84 道真题全英文重排解析 + 60 道自动判分速测）与 5 部专著 1,065 道课后习题。",
-  "heroUsageTip": "集成 7 张纯矢量思维导图、6 模块考纲蓝图、6 个交互数学实验台、KaTeX 核心定理速查表与 91 份站内阅读资料；按 Ctrl/⌘ K 可即时检索全部 1,332 条教材、高校讲义与真题正文。",
+  "heroLead": "严格对照官方《Syllabus on Analysis and Differential Equations》6 大模块，全本上线 101 份权威教材、10 部博士与研究级前沿专著、MIT/Stanford/UC Davis/中科大高阶讲义与 2010–2026 历年真题，以及 2019–2026 全 22 套真题卷与 6 套博士资格考超纲卷。",
+  "heroDetails": "汇集 101 份官方真题、经典教材与博士研究专著，总计 247.48 MB：含 Dyatlov–Zworski 散射共振、Teschl 量子谱论、Ambrosio–Gigli 最优传输、Dafermos–Rodnianski 黑洞波动方程、Fornæss 多复变、陶哲轩傅里叶限制性、Colding–Minicozzi 极小曲面、Ros-Oton 非局部椭圆与 Inayama 扭曲 Hörmander L2 估计等 10 部研究级专著，以及 34 套精排试卷共 202 题和 1,065 道专著课后习题。",
+  "heroUsageTip": "页面集成 7 张纯矢量思维导图、6 模块考纲蓝图、6 个交互数学实验台、KaTeX 核心定理速查表与 101 份站内阅读资料；按 Ctrl/⌘ K 可检索全部 1,565 条教材、博士研究专著与真题正文。",
   "printHeaderTitle": "丘成桐大学生数学竞赛 · 分析与微分方程 6 大模块核心定理与估计速查纸（A4 双栏打印版）",
   "printHeaderSub": "Measure & Lp · Functional & Spectral · Fourier · Complex · ODE & Dynamical Systems · PDE & Sobolev · 丘赛分析微方工作台",
-  "kpiQuizVal": "144",
-  "kpiQuizLabel": "题库总题（60 自动判分）",
+  "kpiQuizVal": "202",
+  "kpiQuizLabel": "题库总题 · 90 自动判分",
   "moduleBadges": {
     "knowledge": "18 卡 · 6 模块",
-    "problems": "12 道真题精讲",
-    "mockbank": "26 卷 · 144 题",
-    "reader": "1,332 单元"
+    "problems": "18 道精讲 · 含 6 博士旗舰",
+    "mockbank": "34 卷 · 202 题",
+    "reader": "1,565 单元"
   },
   "moduleDescs": {
     "knowledge": "官方 6 模块双语考纲提炼、Axler / Stein / Ahlfors / Teschl 页码锚点与批注",
-    "problems": "2020–2026 半决赛与总决赛经典大题分步证明 + 30 分钟英文口试答辩模板",
-    "mockbank": "2019–2026 全部 20 套真题（含 2020–2022 官方解答）+ 5 部名著习题共 1,065 题",
-    "reader": "跨 1,332 条经典教材、MIT/Stanford/UC Davis/中科大讲义与历年真题全文检索"
+    "problems": "2020–2026 真题大题 12 道与博士资格考研究前沿旗舰精讲 6 道，配分步证明与口试要点",
+    "mockbank": "2019–2026 全 22 套真题、6 套博士研究超纲卷共 48 题，另含 5 部名著习题 1,065 题",
+    "reader": "跨 1,565 条经典教材、10 部博士研究专著、MIT/Stanford/中科大讲义与历年真题全文检索"
   },
   "navTooltips": {
-    "framework": "7 张矢量导图、6 模块蓝图、6 个交互数学实验与 91 份资料中心",
+    "framework": "7 张矢量导图、6 模块蓝图、6 个交互数学实验与 101 份教材和博士专著资料中心",
     "knowledge": "18 张 6 大模块中英考纲精读卡与批注打卡",
-    "problems": "12 道 2020–2026 丘赛代表性真题与口试精讲",
-    "mockbank": "26 套卷共 144 题 + 5 部经典教材课后习题共 1,065 题",
-    "reader": "跨 1,332 条专业教材、高校讲义与官方真题全文检索"
+    "problems": "18 道 2020–2026 真题与博士研究前沿旗舰大题精讲",
+    "mockbank": "34 套卷共 202 题，含 48 道博士研究级超纲题，另含 1,065 道经典教材习题",
+    "reader": "跨 1,565 条专业教材、10 部博士研究专著、高校讲义与官方真题全文检索"
   },
-  "problemsPageSub": "精选 2020–2026 丘赛分析与微分方程半决赛与清华总决赛代表性题目共 12 道（每模块 2 道），含双语审题触发器、KaTeX 严谨证明、交互数学实验与 30 分钟英文口试答辩要点。",
-  "readerPageSub": "跨核心经典教材正文（781 节）、MIT 18.102 / UC Davis Hunter PDE / UC Irvine / 中科大讲义与大纲（463 页）、历年笔试与总决赛原卷（88 页）智能检索。",
+  "problemsPageSub": "精选 18 道代表性大题，含 2020–2026 丘赛分析与微分方程半决赛及清华总决赛真题 12 道，以及对标博士资格考与研究前沿的旗舰精讲 6 道，每模块各 3 道，配双语审题、KaTeX 证明、博士专著页码与 30 分钟英文口试要点。",
+  "readerPageSub": "跨核心经典教材正文 781 节、MIT 18.102 / UC Davis Hunter PDE / 中科大讲义与大纲 463 页、历年真题与 10 部博士研究专著 321 页全文检索。",
   "readerUsageTip": "支持中英双语分析术语与常见缩写互搜（dct 对应控制收敛、bmo 对应有界平均振动、hs 对应 Hilbert-Schmidt、sl 对应 Sturm-Liouville、bch 对应 Baker-Campbell-Hausdorff、pde 对应偏微分方程）；按 Ctrl/⌘ K 全局直达。",
   "problemSearchPlaceholder": "搜真题（无理数递推、Hardy、Rouché、Blaschke、BCH、Duffing、热核、Fredholm）…",
   "readerSearchPlaceholder": "输入中英文分析概念或教材名（如 Fatou、Fredholm、Fejér、Blaschke、Gronwall、Sobolev、2026）…",
-  "paletteCorpusHint": "跨 1,332 条提取正文（Axler · Stein–Shakarchi · Ahlfors · Howell · Teschl · Rudin 详解 · MIT 18.102 · UC Davis Hunter PDE · 中科大实分析 · 2019–2026 真题）",
+  "paletteCorpusHint": "跨 1,565 条提取正文 · Axler · Stein · Ahlfors · Teschl · Evans · 10 部博士研究专著 · 2019–2026 真题",
   "readerTabLabels": {
     "textbook": "权威经典教材正文",
     "ppt": "名校高阶讲义与大纲",
     "notesPdf": "历年笔试与总决赛真题"
   },
-  "materialsSub": "本地全部 91 份核心教材、名校深度讲义与 2010–2026 笔试及清华总决赛原卷（Axler / Rudin / Stein–Shakarchi / Ahlfors / Teschl / Evans / Arnold / 陶哲轩 / 谢惠民 / MIT 18.102 / UC Davis Hunter PDE / 中科大实分析）均支持站内翻页与下载。",
+  "materialsSub": "收录 101 份资料共 247.48 MB，含 10 部博士与研究级前沿专著、16 部经典教材全本、12 份顶尖高校讲义及 2010–2026 笔试与清华总决赛原卷，均支持站内翻页与下载。",
   "cheatSheetTitle": "丘赛分析与微分方程 6 大模块核心定理、估计与教材对照表",
   "cheatSheetSub": "汇总官方考纲指定专著、本地开放教材与名校讲义、核心公式与高频考题（支持 A4 双栏打印）。",
   "mindMaps": [
@@ -164,29 +164,29 @@ const RAW = {
       "paperId": 1,
       "badge": "2026 最新",
       "tone": "accent",
-      "title": "2026（第17届）半决赛笔试原卷",
+      "title": "2026 第 17 届半决赛笔试原卷",
       "meta": "5 题全英文 · 无理数递推 / BCH / 周期热核"
     },
     {
       "paperId": 5,
       "badge": "含官方解答",
       "tone": "success",
-      "title": "2022（第13届）半决赛 + 官方 3 页解答",
+      "title": "2022 第 13 届半决赛 + 官方 3 页解答",
       "meta": "含正测度集 AP / 多项式闭子空间 / Massera 周期解"
     },
     {
-      "paperId": 10,
-      "badge": "清华总决赛",
-      "tone": "accent",
-      "title": "2025 总决赛 · 个人单项（Individual）",
-      "meta": "Weyl 等分布 / C(K) 等距 / 椭圆强极值原理"
+      "paperId": 29,
+      "badge": "博士研究超纲",
+      "tone": "warning",
+      "title": "博士资格考与研究前沿超纲卷 I",
+      "meta": "6 题多问深度证明 · 奇异积分 / 插值理论 / 无界自伴谱"
     },
     {
-      "paperId": 26,
-      "badge": "自动判分",
+      "paperId": 32,
+      "badge": "超纲自动判分",
       "tone": "success",
-      "title": "模块6 偏微分方程与 Sobolev 速测",
-      "meta": "10 题即时判分 · 热核 / 能量唯一 / Sobolev 嵌入"
+      "title": "博士资格考超纲客观精测 I",
+      "meta": "10 题即时判分 · 实分析 / 最优传输 / 无界算子谱"
     }
   ],
   "quickResources": [
@@ -361,7 +361,13 @@ const RAW = {
     "Hardy",
     "Sobolev",
     "Heat Kernel",
-    "2026"
+    "2026",
+    "Optimal Transport",
+    "Tomas-Stein",
+    "Hormander",
+    "Kato-Rellich",
+    "Pohozaev",
+    "Scattering"
   ],
   "synonymMap": {
     "dct": [
@@ -560,9 +566,11 @@ const RAW = {
     ]
   },
   "paperGroupOrder": [
-    "半决赛笔试原卷（2019–2026）",
-    "清华总决赛面试原卷（Individual / Overall / Team）",
-    "6 大模块概念公式速测（自动判分）"
+    "半决赛笔试原卷 · 2019–2026",
+    "清华总决赛面试原卷 · Individual / Overall / Team",
+    "博士资格考与研究前沿超纲卷",
+    "博士资格考超纲客观精测 · 自动判分",
+    "6 大模块概念公式速测 · 自动判分"
   ],
   "staticPaperShortcuts": [
     {
@@ -612,6 +620,38 @@ const RAW = {
     {
       "id": 12,
       "title": "2023 总决赛 · 分析与微分方程个人单项赛（Individual）"
+    },
+    {
+      "id": 27,
+      "title": "2021 年第十二届丘赛 · 分析与微方总决赛个人单项赛（原卷补全精解）"
+    },
+    {
+      "id": 28,
+      "title": "2019–2020 丘赛总决赛 · 分析与微方个人单项赛精选（原卷补全精解）"
+    },
+    {
+      "id": 29,
+      "title": "博士资格考与研究前沿超纲卷 I · 奇异积分、插值理论与无界自伴谱"
+    },
+    {
+      "id": 30,
+      "title": "博士资格考与研究前沿超纲卷 II · 多复变 L2 估计、微局部与几何分析"
+    },
+    {
+      "id": 31,
+      "title": "博士资格考与研究前沿超纲卷 III · 非线性椭圆正则性、色散 PDE 与波方程衰减"
+    },
+    {
+      "id": 32,
+      "title": "博士资格考超纲客观精测 I · 实分析、最优传输与无界算子谱"
+    },
+    {
+      "id": 33,
+      "title": "博士资格考超纲客观精测 II · 调和分析、限制性估计与多复变几何"
+    },
+    {
+      "id": 34,
+      "title": "博士资格考超纲客观精测 III · 椭圆正则性、分数阶 Sobolev 与色散双曲 PDE"
     }
   ],
   "pptPdfMap": {
@@ -1088,12 +1128,18 @@ export const SITE_CONFIG: SiteConfig = {
     status: RAW.examSchedule.status as 'projected' | 'official',
   },
   classifyPaperGroup(p: MockPaper) {
+    if (p.title.includes('超纲客观精测')) {
+      return '博士资格考超纲客观精测 · 自动判分';
+    }
+    if (p.title.includes('博士资格考与研究前沿') || p.title.includes('研究前沿超纲')) {
+      return '博士资格考与研究前沿超纲卷';
+    }
     if (p.title.includes('专项速测') || p.title.includes('自动判分')) {
-      return '6 大模块概念公式速测（自动判分）';
+      return '6 大模块概念公式速测 · 自动判分';
     }
     if (p.title.includes('总决赛')) {
-      return '清华总决赛面试原卷（Individual / Overall / Team）';
+      return '清华总决赛面试原卷 · Individual / Overall / Team';
     }
-    return '半决赛笔试原卷（2019–2026）';
+    return '半决赛笔试原卷 · 2019–2026';
   },
 };

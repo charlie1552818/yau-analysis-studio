@@ -1980,6 +1980,700 @@
         "keyConditions": "务必通过分段拼接检查 $u_\\varepsilon\\in H^1(\\mathbb{R}^n)$（无跳跃弱导数即分段导数）",
         "whyTriggered": "Sobolev/Hardy 奇异权积分不等式求证并确定最优常数"
       }
+    },
+    {
+      "id": "ana-phd-ch1",
+      "chapterId": "ch1",
+      "sourceBadge": "博士资格考 · 最优传输与几何不等式",
+      "type": "comprehensive",
+      "typeLabel": "实分析前沿 · Brenier 定理、Kantorovich 对偶与 Talagrand / Log-Sobolev",
+      "pptRef": "ustc-yu-shucheng-real-analysis.pdf",
+      "diagramType": "ana-lebesgue",
+      "title": "最优传输 Brenier 极分解、Kantorovich 对偶与 Talagrand / 对数 Sobolev 不等式",
+      "stem": "设 $\\mu, \\nu \\in \\mathcal{P}_2(\\mathbb{R}^n)$ 为具有有限二阶矩的 Borel 概率测度，考察二次 Wasserstein 距离\n$$W_2^2(\\mu,\\nu) := \\inf_{\\gamma\\in\\Pi(\\mu,\\nu)}\\iint_{\\mathbb{R}^n\\times\\mathbb{R}^n}|x - y|^2\\,\\mathrm{d}\\gamma(x,y).$$\n(a) 导出二次代价下的 Kantorovich 对偶与凸共轭形式，并在 $\\mu \\ll \\mathcal{L}^n$ 条件下证明 Brenier 定理：存在 $\\mu$-几乎处处唯一的凸函数梯度 $T = \\nabla\\varphi$ 实现最优传输；\n(b) 沿 McCann 位移测地线 $T_t = (1-t)\\mathrm{Id} + t\\nabla\\varphi$ 证明相对熵关于高斯测度 $\\mathrm{d}\\gamma_n(x) = (2\\pi)^{-n/2}e^{-|x|^2/2}\\,\\mathrm{d}x$ 的 $1$-位移凸性；\n(c) 由 $1$-位移凸性与 HWI 不等式统一导出 Talagrand 传输熵不等式 $W_2^2(\\mu, \\gamma_n) \\le 2\\operatorname{Ent}_{\\gamma_n}(\\mu)$、对数 Sobolev 不等式与 Brunn–Minkowski 不等式。",
+      "triggers": [
+        {
+          "stemClause": "W_2^2(μ,ν) = inf ∫|x - y|^2 dγ(x,y) 与 μ ≪ L^n",
+          "knowledgePoint": "Kantorovich 凸对偶 + Rademacher 凸函数几乎处处可微",
+          "why": "展开 $|x-y|^2 = |x|^2 + |y|^2 - 2x\\cdot y$ 立刻把一般 $c$-凹势转化为标准 Legendre 共轭凸势 $\\varphi(x) + \\varphi^*(y) \\ge x\\cdot y$；最优规划支撑在次微分图 $y \\in \\partial\\varphi(x)$ 上，而 $\\mu \\ll \\mathcal{L}^n$ 与 Rademacher 定理把多值次微分压缩为单值梯度 $\\nabla\\varphi(x)$。",
+          "locator": {
+            "corpusId": "tb-0101",
+            "sourceKind": "word_textbook",
+            "docFile": "axler-measure-integration-real-analysis.pdf",
+            "paraIndex": 101,
+            "chapter": "Axler《测度、积分与实分析》",
+            "section": "Lebesgue Measure",
+            "subHeading": "Egorov, Luzin & Lebesgue Measure",
+            "page": "P.76",
+            "searchPrefix": "Section 2D Lebesgue Measure 61 11 Prove that if "
+          }
+        },
+        {
+          "stemClause": "McCann 位移插值 T_t = (1-t)Id + t∇φ 与相对熵 1-位移凸性",
+          "knowledgePoint": "Jacobi 行列式对数凹性 + 高斯势能严格二次凸性",
+          "why": "相对熵拆分为 Boltzmann 熵与二次势能两项：前者由 $\\log\\det((1-t)I + t D^2\\varphi)$ 凹性给出 $0$-位移凸，后者沿线性轨迹 $T_t(x)$ 的二阶导数精确产出 $W_2^2(\\mu_0,\\mu_1)$，从而合并为 $1$-位移凸并一键导出 HWI、Talagrand 与 Log-Sobolev。",
+          "locator": {
+            "corpusId": "tb-0101",
+            "sourceKind": "word_textbook",
+            "docFile": "axler-measure-integration-real-analysis.pdf",
+            "paraIndex": 101,
+            "chapter": "Axler《测度、积分与实分析》",
+            "section": "Lebesgue Measure",
+            "subHeading": "Egorov, Luzin & Lebesgue Measure",
+            "page": "P.76",
+            "searchPrefix": "Section 2D Lebesgue Measure 61 11 Prove that if "
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "Step 1 · Kantorovich 对偶化归为 Legendre 共轭凸势",
+          "citations": [],
+          "teacherWalkthrough": "在二次代价 $c(x,y) = \\frac{1}{2}|x - y|^2$ 下，Kantorovich 对偶给出\n$$\\frac{1}{2}W_2^2(\\mu,\\nu) = \\sup_{u(x)+v(y)\\le\\frac{1}{2}|x-y|^2}\\left(\\int u\\,\\mathrm{d}\\mu + \\int v\\,\\mathrm{d}\\nu\\right).$$\n令 $\\varphi(x) := \\frac{1}{2}|x|^2 - u(x)$、$\\psi(y) := \\frac{1}{2}|y|^2 - v(y)$，则约束精确等价于 Fenchel–Young 不等式 $\\varphi(x) + \\psi(y) \\ge x\\cdot y$。固定 $\\varphi$ 后最小化 $\\int\\psi\\,\\mathrm{d}\\nu$ 必取 $\\psi = \\varphi^*$，再取二次共轭 $\\varphi^{**} \\le \\varphi$ 不增目标值，故可将极值无损限制于下半连续凸势对 $(\\varphi, \\varphi^*)$：\n$$\\frac{1}{2}W_2^2(\\mu,\\nu) = \\frac{1}{2}\\int|x|^2\\,\\mathrm{d}\\mu + \\frac{1}{2}\\int|y|^2\\,\\mathrm{d}\\nu - \\inf_{\\varphi\\text{ 凸}}\\left(\\int\\varphi\\,\\mathrm{d}\\mu + \\int\\varphi^*\\,\\mathrm{d}\\nu\\right).$$",
+          "marginNote": "展开交叉项 $-x\\cdot y$ 是二次代价与经典凸分析 Legendre 变换对接的桥梁。"
+        },
+        {
+          "kind": "derivation",
+          "title": "Step 2 · Brenier 极分解与 Monge–Ampère 推前方程",
+          "citations": [],
+          "teacherWalkthrough": "设最优规划 $\\gamma \\in \\Pi(\\mu,\\nu)$ 与最优凸势 $\\varphi$ 实现强对偶，则非负函数 $\\varphi(x) + \\varphi^*(y) - x\\cdot y$ 关于 $\\gamma$ 积分为 $0$，从而在 $\\gamma$-几乎处处满足 $y \\in \\partial\\varphi(x)$。\n\n因为有限凸函数局部 Lipschitz，根据 Rademacher 定理，不可微点集 $N_\\varphi$ 的 Lebesgue 测度为零。利用前提 $\\mu \\ll \\mathcal{L}^n$ 得 $\\mu(N_\\varphi) = 0$，于是对 $\\mu$-几乎处处的 $x$，次微分退化为单点 $\\{\\nabla\\varphi(x)\\}$。这说明 $\\gamma = (\\mathrm{Id}\\times\\nabla\\varphi)_\\#\\mu$ 唯一集中在凸函数梯度映射 $T = \\nabla\\varphi$ 的图像上。当 $\\mu = f\\,\\mathrm{d}x$、$\\nu = g\\,\\mathrm{d}y$ 且 $\\varphi$ 光滑时，推前变量代换直接给出 Monge–Ampère 方程 $g(\\nabla\\varphi(x))\\det D^2\\varphi(x) = f(x)$。",
+          "marginNote": "Brenier 定理只要求源测度 $\\mu \\ll \\mathcal{L}^n$，允许目标测度 $\\nu$ 是离散或奇异测度。"
+        },
+        {
+          "kind": "derivation",
+          "title": "Step 3 · McCann 插值下的高斯相对熵 $1$-位移凸性",
+          "citations": [],
+          "teacherWalkthrough": "令 $\\mu_0 = \\rho_0\\,\\mathrm{d}\\gamma_n$、$\\mu_1 = \\rho_1\\,\\mathrm{d}\\gamma_n$，相对熵为 $\\operatorname{Ent}_{\\gamma_n}(\\mu) = \\int \\rho\\log\\rho\\,\\mathrm{d}\\gamma_n = \\int f\\log f\\,\\mathrm{d}x + \\frac{1}{2}\\int |x|^2 f(x)\\,\\mathrm{d}x + \\frac{n}{2}\\log(2\\pi)$（其中 $f(x) = \\rho(x)(2\\pi)^{-n/2}e^{-|x|^2/2}$）。\n\n沿位移测地线 $T_t(x) = (1-t)x + t\\nabla\\varphi(x)$，设 $D^2\\varphi(x)$ 的正特征值为 $\\lambda_1, \\dots, \\lambda_n$，由 $\\log\\det DT_t(x) = \\sum_{i=1}^n \\log((1-t) + t\\lambda_i)$ 关于 $t$ 凹，得 Boltzmann 熵部分 $\\mathcal{E}(\\mu_t)$ 满足 $\\frac{\\mathrm{d}^2}{\\mathrm{d}t^2}\\mathcal{E}(\\mu_t) \\ge 0$。另一方面，对二次势能项直接沿线性轨迹求二阶导：\n$$\\frac{\\mathrm{d}^2}{\\mathrm{d}t^2}\\left(\\frac{1}{2}\\int |T_t(x)|^2\\,\\mathrm{d}\\mu_0(x)\\right) = \\int |\\nabla\\varphi(x) - x|^2\\,\\mathrm{d}\\mu_0(x) = W_2^2(\\mu_0, \\mu_1).$$\n两项相加即证严格 $1$-位移凸性：\n$$\\operatorname{Ent}_{\\gamma_n}(\\mu_t) \\le (1-t)\\operatorname{Ent}_{\\gamma_n}(\\mu_0) + t\\operatorname{Ent}_{\\gamma_n}(\\mu_1) - \\frac{t(1-t)}{2}W_2^2(\\mu_0,\\mu_1).$$",
+          "marginNote": "Bakry–Émery 曲率维数条件 $\\operatorname{Ric} + D^2 V \\ge \\lambda I$ 的本质就是相对熵的 $\\lambda$-位移凸性。"
+        },
+        {
+          "kind": "derivation",
+          "title": "Step 4 · 统一推导 HWI、Talagrand 与对数 Sobolev 不等式",
+          "citations": [],
+          "teacherWalkthrough": "取 $\\mu_0 = \\mu = \\rho\\,\\mathrm{d}\\gamma_n$、$\\mu_1 = \\gamma_n$（$\\operatorname{Ent}_{\\gamma_n}(\\gamma_n) = 0$），在 $t = 0^+$ 对上述 $1$-位移凸不等式求右导数。在光滑情形下，利用散度计算得初始斜率 $\\left.\\frac{\\mathrm{d}}{\\mathrm{d}t}\\right|_{t=0^+}\\operatorname{Ent}_{\\gamma_n}(\\mu_t) = \\int \\nabla\\log\\rho\\cdot(\\nabla\\varphi(x) - x)\\,\\mathrm{d}\\mu \\ge -\\sqrt{I_{\\gamma_n}(\\mu)}\\,W_2(\\mu,\\gamma_n)$，其中 Fisher 信息 $I_{\\gamma_n}(\\mu) := \\int |\\nabla\\log\\rho|^2\\,\\mathrm{d}\\mu$。代入即得 **Otto–Villani HWI 不等式**：\n$$\\operatorname{Ent}_{\\gamma_n}(\\mu) \\le W_2(\\mu,\\gamma_n)\\sqrt{I_{\\gamma_n}(\\mu)} - \\frac{1}{2}W_2^2(\\mu,\\gamma_n).$$\n由此立刻推出两大基石不等式：\n1. **对数 Sobolev 不等式（LSI）**：利用二次配方法 $ab - \\frac{1}{2}a^2 \\le \\frac{1}{2}b^2$，立即消去 $W_2$ 得 $\\operatorname{Ent}_{\\gamma_n}(\\mu) \\le \\frac{1}{2}I_{\\gamma_n}(\\mu)$；\n2. **Talagrand $T_2$ 传输不等式**：把端点对调为 $\\mu_0 = \\gamma_n$、$\\mu_1 = \\mu$（在 $\\gamma_n$ 处 $\\nabla\\log 1 = 0$，斜率为 $0$！），立得 $0 \\le \\operatorname{Ent}_{\\gamma_n}(\\mu) - \\frac{1}{2}W_2^2(\\gamma_n, \\mu)$，即 $W_2^2(\\mu,\\gamma_n) \\le 2\\operatorname{Ent}_{\\gamma_n}(\\mu)$。此外由 $(\\det DT_t)^{1/n}$ 的凹性亦可直接推出 Prékopa–Leindler 与 Brunn–Minkowski 不等式。",
+          "marginNote": "HWI 一条不等式同时包揽了 LSI（配方法）与 Talagrand $T_2$（在参考测度处取零斜率）。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ana-phd-ch1-ab-1",
+          "sourceTag": "博士资格考 · 最优传输",
+          "locationLabel": "CH1 Brenier 定理与 HWI 不等式",
+          "corpusId": "tb-0101",
+          "searchPrefix": "Section 2D Lebesgue Measure 61 11 Prove that if ",
+          "note": "二次代价 Kantorovich 对偶 + Rademacher 唯一性 + 高斯相对熵 1-位移凸性统一推导 LSI 与 Talagrand。"
+        }
+      ],
+      "examReadyAnswer": "(a) 令 $\\varphi = \\frac{1}{2}|x|^2 - u$ 将二次 Kantorovich 对偶化为 $\\inf_{\\varphi\\text{ 凸}}(\\int\\varphi\\,\\mathrm{d}\\mu + \\int\\varphi^*\\,\\mathrm{d}\\nu)$；最优规划支撑在 $y\\in\\partial\\varphi(x)$ 上，由 $\\mu\\ll\\mathcal{L}^n$ 及 Rademacher 定理得唯一最优映射 $T=\\nabla\\varphi$。(b) 沿 McCann 测地线 $T_t=(1-t)\\mathrm{Id}+t\\nabla\\varphi$，$\\log\\det DT_t$ 凹而 $\\frac{1}{2}\\int|T_t|^2\\,\\mathrm{d}\\mu_0$ 二阶导为 $W_2^2$，故高斯相对熵满足 $1$-位移凸性。(c) 在 $t=0^+$ 求导得 HWI 不等式 $\\operatorname{Ent}_{\\gamma_n}(\\mu) \\le W_2\\sqrt{I} - \\frac{1}{2}W_2^2$，配方得对数 Sobolev $\\operatorname{Ent} \\le \\frac{1}{2}I$，在 $\\gamma_n$ 处取零斜率得 Talagrand $W_2^2 \\le 2\\operatorname{Ent}$。",
+      "textbookRefs": [
+        {
+          "bookTitle": "Ambrosio & Gigli ·《A User's Guide to Optimal Transport》",
+          "topic": "Ch.1 Monge–Kantorovich Duality & Brenier Maps",
+          "pdfUrl": "materials/phd-monographs/ambrosio-gigli-optimal-transport.pdf",
+          "docFile": "ambrosio-gigli-optimal-transport.pdf",
+          "pageNum": 4,
+          "endPageNum": 22,
+          "totalPages": 128
+        },
+        {
+          "bookTitle": "Ambrosio & Gigli ·《A User's Guide to Optimal Transport》",
+          "topic": "Ch.3 Displacement Convexity & Gradient Flows",
+          "pdfUrl": "materials/phd-monographs/ambrosio-gigli-optimal-transport.pdf",
+          "docFile": "ambrosio-gigli-optimal-transport.pdf",
+          "pageNum": 49,
+          "endPageNum": 76,
+          "totalPages": 128
+        },
+        {
+          "bookTitle": "Ambrosio & Gigli ·《A User's Guide to Optimal Transport》",
+          "topic": "Ch.7 Synthetic Ricci Bounds & Functional Inequalities",
+          "pdfUrl": "materials/phd-monographs/ambrosio-gigli-optimal-transport.pdf",
+          "docFile": "ambrosio-gigli-optimal-transport.pdf",
+          "pageNum": 107,
+          "endPageNum": 122,
+          "totalPages": 128
+        }
+      ],
+      "closingRecap": {
+        "oneSentenceCore": "二次代价最优传输用凸共轭与位移凸性把测度空间变成几何空间，一键打通 Monge–Ampère、Talagrand 与对数 Sobolev。",
+        "keyConditions": "源测度 $\\mu \\ll \\mathcal{L}^n$ 且有限二阶矩；参考测度对数凹势满足 $D^2 V \\ge \\lambda I$",
+        "whyTriggered": "出现 $W_2$ 距离、推前映射 $T_\\#\\mu = \\nu$、位移插值或高斯熵不等式"
+      }
+    },
+    {
+      "id": "ana-phd-ch2",
+      "chapterId": "ch2",
+      "sourceBadge": "博士资格考 · 无界自伴算子谱理论",
+      "type": "comprehensive",
+      "typeLabel": "泛函与谱理论前沿 · Kato–Rellich、Weyl 本质谱与 Birman–Schwinger",
+      "pptRef": "mit-18102-functional-analysis-lec.pdf",
+      "diagramType": "ana-compact-spec",
+      "title": "Kato–Rellich 自伴扰动、Weyl 本质谱不变性与 Birman–Schwinger 负特征值计数",
+      "stem": "在 $L^2(\\mathbb{R}^3)$ 上考察氢原子与短程势 Schrödinger 算子 $H = -\\Delta + V(x)$，其中 $H_0 = -\\Delta$ 的自伴定义域为 $H^2(\\mathbb{R}^3)$。\n(a) 证明 Kato–Rellich 扰动定理（相对界 $a < 1$），并利用三维 Sobolev 嵌入证明任意 $V \\in L^2(\\mathbb{R}^3) + L^\\infty(\\mathbb{R}^3)$（含 Coulomb 势 $-Z/|x|$）关于 $-\\Delta$ 的相对界为 $0$，从而 $H$ 在 $H^2(\\mathbb{R}^3)$ 上自伴且在 $C_c^\\infty(\\mathbb{R}^3)$ 上本质自伴；\n(b) 证明当 $V \\in L^2(\\mathbb{R}^3) + L_0^\\infty(\\mathbb{R}^3)$ 时 $V$ 是 $(-\\Delta)$-紧扰动，由 Weyl 奇异序列判据导出 $\\sigma_{\\mathrm{ess}}(H) = [0, \\infty)$；\n(c) 对吸引势 $V = -W \\le 0$ 导出 Birman–Schwinger 原理与三维负特征值计数上界 $N_-(H) \\le (4\\pi)^{-2}\\iint |x-y|^{-2}W(x)W(y)\\,\\mathrm{d}x\\,\\mathrm{d}y$。",
+      "triggers": [
+        {
+          "stemClause": "H = -Δ + V 于 L^2(R^3)，V ∈ L^2 + L^∞（含 -Z/|x|）",
+          "knowledgePoint": "Kato–Rellich 预解式 Neumann 级数 + 三维 H^2 ↪ L^∞ ε-插值",
+          "why": "证明对称无界算子自伴的标准通道是检验 $\\operatorname{ran}(A+B\\pm i\\mu) = \\mathcal{H}$；把 $A+B\\pm i\\mu$ 分解为 $(I + B(A\\pm i\\mu)^{-1})(A\\pm i\\mu)$ 后，相对界 $a < 1$ 在大虚移 $\\mu$ 下强制 $\\|B(A\\pm i\\mu)^{-1}\\| < 1$。",
+          "locator": {
+            "corpusId": "tb-0124",
+            "sourceKind": "word_textbook",
+            "docFile": "axler-measure-integration-real-analysis.pdf",
+            "paraIndex": 124,
+            "chapter": "Axler《测度、积分与实分析》",
+            "section": "Vector Spaces",
+            "subHeading": "Hahn–Banach & Baire Consequences",
+            "page": "P.191",
+            "searchPrefix": "176 Chapter 6 Banach Spaces The notion of a chai"
+          }
+        },
+        {
+          "stemClause": "负特征值个数 N_-(H) 与 Yukawa 核 e^{-κ|x-y|}/(4π|x-y|)",
+          "knowledgePoint": "Birman–Schwinger 紧算子特征值穿 1 计数 + Hilbert–Schmidt 迹",
+          "why": "把微分特征值方程 $(-\\Delta + \\kappa^2)u = Wu$ 对称化为紧正算子 $K_\\kappa = W^{1/2}(-\\Delta+\\kappa^2)^{-1}W^{1/2}$ 的特征值 $1$ 问题，利用 $K_\\kappa$ 关于 $\\kappa$ 单调递减将 $N_-(H)$ 严格化归为 $\\lim_{\\kappa\\to 0^+}\\#\\{\\mu_j(K_\\kappa) > 1\\} \\le \\|K_0\\|_{\\mathrm{HS}}^2$。",
+          "locator": {
+            "corpusId": "tb-0124",
+            "sourceKind": "word_textbook",
+            "docFile": "axler-measure-integration-real-analysis.pdf",
+            "paraIndex": 124,
+            "chapter": "Axler《测度、积分与实分析》",
+            "section": "Vector Spaces",
+            "subHeading": "Hahn–Banach & Baire Consequences",
+            "page": "P.191",
+            "searchPrefix": "176 Chapter 6 Banach Spaces The notion of a chai"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "Step 1 · Kato–Rellich 定理与核心保持性",
+          "citations": [],
+          "teacherWalkthrough": "设 $A$ 自伴、$B$ 对称且 $\\|Bu\\| \\le a\\|Au\\| + b\\|u\\|$（$a < 1$）。对大实数 $\\mu > 0$，谱定理给出 $\\|A(A\\pm i\\mu)^{-1}\\| \\le 1$ 与 $\\|(A\\pm i\\mu)^{-1}\\| \\le \\mu^{-1}$，于是\n$$\\|B(A\\pm i\\mu)^{-1}\\| \\le a + \\frac{b}{\\mu}.$$\n取 $\\mu > \\frac{b}{1 - a}$ 使右端严小于 $1$，由 Neumann 级数知 $I + B(A\\pm i\\mu)^{-1}$ 可逆满射，结合因子分解 $A + B \\pm i\\mu = (I + B(A\\pm i\\mu)^{-1})(A\\pm i\\mu)$ 得 $\\operatorname{ran}(A+B\\pm i\\mu) = \\mathcal{H}$，故 $A+B$ 在 $\\mathcal{D}(A)$ 上自伴。\n\n对三维 $H_0 = -\\Delta$，在傅里叶空间对任意 $\\delta > 0$ 用 Cauchy–Schwarz 估 $\\|u\\|_\\infty \\le (2\\pi)^{-3}\\|\\hat{u}\\|_{L^1}$ 并以权重 $(\\delta|\\xi|^2 + \\delta^{-1})$ 配对，立得 $\\|u\\|_\\infty \\le \\varepsilon\\|\\Delta u\\|_2 + C_\\varepsilon\\|u\\|_2$。因 $-Z/|x| = V_2 + V_\\infty$ 拆分为球内 $L^2$ 与球外 $L^\\infty$，立见相对界为 $0$，从而 $H$ 在 $H^2(\\mathbb{R}^3)$ 自伴且在核 $C_c^\\infty(\\mathbb{R}^3)$ 上本质自伴。",
+          "marginNote": "三维中 $|x|^{-2}$ 在原点恰好可积（$r^2\\mathrm{d}r / r^2 = \\mathrm{d}r$），这是 Coulomb 势落入 $L^2 + L^\\infty$ 的维数幸运。"
+        },
+        {
+          "kind": "derivation",
+          "title": "Step 2 · 相对紧性与 Weyl 本质谱稳定定理",
+          "citations": [],
+          "teacherWalkthrough": "当 $V = V_2 + V_0$ 满足 $V_2 \\in L^2(\\mathbb{R}^3)$、$V_0 \\in L^\\infty$ 且 $\\lim_{|x|\\to\\infty} V_0(x) = 0$ 时，将 $V$ 截断为紧支有界列 $V_R \\in L^2(\\mathbb{R}^3)$。自由预解式 $(-\\Delta - i)^{-1}$ 的傅里叶乘子 $(|\\xi|^2 - i)^{-1} \\in L^2(\\mathbb{R}^3)$，故 $V_R(-\\Delta - i)^{-1}$ 具有平方可积核，是 Hilbert–Schmidt 紧算子；又 $\\|(V - V_R)(-\\Delta-i)^{-1}\\| \\to 0$，故极限 $V(-\\Delta-i)^{-1}$ 必为紧算子。\n\n依据 Weyl 判据，$\\lambda \\in \\sigma_{\\mathrm{ess}}(A)$ 当且仅当存在单位模弱趋于 $0$ 的序列 $u_k$ 使 $(A-\\lambda)u_k \\to 0$。此时 $v_k = (A-i)u_k \\rightharpoonup 0$，紧算子把弱收敛转为强收敛：$V u_k = V(A-i)^{-1}v_k \\to 0$，立推 $\\|(A+V-\\lambda)u_k\\| \\to 0$。双向应用得 $\\sigma_{\\mathrm{ess}}(-\\Delta + V) = \\sigma_{\\mathrm{ess}}(-\\Delta) = [0, \\infty)$。",
+          "marginNote": "本质谱 $[0,\\infty)$ 对应散射连续态；负半轴 $(-\\infty, 0)$ 上只可能出现有限重孤立特征值，最多在 $0$ 处聚集（如氢原子 $-Z^2/(4n^2)$）。"
+        },
+        {
+          "kind": "derivation",
+          "title": "Step 3 · Birman–Schwinger 原理与 Rollnik 负特征值界",
+          "citations": [],
+          "teacherWalkthrough": "对 $H = -\\Delta - W$（$W \\ge 0$）和 $E = -\\kappa^2 < 0$，令 $\\phi = W^{1/2}u$ 把 $(-\\Delta + \\kappa^2)u = Wu$ 等价改写为紧正自伴算子 $K_\\kappa := W^{1/2}(-\\Delta+\\kappa^2)^{-1}W^{1/2}$ 的特征值方程 $K_\\kappa\\phi = \\phi$，且线性映射 $u \\mapsto W^{1/2}u$ 保持特征空间维数。\n\n因为傅里叶乘子 $(|\\xi|^2 + \\kappa^2)^{-1}$ 随 $\\kappa > 0$ 严格递减趋于 $0$，$K_\\kappa$ 的全部正特征值曲线 $\\mu_j(\\kappa)$ 严格递减趋于 $0$。每有一个负特征值 $-\\kappa_j^2 < 0$，就对应一条曲线在 $\\kappa_j > 0$ 处穿过 $1$，从而当 $\\kappa \\to 0^+$ 时所有对应曲线均满足 $\\mu_j(\\kappa) > 1$：\n$$N_-(H) = \\lim_{\\kappa\\to 0^+} \\#\\{j : \\mu_j(\\kappa) > 1\\} \\le \\lim_{\\kappa\\to 0^+} \\sum_j \\mu_j(\\kappa)^2 = \\lim_{\\kappa\\to 0^+} \\|K_\\kappa\\|_{\\mathrm{HS}}^2 = \\frac{1}{(4\\pi)^2}\\iint_{\\mathbb{R}^6}\\frac{W(x)W(y)}{|x - y|^2}\\,\\mathrm{d}x\\,\\mathrm{d}y.$$",
+          "marginNote": "三维中若 Rollnik 积分 $< 1$ 则无任何束缚态；而由 Cwikel–Lieb–Rozenblum 深化可得半经典相空间界 $N_-(H) \\le L_3 \\int W^{3/2}$。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ana-phd-ch2-ab-1",
+          "sourceTag": "博士资格考 · 谱扰动理论",
+          "locationLabel": "CH2 Kato–Rellich 与 Birman–Schwinger",
+          "corpusId": "tb-0124",
+          "searchPrefix": "176 Chapter 6 Banach Spaces The notion of a chai",
+          "note": "预解式因子分解证自伴 + 相对紧扰动锁死本质谱 + Birman–Schwinger 迹估负特征值数目。"
+        }
+      ],
+      "examReadyAnswer": "(a) 利用 $A+B\\pm i\\mu = (I+B(A\\pm i\\mu)^{-1})(A\\pm i\\mu)$ 与大 $\\mu$ 下的 Neumann 级数证 Kato–Rellich；三维 $H^2\\hookrightarrow L^\\infty$ 的 $\\varepsilon$-不等式给出 $V\\in L^2+L^\\infty$ 相对界为 $0$。(b) $V(-\\Delta-i)^{-1}$ 为紧算子将弱收敛 Weyl 序列映为强趋于零，故 $\\sigma_{\\mathrm{ess}}(H) = [0,\\infty)$。(c) $-\\kappa^2$ 为 $H$ 特征值等价于 $1$ 为 $K_\\kappa = W^{1/2}(-\\Delta+\\kappa^2)^{-1}W^{1/2}$ 特征值，由单调性与 Hilbert–Schmidt 范数 $\\kappa\\to 0^+$ 极限得 $N_-(H) \\le (4\\pi)^{-2}\\iint |x-y|^{-2}W(x)W(y)\\,\\mathrm{d}x\\,\\mathrm{d}y$。",
+      "textbookRefs": [
+        {
+          "bookTitle": "Gerald Teschl ·《Mathematical Methods in Quantum Mechanics》",
+          "topic": "Ch.6 Perturbation Theory (Kato–Rellich & Weyl)",
+          "pdfUrl": "materials/phd-monographs/teschl-math-methods-qm-spectral.pdf",
+          "docFile": "teschl-math-methods-qm-spectral.pdf",
+          "pageNum": 145,
+          "endPageNum": 170,
+          "totalPages": 317
+        },
+        {
+          "bookTitle": "Gerald Teschl ·《Mathematical Methods in Quantum Mechanics》",
+          "topic": "Ch.10 One-Particle Schrödinger & Birman–Schwinger",
+          "pdfUrl": "materials/phd-monographs/teschl-math-methods-qm-spectral.pdf",
+          "docFile": "teschl-math-methods-qm-spectral.pdf",
+          "pageNum": 233,
+          "endPageNum": 250,
+          "totalPages": 317
+        },
+        {
+          "bookTitle": "Dyatlov & Zworski ·《Mathematical Theory of Scattering Resonances》",
+          "topic": "Appendix B–C Spectral & Analytic Fredholm Theory",
+          "pdfUrl": "materials/phd-monographs/dyatlov-zworski-scattering-resonances.pdf",
+          "docFile": "dyatlov-zworski-scattering-resonances.pdf",
+          "pageNum": 491,
+          "endPageNum": 534,
+          "totalPages": 640
+        }
+      ],
+      "closingRecap": {
+        "oneSentenceCore": "无界算子分析的三件套是预解式 Neumann 级数定自伴、相对紧性锁本质谱、Birman–Schwinger 对称化数负特征值。",
+        "keyConditions": "相对界 $a < 1$；势函数在无穷远处衰减；三维以上存在零能量 Green 核衰减",
+        "whyTriggered": "出现无界微分算子自伴性、本质谱不变性或 Schrödinger 负特征值计数"
+      }
+    },
+    {
+      "id": "ana-phd-ch3",
+      "chapterId": "ch3",
+      "sourceBadge": "研究级超纲 · 调和分析与限制性理论",
+      "type": "comprehensive",
+      "typeLabel": "调和分析前沿 · 驻相展开、球面限制性与 Tomas–Stein TT*",
+      "pptRef": "stanford-ee261-fourier-book.pdf",
+      "diagramType": "ana-gibbs-fejer",
+      "title": "驻相展开、单位球面 $S^{n-1}$ 傅里叶限制性与 Tomas–Stein $TT^*$ 估计",
+      "stem": "令 $\\mathrm{d}\\sigma$ 为单位球面 $S^{n-1} \\subset \\mathbb{R}^n$（$n \\ge 2$）上的标准表面测度，定义限制算子 $Rf := \\hat{f}|_{S^{n-1}}$。\n(a) 利用 Morse 引理与驻相法证明高斯曲率非零导出最优衰减 $|\\widehat{\\mathrm{d}\\sigma}(\\xi)| \\lesssim (1 + |\\xi|)^{-(n-1)/2}$；\n(b) 构造半径 $\\delta$ 球冠的 Knapp 反例，推导限制性估计 $\\|Rf\\|_{L^q(S^{n-1})} \\le C\\|f\\|_{L^p(\\mathbb{R}^n)}$ 的必要指数条件 $q \\ge \\frac{n+1}{n-1}p'$（$q=2$ 时即 $p \\le \\frac{2(n+1)}{n+3}$）；\n(c) 用 $TT^*$ 归约、二进环壳分解与 Riesz–Thorin / Stein 复插值证明尖锐的 Tomas–Stein 定理 $\\|\\hat{f}|_{S^{n-1}}\\|_{L^2(\\mathrm{d}\\sigma)} \\le C\\|f\\|_{L^p(\\mathbb{R}^n)}$（$1 \\le p \\le \\frac{2(n+1)}{n+3}$）。",
+      "triggers": [
+        {
+          "stemClause": "|(dσ)^∧(ξ)| ≲ (1 + |ξ|)^{-(n-1)/2} 与 S^{n-1} 非零高斯曲率",
+          "knowledgePoint": "非驻相快速衰减 + Morse 二次型驻相主项",
+          "why": "在单位球面南北极外相位无临界点，反复分部积分给 $O(|\\xi|^{-N})$；南北极处球面有 $n-1$ 个非零主曲率，Hessian 非退化使 $(n-1)$ 维驻相公式恰好贡献 $|\\xi|^{-(n-1)/2}$。",
+          "locator": {
+            "corpusId": "tb-0606",
+            "sourceKind": "word_textbook",
+            "docFile": "stein-shakarchi-fourier-analysis.pdf",
+            "paraIndex": 606,
+            "chapter": "Stein & Shakarchi《傅里叶分析导论》",
+            "section": "Stein & Shakarchi《傅里叶分析导",
+            "subHeading": "Good Kernels & Fejér Theorem",
+            "page": "P.70",
+            "searchPrefix": "Ibookroot October 20, 2007 5. Ces`aro and Abel s"
+          }
+        },
+        {
+          "stemClause": "||f^|_{S^{n-1}}||_{L^2} ≤ C ||f||_{L^p} 与 p = 2(n+1)/(n+3)",
+          "knowledgePoint": "TT* 卷积核归约 + 二进分解 $L^1\\to L^\\infty$ 与 $L^2\\to L^2$ 端点插值",
+          "why": "限制算子 $R$ 直接处理极难，但 $R^* R f = f * \\widehat{\\mathrm{d}\\sigma}$ 把几何限制变成了全空间卷积！把核按尺度 $2^j$ 切壳，利用物理衰减 $2^{-j(n-1)/2}$ 与频域球面厚度 $2^j$ 插值，正好在 $p_0 = \\frac{2(n+1)}{n+3}$ 处平衡指数。",
+          "locator": {
+            "corpusId": "tb-0606",
+            "sourceKind": "word_textbook",
+            "docFile": "stein-shakarchi-fourier-analysis.pdf",
+            "paraIndex": 606,
+            "chapter": "Stein & Shakarchi《傅里叶分析导论》",
+            "section": "Stein & Shakarchi《傅里叶分析导",
+            "subHeading": "Good Kernels & Fejér Theorem",
+            "page": "P.70",
+            "searchPrefix": "Ibookroot October 20, 2007 5. Ces`aro and Abel s"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "Step 1 · 驻相法导出球面测度的最优傅里叶衰减",
+          "citations": [],
+          "teacherWalkthrough": "由旋转对称性设 $\\xi = \\lambda e_n$（$\\lambda \\ge 1$）。用单位分解将 $S^{n-1}$ 拆成南北两极的局部图卡 $\\omega = (x', \\pm\\sqrt{1-|x'|^2})$ 与赤道带。赤道带上相位切向梯度非零，由算子 $L = (i\\lambda|\\nabla\\phi|^2)^{-1}\\nabla\\phi\\cdot\\nabla$ 反复分部积分贡献 $O(\\lambda^{-N})$。\n\n在北极图卡上，相位 $\\phi(x') = -\\sqrt{1-|x'|^2} = -1 + \\frac{1}{2}|x'|^2 + O(|x'|^4)$ 在 $x' = 0$ 处有唯一临界点且 Hessian 等于 $I_{n-1}$（满秩非退化）。经 Morse 坐标化归为二次高斯振荡积分并用 Plancherel 恒等式，立得\n$$\\widehat{\\mathrm{d}\\sigma}(\\xi) = c_n |\\xi|^{-(n-1)/2}\\cos\\left(|\\xi| - \\frac{(n-1)\\pi}{4}\\right) + O(|\\xi|^{-(n+1)/2}).$$",
+          "marginNote": "若超曲面有 $k$ 个零主曲率（如圆柱或光锥），衰减幂次立刻降为 $(n-1-k)/2$。"
+        },
+        {
+          "kind": "derivation",
+          "title": "Step 2 · Knapp 球冠管反例锁定临界指数",
+          "citations": [],
+          "teacherWalkthrough": "在 $S^{n-1}$ 北极取半径 $\\delta \\ll 1$ 的球冠 $\\kappa_\\delta$，因球面曲率为 $1$，球冠法向弯曲厚度为 $O(\\delta^2)$，故可被尺寸 $\\delta \\times \\cdots \\times \\delta \\times \\delta^2$ 的频域薄板 $P_\\delta$ 包裹。令 $\\hat{f}$ 为平滑适配于 $P_\\delta$ 的指示函数，则对偶物理函数 $f$ 在半径 $\\delta^{-1}$、长 $\\delta^{-2}$ 的对偶管 $T_\\delta$ 上取量级 $|T_\\delta|^{-1} \\sim \\delta^{n+1}$。\n\n估算两边范数：$\\|\\hat{f}|_{S^{n-1}}\\|_{L^q} \\sim \\sigma(\\kappa_\\delta)^{1/q} \\sim \\delta^{(n-1)/q}$，而 $\\|f\\|_{L^p} \\sim \\delta^{n+1}|T_\\delta|^{1/p} = \\delta^{(n+1)(1-1/p)} = \\delta^{(n+1)/p'}$。令 $\\delta \\to 0^+$ 得必要条件 $\\frac{n-1}{q} \\ge \\frac{n+1}{p'}$；取 $q = 2$ 即锁定 Tomas–Stein 临界指数 $p_0 = \\frac{2(n+1)}{n+3}$。",
+          "marginNote": "Knapp 管波包是现代调和分析波包分解与 Kakeya 猜想的最基本几何原子。"
+        },
+        {
+          "kind": "derivation",
+          "title": "Step 3 · $TT^*$ 归约与二进环壳插值证 Tomas–Stein 定理",
+          "citations": [],
+          "teacherWalkthrough": "由伴随关系 $\\|R\\|_{L^p\\to L^2}^2 = \\|R^* R\\|_{L^p\\to L^{p'}}$，且 $R^* R f = f * \\widehat{\\mathrm{d}\\sigma}$。将卷积核做径向二进分解 $\\widehat{\\mathrm{d}\\sigma}(x) = K_0(x) + \\sum_{j=1}^\\infty K_j(x)$，其中 $K_j(x) = \\eta(2^{-j}x)\\widehat{\\mathrm{d}\\sigma}(x)$ 支撑于 $|x|\\sim 2^j$。记 $T_j f = f * K_j$，获取双端点估计：\n- **$L^1\\to L^\\infty$ 衰减界**：由 Step 1 直接得 $\\|T_j\\|_{L^1\\to L^\\infty} \\le \\|K_j\\|_\\infty \\lesssim 2^{-j(n-1)/2}$；\n- **$L^2\\to L^2$ 增长界**：频域 $\\widehat{K_j} = \\widehat{\\eta_j} * \\mathrm{d}\\sigma$ 是半径 $2^{-j}$ 近似恒等元与 $(n-1)$ 维球面卷积，切出面积 $(2^{-j})^{n-1}$ 乘峰值 $2^{jn}$，故 $\\|\\widehat{K_j}\\|_\\infty \\lesssim 2^j$。\n\n用 Riesz–Thorin 插值（$\\theta = 2/p'$）得 $\\|T_j\\|_{L^p\\to L^{p'}} \\lesssim 2^{j(\\frac{n+1}{p'} - \\frac{n-1}{2})}$。当 $p < p_0$ 时指数严格为负，求和绝对收敛；在临界端点 $p = p_0$ 处用 Stein 解析族插值 $K_z = \\frac{e^{z^2}}{\\Gamma((n+z)/2)}\\widehat{\\mathrm{d}\\sigma}$ 在 $\\operatorname{Re} z \\in [-\\frac{n-1}{2}, 1]$ 闭合即获全范围结论。",
+          "marginNote": "当把球面换成抛物面 $\\tau = -|\\xi|^2$ 时，完全相同的 Tomas–Stein 证明直接产出自由 Schrödinger 的 $L_t^q L_x^q$ Strichartz 估计。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ana-phd-ch3-ab-1",
+          "sourceTag": "研究级超纲 · 限制性估计",
+          "locationLabel": "CH3 驻相与 Tomas–Stein TT*",
+          "corpusId": "tb-0606",
+          "searchPrefix": "Ibookroot October 20, 2007 5. Ces`aro and Abel s",
+          "note": "球面非零高斯曲率给 (n-1)/2 衰减 + Knapp 球冠锁指数 + TT* 二进壳插值证 Tomas–Stein。"
+        }
+      ],
+      "examReadyAnswer": "(a) 单位球面 $S^{n-1}$ 南北两极有 $n-1$ 个非零主曲率，Morse 驻相公式导出 $|\\widehat{\\mathrm{d}\\sigma}(\\xi)| \\lesssim (1+|\\xi|)^{-(n-1)/2}$。(b) 半径 $\\delta$ 球冠对应 $\\delta^{-1}\\times\\delta^{-2}$ 对偶 Knapp 管，比较范数伸缩得必要条件 $q \\ge \\frac{n+1}{n-1}p'$（$q=2$ 时 $p \\le \\frac{2(n+1)}{n+3}$）。(c) 由 $TT^*$ 化为 $f*\\widehat{\\mathrm{d}\\sigma}$ 的 $L^p\\to L^{p'}$ 估计，二进切壳在 $L^1\\to L^\\infty$（$2^{-j(n-1)/2}$）与 $L^2\\to L^2$（$2^j$）间插值，临界点辅以 Stein 解析族插值闭合。",
+      "textbookRefs": [
+        {
+          "bookTitle": "Terence Tao ·《Recent Progress on the Restriction Conjecture》",
+          "topic": "Lecture 1 Restriction Estimates & Tomas–Stein TT*",
+          "pdfUrl": "materials/phd-monographs/muscalu-schlag-harmonic-notes-tao.pdf",
+          "docFile": "muscalu-schlag-harmonic-notes-tao.pdf",
+          "pageNum": 5,
+          "endPageNum": 18,
+          "totalPages": 63
+        },
+        {
+          "bookTitle": "Terence Tao ·《Recent Progress on the Restriction Conjecture》",
+          "topic": "Lecture 2 Local & Bilinear Restriction, Oscillatory Integrals",
+          "pdfUrl": "materials/phd-monographs/muscalu-schlag-harmonic-notes-tao.pdf",
+          "docFile": "muscalu-schlag-harmonic-notes-tao.pdf",
+          "pageNum": 19,
+          "endPageNum": 34,
+          "totalPages": 63
+        },
+        {
+          "bookTitle": "Dyatlov & Zworski ·《Mathematical Theory of Scattering Resonances》",
+          "topic": "Appendix E Semiclassical Analysis, Weyl Quantization & Stationary Phase",
+          "pdfUrl": "materials/phd-monographs/dyatlov-zworski-scattering-resonances.pdf",
+          "docFile": "dyatlov-zworski-scattering-resonances.pdf",
+          "pageNum": 543,
+          "endPageNum": 620,
+          "totalPages": 640
+        }
+      ],
+      "closingRecap": {
+        "oneSentenceCore": "曲率驱动驻相衰减，驻相衰减驱动 TT* 插值，将零测度曲面上的傅里叶限制转化为色散 PDE 估计的发动机。",
+        "keyConditions": "超曲面高斯曲率非零；临界 Tomas–Stein 指数 $p_0 = \\frac{2(n+1)}{n+3}$",
+        "whyTriggered": "出现振荡积分衰减、球面/抛物面傅里叶限制或 $TT^*$ 卷积插值"
+      }
+    },
+    {
+      "id": "ana-phd-ch4",
+      "chapterId": "ch4",
+      "sourceBadge": "研究级超纲 · 多复变 $L^2$ 理论",
+      "type": "comprehensive",
+      "typeLabel": "复分析前沿 · Hörmander 加权 $L^2$ $\\bar\\partial$-估计与 Bergman 核正性",
+      "pptRef": "uc-irvine-math147-complex-analysis.pdf",
+      "diagramType": "ana-rouche-conformal",
+      "title": "Hörmander 加权 $L^2$ $\\bar\\partial$-估计、奇异对数权与 Bergman 核正性 / Ohsawa–Takegoshi 延拓原型",
+      "stem": "在拟凸域 $\\Omega \\subseteq \\mathbb{C}^n$ 上赋予严格多次调和权函数 $\\varphi \\in C^2(\\Omega)$（复 Hessian $H_\\varphi(z) \\ge c(z) I_n$，$c > 0$）。\n(a) 计算 $\\bar\\partial$ 在加权空间 $L^2(\\Omega, e^{-\\varphi})$ 上的形式伴随 $\\bar\\partial_\\varphi^*$，利用对易子 $[\\delta_j, \\bar\\partial_k] = \\frac{\\partial^2\\varphi}{\\partial z_j\\partial\\bar{z}_k}$ 导出 Bochner–Kodaira–Hörmander 恒等式；\n(b) 经 Hilbert 正交分解与 Riesz 表示定理证明：任意 $\\bar\\partial$-闭 $(0,1)$-形式 $f$ 均存在解 $\\bar\\partial u = f$ 满足 $\\int_\\Omega |u|^2 e^{-\\varphi} \\le \\int_\\Omega c^{-1}|f|^2 e^{-\\varphi}$；\n(c) 用奇异权 $\\varphi(z) = (n+1)\\log|z - z_0|^2 + \\psi(z)$ 构造在指定点取非零值的加权全纯函数（揭示 Bergman 核正性与 Ohsawa–Takegoshi $L^2$ 延拓定理的核心机制）。",
+      "triggers": [
+        {
+          "stemClause": "L^2(Ω, e^{-φ}) 上 ∂̄u = f 与严格多次调和权 H_φ ≥ c I_n",
+          "knowledgePoint": "加权伴随对易子 [δ_j, ∂̄_k] = φ_{j k̄} + Riesz 对偶存在性",
+          "why": "在加权内积中引入 $e^{-\\varphi}$ 会在分部积分里自动衍生出 $\\delta_j = \\partial_j - \\varphi_{z_j}$，它与 $\\bar\\partial_k$ 的对易子精准产出复 Hessian 曲率正定项，成为压制 $(0,1)$-形式范数的唯一能量来源。",
+          "locator": {
+            "corpusId": "tb-0033",
+            "sourceKind": "word_textbook",
+            "docFile": "ahlfors-complex-analysis-3e.pdf",
+            "paraIndex": 33,
+            "chapter": "Ahlfors《复分析》3e",
+            "section": "2 Cauchy's Integral Formula",
+            "subHeading": "Cauchy Integral Formula & Derivatives",
+            "page": "P.137",
+            "searchPrefix": "COMPLEX INTEGRATION 121 If the differentiations "
+          }
+        },
+        {
+          "stemClause": "奇异对数权 (n+1)log|z - z_0|^2 强制修正项 v(z_0) = 0",
+          "knowledgePoint": "实 2n 维非可积奇点强迫全纯函数零点条件",
+          "why": "解出的修正项 $v$ 在 $z_0$ 邻域全纯连续，却必须满足 $\\int |v|^2 |z-z_0|^{-2n-2} < \\infty$；由于 $|z-z_0|^{-2n-2}$ 在 $\\mathbb{R}^{2n}$ 不可积，连续函数 $v$ 只能被迫在 $z_0$ 处归零，从而把局部光滑截断 $\\chi(z_0)=1$ 精准保留下来。",
+          "locator": {
+            "corpusId": "tb-0033",
+            "sourceKind": "word_textbook",
+            "docFile": "ahlfors-complex-analysis-3e.pdf",
+            "paraIndex": 33,
+            "chapter": "Ahlfors《复分析》3e",
+            "section": "2 Cauchy's Integral Formula",
+            "subHeading": "Cauchy Integral Formula & Derivatives",
+            "page": "P.137",
+            "searchPrefix": "COMPLEX INTEGRATION 121 If the differentiations "
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "Step 1 · 加权形式伴随与 Bochner–Kodaira 曲率恒等式",
+          "citations": [],
+          "teacherWalkthrough": "在 $L^2(\\Omega, e^{-\\varphi})$ 中，对紧支光滑函数 $u$ 与 $(0,1)$-形式 $\\alpha = \\sum_j \\alpha_j\\,\\mathrm{d}\\bar{z}_j$ 分部积分得 $\\bar\\partial_\\varphi^*\\alpha = -\\sum_{j=1}^n \\delta_j\\alpha_j$，其中 $\\delta_j := e^\\varphi\\partial_j(e^{-\\varphi}\\cdot) = \\partial_j - \\varphi_{z_j}$。\n\n核心代数对易子为 $[\\delta_j, \\bar\\partial_k] = \\varphi_{z_j\\bar{z}_k}$。展开 $\\|\\bar\\partial_\\varphi^*\\alpha\\|_\\varphi^2$ 时把 $\\bar\\partial_k$ 与 $\\delta_j$ 交换次序，产生的交叉项 $\\sum_{j,k}\\langle\\bar\\partial_k\\alpha_j, \\bar\\partial_j\\alpha_k\\rangle_\\varphi$ 恰好与 $\\|\\bar\\partial\\alpha\\|_\\varphi^2 = \\sum_{j,k}\\|\\bar\\partial_k\\alpha_j\\|_\\varphi^2 - \\sum_{j,k}\\langle\\bar\\partial_k\\alpha_j, \\bar\\partial_j\\alpha_k\\rangle_\\varphi$ 精准抵消，剩下纯正定公式：\n$$\\|\\bar\\partial_\\varphi^*\\alpha\\|_\\varphi^2 + \\|\\bar\\partial\\alpha\\|_\\varphi^2 = \\sum_{j,k=1}^n \\|\\bar\\partial_k\\alpha_j\\|_\\varphi^2 + \\int_\\Omega \\langle H_\\varphi \\alpha, \\alpha\\rangle e^{-\\varphi}\\,\\mathrm{d}\\lambda.$$",
+          "marginNote": "如果 $\\Omega$ 有界且 $\\alpha$ 仅满足 $\\bar\\partial$-Neumann 边值条件，边界项恰好是 Levi 形式，这正是拟凸性发挥作用的几何位置。"
+        },
+        {
+          "kind": "derivation",
+          "title": "Step 2 · 正交分解与 Riesz 对偶构造最小 $L^2$ 范数解",
+          "citations": [],
+          "teacherWalkthrough": "由 Step 1 直接丢弃 $\\|\\bar\\nabla\\alpha\\|_\\varphi^2 \\ge 0$ 得先验下界 $\\int_\\Omega c|\\alpha|^2 e^{-\\varphi} \\le \\|\\bar\\partial_\\varphi^*\\alpha\\|_\\varphi^2 + \\|\\bar\\partial\\alpha\\|_\\varphi^2$。对 $\\bar\\partial$-闭形式 $f$，将任意测试形式 $\\alpha$ 正交分解为 $\\alpha = \\alpha_1 + \\alpha_2 \\in \\ker\\bar\\partial \\oplus (\\ker\\bar\\partial)^\\perp$。\n\n因 $f \\in \\ker\\bar\\partial$ 故 $\\langle\\alpha_2, f\\rangle_\\varphi = 0$，且 $\\operatorname{ran}\\bar\\partial \\subset \\ker\\bar\\partial$ 蕴含 $\\alpha_2 \\in \\ker\\bar\\partial_\\varphi^*$。由此仅剩 $\\alpha_1$ 项：\n$$|\\langle\\alpha, f\\rangle_\\varphi|^2 = |\\langle\\alpha_1, f\\rangle_\\varphi|^2 \\le \\left(\\int_\\Omega c^{-1}|f|^2 e^{-\\varphi}\\right)\\|\\bar\\partial_\\varphi^*\\alpha\\|_\\varphi^2.$$\n依据 Hahn–Banach 与 Riesz 表示定理，存在 $u \\in L^2(\\Omega, e^{-\\varphi})$ 使 $\\langle\\bar\\partial_\\varphi^*\\alpha, u\\rangle_\\varphi = \\langle\\alpha, f\\rangle_\\varphi$ 且 $\\|u\\|_\\varphi^2 \\le \\int_\\Omega c^{-1}|f|^2 e^{-\\varphi}$。特别地，在所有解中选择正交于全纯函数空间 $A^2(\\Omega, e^{-\\varphi}) = \\ker\\bar\\partial$ 的唯一极小范数解。",
+          "marginNote": "把线性 PDE 存在性转化为伴随算子的下界先验估计，是泛函分析解决超定方程组 $\\bar\\partial u = f$ 的黄金路线。"
+        },
+        {
+          "kind": "derivation",
+          "title": "Step 3 · 奇异对数权造全纯函数与 Ohsawa–Takegoshi 延拓思想",
+          "citations": [],
+          "teacherWalkthrough": "给定点 $z_0 \\in \\Omega$ 与支撑于小球 $B_r(z_0) \\Subset \\Omega$ 的光滑截断 $\\chi$（在 $B_{r/2}(z_0)$ 上 $\\chi \\equiv 1$），设 $f = \\bar\\partial\\chi$。注意到 $f$ 在 $B_{r/2}(z_0)$ 上严格为零，避开了 $z_0$！\n\n在原严格多次调和权 $\\psi$ 上叠加奇异多次调和项 $(n+1)\\log|z - z_0|^2$（可先用 $\\log(|z-z_0|^2 + \\varepsilon^2)$ 光滑化并一致取 $\\varepsilon\\to 0^+$ 弱极限）。因 $f$ 远离 $z_0$，右端积分 $\\int c^{-1}|f|^2 e^{-\\psi}|z-z_0|^{-2n-2} < \\infty$ 一致有界，解出的 $v$ 满足 $\\bar\\partial v = \\bar\\partial\\chi$ 且\n$$\\int_\\Omega \\frac{|v(z)|^2}{|z - z_0|^{2n+2}} e^{-\\psi(z)}\\,\\mathrm{d}\\lambda(z) < \\infty.$$\n在 $B_{r/2}(z_0)$ 内 $\\bar\\partial v = 0$ 故 $v$ 全纯连续；若 $v(z_0) \\ne 0$，极坐标积分 $\\int_0^{r/2} \\rho^{2n-1}\\rho^{-2n-2}\\,\\mathrm{d}\\rho = +\\infty$ 矛盾，故强制 $v(z_0) = 0$！由此 $u := \\chi - v$ 是全局全纯函数，满足 $u(z_0) = 1$ 且 $L^2$ 范数受控，立即证得加权 Bergman 核 $K_\\psi(z_0, z_0) = \\sup_{\\|h\\|\\le 1}|h(z_0)|^2 > 0$。将单点奇异权替换为子流形定义方程 $\\log(|w|^2 + \\varepsilon^2)$ 并辅以精细扭曲因子，即升级为著名的 Ohsawa–Takegoshi $L^2$ 延拓定理。",
+          "marginNote": "幂次选择只需严格满足 $2\\alpha \\ge 2n$ 即可在 $\\mathbb{C}^n$ 处制造非可积奇点；若需强制 $k$ 阶导数全为零，取权 $(n + k)\\log|z-z_0|^2$ 即可。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ana-phd-ch4-ab-1",
+          "sourceTag": "研究级超纲 · 多复变 L2 估计",
+          "locationLabel": "CH4 Hörmander 定理与奇异对数权",
+          "corpusId": "tb-0033",
+          "searchPrefix": "COMPLEX INTEGRATION 121 If the differentiations ",
+          "note": "复 Hessian 曲率正定 + 对偶存在性 + 非可积对数权强迫修正项归零，构造指定点值全纯函数。"
+        }
+      ],
+      "examReadyAnswer": "(a) 加权伴随 $\\bar\\partial_\\varphi^*\\alpha = -\\sum\\delta_j\\alpha_j$（$\\delta_j = \\partial_j - \\varphi_{z_j}$）与 $\\bar\\partial_k$ 对易出复 Hessian $\\varphi_{z_j\\bar{z}_k}$，导出 $\\|\\bar\\partial_\\varphi^*\\alpha\\|_\\varphi^2 + \\|\\bar\\partial\\alpha\\|_\\varphi^2 = \\|\\bar\\nabla\\alpha\\|_\\varphi^2 + \\int\\langle H_\\varphi\\alpha,\\alpha\\rangle e^{-\\varphi}$。(b) 将测试形式向 $\\ker\\bar\\partial$ 投影并用 Riesz 表示得最小范数解 $\\|u\\|_\\varphi^2 \\le \\int c^{-1}|f|^2 e^{-\\varphi}$。(c) 叠加奇异权 $(n+1)\\log|z-z_0|^2$ 求解 $\\bar\\partial v = \\bar\\partial\\chi$，由 $\\mathbb{R}^{2n}$ 中 $|z-z_0|^{-2n-2}$ 不可积迫使全纯的 $v(z_0)=0$，得全局全纯函数 $u=\\chi-v$ 满足 $u(z_0)=1$ 与 Bergman 核正性。",
+      "textbookRefs": [
+        {
+          "bookTitle": "Dyatlov & Zworski ·《Mathematical Theory of Scattering Resonances》",
+          "topic": "Appendix D Complex Analysis & Phragmén–Lindelöf",
+          "pdfUrl": "materials/phd-monographs/dyatlov-zworski-scattering-resonances.pdf",
+          "docFile": "dyatlov-zworski-scattering-resonances.pdf",
+          "pageNum": 535,
+          "endPageNum": 542,
+          "totalPages": 640
+        },
+        {
+          "bookTitle": "Dyatlov & Zworski ·《Mathematical Theory of Scattering Resonances》",
+          "topic": "Appendix B–C Spectral & Analytic Fredholm Theory",
+          "pdfUrl": "materials/phd-monographs/dyatlov-zworski-scattering-resonances.pdf",
+          "docFile": "dyatlov-zworski-scattering-resonances.pdf",
+          "pageNum": 491,
+          "endPageNum": 534,
+          "totalPages": 640
+        },
+        {
+          "bookTitle": "Gerald Teschl ·《Mathematical Methods in Quantum Mechanics》",
+          "topic": "Ch.2 Self-Adjointness, Forms & Spectrum",
+          "pdfUrl": "materials/phd-monographs/teschl-math-methods-qm-spectral.pdf",
+          "docFile": "teschl-math-methods-qm-spectral.pdf",
+          "pageNum": 67,
+          "endPageNum": 98,
+          "totalPages": 317
+        }
+      ],
+      "closingRecap": {
+        "oneSentenceCore": "Hörmander 定理把几何上的多次调和曲率正性直接转化为分析上的 $\\bar\\partial$ 方程 $L^2$ 可解性，是现代多复变与代数几何的核心引擎。",
+        "keyConditions": "域拟凸且权函数复 Hessian 矩阵严格正定 $H_\\varphi \\ge c I_n$",
+        "whyTriggered": "出现多复变 $\\bar\\partial u = f$、多次调和权、奇异对数权插值或 Bergman 核估计"
+      }
+    },
+    {
+      "id": "ana-phd-ch5",
+      "chapterId": "ch5",
+      "sourceBadge": "研究级超纲 · 半经典与散射谱理论",
+      "type": "comprehensive",
+      "typeLabel": "微分方程与谱前沿 · 半经典 Weyl 律、Sturm–Liouville m-函数与散射共振",
+      "pptRef": "teschl-ode-dynamical-systems.pdf",
+      "diagramType": "ana-phase-lyapunov",
+      "title": "半经典 Weyl 渐近律、Sturm–Liouville Weyl $m$-函数与一维散射共振亚纯延拓",
+      "stem": "连通一维常微分谱理论与高维微局部分析的核心桥梁是半经典相空间计数与预解式亚纯延拓。\n(a) 对半经典 Schrödinger 算子 $H_h = -h^2\\Delta + V(x)$（禁闭势 $V(x) \\to +\\infty$），用 Weyl 量子化与 Dirichlet–Neumann 夹逼推导半经典 Weyl 律 $N(H_h \\le E) = (2\\pi h)^{-n}(\\operatorname{Vol}\\{|\\xi|^2+V(x)\\le E\\} + o(1))$；\n(b) 对半直线 $(0,\\infty)$ 上的奇异 Sturm–Liouville 算子 $L = -\\frac{\\mathrm{d}^2}{\\mathrm{d}x^2} + q(x)$，定义 Weyl–Titchmarsh $m(z)$ 函数（使 $\\psi(x,z) = \\theta(x,z) + m(z)\\phi(x,z) \\in L^2(0,\\infty)$），说明其 Herglotz 性质与谱测度反演关系；\n(c) 对一维紧支势 $V \\in C_c^\\infty(\\mathbb{R})$ 证明预解式 $R_V(\\lambda) = (-\\partial_x^2 + V - \\lambda^2)^{-1}: L_{\\mathrm{comp}}^2 \\to H_{\\mathrm{loc}}^2$ 可亚纯延拓至全平面 $\\mathbb{C}$，并用解析 Fredholm 定理刻画下半平面的散射共振极点。",
+      "triggers": [
+        {
+          "stemClause": "H_h = -h^2Δ + V(x) 与 (2πh)^{-n} Vol{|ξ|^2 + V(x) ≤ E}",
+          "knowledgePoint": "Dirichlet–Neumann 立方体夹逼 + 相空间 Darboux 和",
+          "why": "局部冻结势函数到上下确界 $V_j^\\pm$，把变系数算子夹在无耦合常系数小箱体直和之间，令 $h \\to 0^+$ 消去边值阶 $O(h^{1-n})$ 误差，再令箱体边长 $\\ell \\to 0^+$ 收敛到相空间体积分。",
+          "locator": {
+            "corpusId": "tb-0703",
+            "sourceKind": "word_textbook",
+            "docFile": "teschl-ode-dynamical-systems.pdf",
+            "paraIndex": 703,
+            "chapter": "Teschl《常微分方程与动力系统》",
+            "section": "Chapter 2. Initial value problems",
+            "subHeading": "Picard–Lindelöf & Gronwall",
+            "page": "P.49",
+            "searchPrefix": "38 2. Initial value problems Moreover, choosing "
+          }
+        },
+        {
+          "stemClause": "Weyl m-函数与一维预解式 (-∂_x^2 + V - λ^2)^{-1} 亚纯延拓",
+          "knowledgePoint": "Herglotz 函数 Stieltjes 反演 + 解析 Fredholm 定理",
+          "why": "一维自由预解核 $\\frac{i}{2\\lambda}e^{i\\lambda|x-y|}$ 在截断空间上对全平面 $\\lambda \\in \\mathbb{C}\\setminus\\{0\\}$ 整解析（无对数支点），使 $I + V R_0(\\lambda)\\chi$ 构成紧扰动解析族，一键触发解析 Fredholm 定理揭示非物理下半平面的散射共振。",
+          "locator": {
+            "corpusId": "tb-0703",
+            "sourceKind": "word_textbook",
+            "docFile": "teschl-ode-dynamical-systems.pdf",
+            "paraIndex": 703,
+            "chapter": "Teschl《常微分方程与动力系统》",
+            "section": "Chapter 2. Initial value problems",
+            "subHeading": "Picard–Lindelöf & Gronwall",
+            "page": "P.49",
+            "searchPrefix": "38 2. Initial value problems Moreover, choosing "
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "Step 1 · 半经典 Weyl 量子化与 Dirichlet–Neumann 夹逼",
+          "citations": [],
+          "teacherWalkthrough": "Weyl 量子化 $\\operatorname{Op}_h^w(a)$ 把相空间经典可观测量 $a(x,\\xi)$ 映为算子，且精确保持 Hilbert–Schmidt 等距 $\\|\\operatorname{Op}_h^w(a)\\|_{\\mathrm{HS}}^2 = (2\\pi h)^{-n}\\|a\\|_{L^2(\\mathbb{R}^{2n})}^2$，表明每个独立量子态占据相空间体积 $(2\\pi h)^n$。\n\n严格证明 $N(H_h \\le E)$ 的渐近主项时，将经典允许区 $\\{V(x) \\le E\\}$ 装入大箱体 $\\Lambda_R$ 并剖分为边长 $\\ell$ 的小立方体 $\\{Q_j\\}$。依据二次型单调性，在剖分面上释放连续性得 Neumann 直和下界、强加零边值得 Dirichlet 直和上界：\n$$\\sum_j N(-h^2\\Delta_{Q_j}^D \\le E - V_j^+) \\le N(H_h \\le E) \\le \\sum_j N(-h^2\\Delta_{Q_j}^N \\le E - V_j^-).$$\n两边乘 $(2\\pi h)^n$ 后先令 $h \\to 0^+$（每个箱体的 Dirichlet 与 Neumann 格点计数主项皆为 $\\omega_n\\ell^n(E-V_j^\\pm)_+^{n/2}$），再令 $\\ell \\to 0^+$ 得 Riemann 积分 $\\operatorname{Vol}\\{|\\xi|^2 + V(x) \\le E\\}$。",
+          "marginNote": "当 $E$ 不是经典哈密顿量 $p = |\\xi|^2 + V$ 的临界值且周期轨测度为零时，经波算子追踪法还可把余项从 $o(h^{-n})$ 改进至精确的 $O(h^{1-n})$。"
+        },
+        {
+          "kind": "derivation",
+          "title": "Step 2 · Sturm–Liouville 的 Weyl–Titchmarsh $m(z)$ 函数与谱测度",
+          "citations": [],
+          "teacherWalkthrough": "对半直线 $(0,\\infty)$ 上奇异 Sturm–Liouville 方程 $-u'' + q(x)u = z u$（$\\operatorname{Im} z > 0$），取初值标准基 $\\phi(0,z)=0, \\phi'(0,z)=1$ 与 $\\theta(0,z)=1, \\theta'(0,z)=0$（Wronskian $W(\\theta,\\phi) \\equiv 1$）。在极限点情形下，存在唯一复数 $m(z)$ 使线性组合 $\\psi(x,z) = \\theta(x,z) + m(z)\\phi(x,z) \\in L^2(0,\\infty)$。\n\n利用 Green 恒等式计算 $\\operatorname{Im} m(z)$：\n$$\\operatorname{Im} m(z) = \\operatorname{Im} z \\int_0^\\infty |\\psi(x, z)|^2\\,\\mathrm{d}x > 0 \\qquad (\\operatorname{Im} z > 0).$$\n因此 $m(z)$ 是上半平面到自身的全纯 **Herglotz（Nevanlinna）函数**！由 Herglotz 积分表示，存在唯一的正 Borel 谱测度 $\\mathrm{d}\\rho(\\lambda)$ 满足 Stieltjes 反演公式 $\\rho((a,b]) = \\lim_{\\varepsilon\\to 0^+}\\frac{1}{\\pi}\\int_a^b \\operatorname{Im} m(\\lambda + i\\varepsilon)\\,\\mathrm{d}\\lambda$，它精确给出了 $L$ 的广义傅里叶谱展开与 Borg–Marchenko 反谱唯一性。",
+          "marginNote": "Weyl $m$-函数是常微分算子的 Dirichlet-to-Neumann 映射：$m(z) = \\psi'(0,z)/\\psi(0,z)$。"
+        },
+        {
+          "kind": "derivation",
+          "title": "Step 3 · 一维自由预解核与散射共振的解析 Fredholm 延拓",
+          "citations": [],
+          "teacherWalkthrough": "在全直线 $\\mathbb{R}$ 上，当 $\\operatorname{Im}\\lambda > 0$ 时自由预解式 $R_0(\\lambda) = (-\\partial_x^2 - \\lambda^2)^{-1}$ 具有显式核 $R_0(\\lambda)(x,y) = \\frac{i}{2\\lambda}e^{i\\lambda|x-y|}$。虽然当 $\\operatorname{Im}\\lambda \\le 0$ 时 $e^{i\\lambda|x-y|}$ 随 $|x-y|\\to\\infty$ 指数增长而不再是 $L^2 \\to L^2$ 有界算子，但若前后夹以紧支光滑截断 $\\chi \\in C_c^\\infty(\\mathbb{R})$（在 $\\operatorname{supp} V$ 上 $\\chi \\equiv 1$），则 $\\chi R_0(\\lambda)\\chi: L^2(\\mathbb{R}) \\to H^2(\\mathbb{R})$ 关于 $\\lambda \\in \\mathbb{C}\\setminus\\{0\\}$ 构成全纯算子族（在 $\\lambda = 0$ 为简单极点）。\n\n利用预解恒等式 $R_V(\\lambda)(I + V R_0(\\lambda)) = R_0(\\lambda)$ 并右乘截断 $\\chi$（注意 $V = V\\chi$）：\n$$R_V(\\lambda)\\chi = R_0(\\lambda)\\chi\\big(I + V R_0(\\lambda)\\chi\\big)^{-1}.$$\n算子 $K(\\lambda) := V R_0(\\lambda)\\chi$ 从 $L^2$ 映入紧支 $H^2$，由 Rellich 紧嵌入是全平面（除 $0$ 外）全纯的**紧算子族**；且当 $\\lambda = i\\mu$（$\\mu \\to +\\infty$）时 $\\|K(i\\mu)\\| = O(\\mu^{-1}) \\to 0$，使 $I + K(i\\mu)$ 可逆。依据解析 Fredholm 定理，$(I + K(\\lambda))^{-1}$ 在整个复平面 $\\mathbb{C}$ 上是亚纯算子族，其有限秩极点在 $\\operatorname{Im}\\lambda > 0$ 处精确对应 $L^2$ 负束缚态，而在非物理下半平面 $\\operatorname{Im}\\lambda < 0$ 处正是**散射共振**，主导局域波解的指数衰减展式。",
+          "marginNote": "共振波函数满足外行 Sommerfeld 辐射条件 $u(x) \\sim c_\\pm e^{\\pm i\\lambda x}$，在 $\\operatorname{Im}\\lambda < 0$ 时空间指数增长、时间因子 $e^{-i\\lambda t}$ 指数衰减。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ana-phd-ch5-ab-1",
+          "sourceTag": "研究级超纲 · 半经典与共振",
+          "locationLabel": "CH5 Weyl 律、m-函数与散射共振",
+          "corpusId": "tb-0703",
+          "searchPrefix": "38 2. Initial value problems Moreover, choosing ",
+          "note": "DN 夹逼导半经典相空间体积 + Herglotz Weyl m-函数反演谱测度 + 解析 Fredholm 延拓出散射共振。"
+        }
+      ],
+      "examReadyAnswer": "(a) 利用立方体剖分下的 Dirichlet–Neumann 二次型夹逼，先令 $h\\to 0^+$ 消去边值余项再令网格 $\\ell\\to 0^+$，得 $N(H_h\\le E) = (2\\pi h)^{-n}(\\operatorname{Vol}\\{|\\xi|^2+V(x)\\le E\\} + o(1))$。(b) 极限点情形唯一的 $L^2$ 解 $\\psi = \\theta + m(z)\\phi$ 满足 $\\operatorname{Im} m(z) = \\operatorname{Im} z\\|\\psi\\|_2^2 > 0$，通过 Stieltjes 反演唯一决定谱测度。(c) 截断自由预解核 $\\frac{i}{2\\lambda}e^{i\\lambda|x-y|}$ 在 $\\mathbb{C}\\setminus\\{0\\}$ 产生紧解析族 $V R_0(\\lambda)\\chi$，由解析 Fredholm 定理得 $R_V(\\lambda)$ 的全平面亚纯延拓，其在 $\\operatorname{Im}\\lambda < 0$ 的极点即散射共振。",
+      "textbookRefs": [
+        {
+          "bookTitle": "Dyatlov & Zworski ·《Mathematical Theory of Scattering Resonances》",
+          "topic": "Appendix E Semiclassical Analysis, Weyl Quantization & Stationary Phase",
+          "pdfUrl": "materials/phd-monographs/dyatlov-zworski-scattering-resonances.pdf",
+          "docFile": "dyatlov-zworski-scattering-resonances.pdf",
+          "pageNum": 543,
+          "endPageNum": 620,
+          "totalPages": 640
+        },
+        {
+          "bookTitle": "Dyatlov & Zworski ·《Mathematical Theory of Scattering Resonances》",
+          "topic": "Ch.1–2 Scattering Resonances & Semiclassical Overview",
+          "pdfUrl": "materials/phd-monographs/dyatlov-zworski-scattering-resonances.pdf",
+          "docFile": "dyatlov-zworski-scattering-resonances.pdf",
+          "pageNum": 11,
+          "endPageNum": 56,
+          "totalPages": 640
+        },
+        {
+          "bookTitle": "Gerald Teschl ·《Mathematical Methods in Quantum Mechanics》",
+          "topic": "Ch.9 One-Dimensional Schrödinger & Sturm–Liouville",
+          "pdfUrl": "materials/phd-monographs/teschl-math-methods-qm-spectral.pdf",
+          "docFile": "teschl-math-methods-qm-spectral.pdf",
+          "pageNum": 193,
+          "endPageNum": 218,
+          "totalPages": 317
+        }
+      ],
+      "closingRecap": {
+        "oneSentenceCore": "从常微分 Weyl m-函数到高维半经典相空间体积与散射共振，预解式的复平面解析结构统一刻画了束缚态与亚稳态。",
+        "keyConditions": "禁闭势 $V\\to+\\infty$（Weyl 律）；极限点奇异端（$m$-函数）；紧支或指数衰减势（全平面亚纯共振）",
+        "whyTriggered": "出现半经典参数 $h\\to 0$ 特征值计数、奇异 Sturm–Liouville 谱测度或预解式亚纯延拓"
+      }
+    },
+    {
+      "id": "ana-phd-ch6",
+      "chapterId": "ch6",
+      "sourceBadge": "研究级超纲 · 非线性 PDE 临界与爆破",
+      "type": "comprehensive",
+      "typeLabel": "PDE 前沿 · Pohozaev 临界不存在、分数阶 Sobolev 与 NLS 维里爆破",
+      "pptRef": "uc-davis-hunter-pde-notes.pdf",
+      "diagramType": "ana-pde-heat-wave",
+      "title": "Pohozaev 临界指数不存在性、分数阶 Sobolev $H^s$ 嵌入与聚焦 NLS 维里有限时间爆破",
+      "stem": "缩放对称性与径向乘子 $x\\cdot\\nabla u$ 是贯穿非线性椭圆与色散双曲偏微分方程的统一结构法则。\n(a) 对星形有界光滑域 $\\Omega \\subset \\mathbb{R}^n$（$n \\ge 3$）上的 $-\\Delta u = |u|^{p-1}u$、$u|_{\\partial\\Omega} = 0$，以 $x\\cdot\\nabla u$ 测试导出 Pohozaev 恒等式，并结合 Hopf 引理证明 $p \\ge \\frac{n+2}{n-2}$ 时无正解；\n(b) 在分数阶 Sobolev 空间 $H^s(\\mathbb{R}^n)$（$0 < s < 1, 2s < n$）中建立 Gagliardo 半范数与傅里叶范数的精确等距，并通过高低频分裂证明临界嵌入 $\\dot{H}^s(\\mathbb{R}^n) \\hookrightarrow L^{\\frac{2n}{n-2s}}(\\mathbb{R}^n)$；\n(c) 对聚焦型非线性 Schrödinger 方程 $i u_t + \\Delta u + |u|^{p-1}u = 0$，推导方差 $V(t) = \\int |x|^2|u|^2\\,\\mathrm{d}x$ 的 Glassey 二阶维里恒等式，并证明 $p \\ge 1 + \\frac{4}{n}$ 且 $E(u_0) < 0$ 时解必在有限时间内爆破。",
+      "triggers": [
+        {
+          "stemClause": "-Δu = u^p 于星形域 Ω，p ≥ (n+2)/(n-2)",
+          "knowledgePoint": "径向伸缩乘子 x·∇u 生成 Pohozaev 恒等式 + Hopf 边值外法导数严格负",
+          "why": "方程的伸缩对称生成元正是 $x\\cdot\\nabla u$；将其与标准能量恒等式联立后，体项系数精准在临界 Sobolev 指数 $p = \\frac{n+2}{n-2}$ 处变号归零，把存在性矛盾全部压到边界积分 $\\int_{\\partial\\Omega}(x\\cdot\\nu)(\\partial_\\nu u)^2$ 上。",
+          "locator": {
+            "corpusId": "tb-0190",
+            "sourceKind": "word_textbook",
+            "docFile": "harvard-analysis-quals-1990-2002.pdf",
+            "paraIndex": 190,
+            "chapter": "哈佛大学分析资格考试真题集 1990–2002",
+            "section": "哈佛大学分析资格考试真题集 1990–2002",
+            "subHeading": "Harmonic Isolated Singularity & Maximum Principle",
+            "page": "P.19",
+            "searchPrefix": "4a. Let u be a harmonic function on the puncture"
+          }
+        },
+        {
+          "stemClause": "iu_t + Δu + |u|^{p-1}u = 0 与方差 V(t) = ∫|x|^2|u|^2 dx",
+          "knowledgePoint": "质量连续性方程 + Glassey 维里二阶导严格凹性",
+          "why": "$V'(t) = 4\\operatorname{Im}\\int \\bar{u}(x\\cdot\\nabla u)$ 再次出现伸缩生成元 $x\\cdot\\nabla u$；二阶导数拆成 $16 E(u_0)$ 减去 $(n(p-1)-4)$ 乘正势能，当 $p \\ge 1 + 4/n$ 且 $E(u_0)<0$ 时 $V(t)$ 呈严格开口向下的抛物线压穿零点，迫使有限时间爆破。",
+          "locator": {
+            "corpusId": "tb-0190",
+            "sourceKind": "word_textbook",
+            "docFile": "harvard-analysis-quals-1990-2002.pdf",
+            "paraIndex": 190,
+            "chapter": "哈佛大学分析资格考试真题集 1990–2002",
+            "section": "哈佛大学分析资格考试真题集 1990–2002",
+            "subHeading": "Harmonic Isolated Singularity & Maximum Principle",
+            "page": "P.19",
+            "searchPrefix": "4a. Let u be a harmonic function on the puncture"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "Step 1 · Pohozaev 恒等式与星形域临界指数封锁",
+          "citations": [],
+          "teacherWalkthrough": "利用散度恒等式 $\\operatorname{div}((x\\cdot\\nabla u)\\nabla u - \\frac{1}{2}|\\nabla u|^2 x) = (x\\cdot\\nabla u)\\Delta u - \\frac{n-2}{2}|\\nabla u|^2$，并结合 $u|_{\\partial\\Omega}=0 \\implies \\nabla u = (\\partial_\\nu u)\\nu$，对 $-\\Delta u = |u|^{p-1}u$ 乘 $x\\cdot\\nabla u$ 积分得 Pohozaev 恒等式：\n$$\\frac{n-2}{2}\\int_\\Omega |\\nabla u|^2\\,\\mathrm{d}x + \\frac{1}{2}\\int_{\\partial\\Omega}(x\\cdot\\nu)\\left(\\frac{\\partial u}{\\partial\\nu}\\right)^2\\mathrm{d}S = \\frac{n}{p+1}\\int_\\Omega |u|^{p+1}\\,\\mathrm{d}x.$$\n代入能量恒等式 $\\int_\\Omega|\\nabla u|^2 = \\int_\\Omega|u|^{p+1}$ 得\n$$\\left(\\frac{n-2}{2} - \\frac{n}{p+1}\\right)\\int_\\Omega |u|^{p+1}\\,\\mathrm{d}x + \\frac{1}{2}\\int_{\\partial\\Omega}(x\\cdot\\nu)\\left(\\frac{\\partial u}{\\partial\\nu}\\right)^2\\mathrm{d}S = 0.$$\n在星形域上 $x\\cdot\\nu \\ge 0$。当 $p > \\frac{n+2}{n-2}$ 时首项系数严格为正，迫使 $u \\equiv 0$；当 $p = \\frac{n+2}{n-2}$ 时迫使 $\\partial_\\nu u = 0$ 于 $x\\cdot\\nu > 0$ 的边界开集，与正解满足 Hopf 引理 $\\partial_\\nu u < 0$ 直接矛盾。",
+          "marginNote": "椭圆 Pohozaev 恒等式与色散 NLS 维里恒等式本质同源：两者都来自空间伸缩群 $u_\\lambda(x) = \\lambda^\\alpha u(\\lambda x)$ 的 Noether / 乘子恒等式。"
+        },
+        {
+          "kind": "derivation",
+          "title": "Step 2 · 分数阶 $H^s$ 的 Gagliardo–Fourier 等距与频率分裂临界嵌入",
+          "citations": [],
+          "teacherWalkthrough": "在 Gagliardo 积分 $[u]_{H^s}^2 = \\iint \\frac{|u(x)-u(y)|^2}{|x-y|^{n+2s}}\\,\\mathrm{d}x\\,\\mathrm{d}y$ 中作代换 $h = x - y$ 并对内层平移差应用 Plancherel 定理，立得\n$$[u]_{H^s}^2 = 2\\int_{\\mathbb{R}^n}|\\hat{u}(\\xi)|^2\\left(\\int_{\\mathbb{R}^n}\\frac{1 - \\cos(h\\cdot\\xi)}{|h|^{n+2s}}\\,\\mathrm{d}h\\right)\\mathrm{d}\\xi = 2 C(n,s)^{-1}\\int_{\\mathbb{R}^n}|\\xi|^{2s}|\\hat{u}(\\xi)|^2\\,\\mathrm{d}\\xi.$$\n当 $2s < n$ 时，设 $\\||\\xi|^s\\hat{u}\\|_2 = 1$，按频率阈值 $R(\\lambda) \\sim \\lambda^{\\frac{2}{n-2s}}$ 拆分 $u = u_{<R} + u_{\\ge R}$：低频由 Cauchy–Schwarz 控制 $|u_{<R}| \\le \\lambda/2$，高频由 Chebyshev 给 $|\\{|u|>\\lambda\\}| \\le \\frac{4}{\\lambda^2}\\int_{|\\xi|\\ge R(\\lambda)}|\\hat{u}|^2$。代入层积分公式交换次序，精准产出 $|\\xi|^{2s}$ 权，从而证得 $\\|u\\|_{L^{2_s^*}} \\le C\\|(-\\Delta)^{s/2}u\\|_{L^2}$（$2_s^* = \\frac{2n}{n-2s}$）。",
+          "marginNote": "频率高低切分法无需任何实插值黑箱，十几行即可直接证明任意阶分数 Sobolev 嵌入。"
+        },
+        {
+          "kind": "derivation",
+          "title": "Step 3 · 聚焦 NLS 的 Glassey 维里恒等式与有限时间爆破",
+          "citations": [],
+          "teacherWalkthrough": "由聚焦 NLS $i u_t + \\Delta u + |u|^{p-1}u = 0$ 导出质量连续性方程 $\\partial_t(|u|^2) = -2\\operatorname{div}\\operatorname{Im}(\\bar{u}\\nabla u)$ 以及质量 $M(u)$、能量 $E(u) = \\frac{1}{2}\\|\\nabla u\\|_2^2 - \\frac{1}{p+1}\\|u\\|_{p+1}^{p+1}$ 双守恒。\n\n对 $V(t) = \\int |x|^2|u|^2\\,\\mathrm{d}x$ 连续求两次时间导数并做空间分部积分：\n$$V'(t) = 4\\operatorname{Im}\\int_{\\mathbb{R}^n}\\bar{u}(x\\cdot\\nabla u)\\,\\mathrm{d}x, \\qquad V''(t) = 16 E(u_0) - \\frac{4\\big(n(p-1) - 4\\big)}{p+1}\\int_{\\mathbb{R}^n}|u|^{p+1}\\,\\mathrm{d}x.$$\n当 $p \\ge 1 + \\frac{4}{n}$（质量临界及超临界）且 $E(u_0) < 0$ 时，$V''(t) \\le 16 E(u_0) < 0$，积分两次得 $0 \\le V(t) \\le V(0) + V'(0)t + 8 E(u_0) t^2$，二次函数必在有限时刻变负导致矛盾！于是最大存在时间 $T^* < \\infty$，且由 $n$ 维不确定性原理 $\\|\\nabla u(t)\\|_2 \\ge \\frac{n M(u_0)}{2\\sqrt{V(t)}}$ 与 $H^1$ 局部适定性必有 $\\|\\nabla u(t)\\|_2 \\to +\\infty$。",
+          "marginNote": "当 $p = 1 + 4/n$ 时伪共形对称性给出显式爆破解；若 $E(u_0) \\ge 0$ 但质量低于基态孤子 $Q$（Weinstein 阈值），解则全局存在。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ana-phd-ch6-ab-1",
+          "sourceTag": "研究级超纲 · 临界 PDE 与爆破",
+          "locationLabel": "CH6 Pohozaev、分数阶 Hs 与 NLS 维里",
+          "corpusId": "tb-0190",
+          "searchPrefix": "4a. Let u be a harmonic function on the puncture",
+          "note": "伸缩乘子 x·∇u 同时驾驭椭圆临界不存在（Pohozaev）与聚焦 NLS 有限时间坍缩（Glassey 维里）。"
+        }
+      ],
+      "examReadyAnswer": "(a) 乘子 $x\\cdot\\nabla u$ 导出 Pohozaev 恒等式 $(\\frac{n-2}{2}-\\frac{n}{p+1})\\int|u|^{p+1} + \\frac{1}{2}\\int_{\\partial\\Omega}(x\\cdot\\nu)(\\partial_\\nu u)^2 = 0$，星形域 $x\\cdot\\nu\\ge 0$ 结合 Hopf 引理排除 $p\\ge\\frac{n+2}{n-2}$ 正解。(b) Plancherel 恒等式建立 $[u]_{H^s}^2 = 2C(n,s)^{-1}\\||\\xi|^s\\hat{u}\\|_2^2$，高低频切分与层积分导出 $\\dot{H}^s\\hookrightarrow L^{\\frac{2n}{n-2s}}$。(c) 对 $V(t)=\\int|x|^2|u|^2$ 求二阶导得 $V''(t)=16E(u_0)-\\frac{4(n(p-1)-4)}{p+1}\\int|u|^{p+1} \\le 16E(u_0) < 0$，抛物线上界穿零迫使有限时间爆破。",
+      "textbookRefs": [
+        {
+          "bookTitle": "Di Nezza, Palatucci & Valdinoci ·《Hitchhiker's Guide to Fractional Sobolev Spaces》",
+          "topic": "Sec.2–3 Gagliardo Seminorm, Hs & Fractional Laplacian",
+          "pdfUrl": "materials/phd-monographs/di-nezza-fractional-sobolev.pdf",
+          "docFile": "di-nezza-fractional-sobolev.pdf",
+          "pageNum": 5,
+          "endPageNum": 21,
+          "totalPages": 74
+        },
+        {
+          "bookTitle": "Di Nezza, Palatucci & Valdinoci ·《Hitchhiker's Guide to Fractional Sobolev Spaces》",
+          "topic": "Sec.6 Fractional Sobolev & HLS Inequalities",
+          "pdfUrl": "materials/phd-monographs/di-nezza-fractional-sobolev.pdf",
+          "docFile": "di-nezza-fractional-sobolev.pdf",
+          "pageNum": 39,
+          "endPageNum": 48,
+          "totalPages": 74
+        },
+        {
+          "bookTitle": "Terence Tao ·《Recent Progress on the Restriction Conjecture》",
+          "topic": "Lecture 6 Connections with Dispersive PDE & Strichartz",
+          "pdfUrl": "materials/phd-monographs/muscalu-schlag-harmonic-notes-tao.pdf",
+          "docFile": "muscalu-schlag-harmonic-notes-tao.pdf",
+          "pageNum": 53,
+          "endPageNum": 58,
+          "totalPages": 63
+        },
+        {
+          "bookTitle": "Dafermos & Rodnianski ·《Lectures on Black Holes and Linear Waves》",
+          "topic": "Appendix C–E Divergence Theorem & Vector-Field Multipliers",
+          "pdfUrl": "materials/phd-monographs/dafermos-rodnianski-black-holes-waves.pdf",
+          "docFile": "dafermos-rodnianski-black-holes-waves.pdf",
+          "pageNum": 102,
+          "endPageNum": 105,
+          "totalPages": 116
+        }
+      ],
+      "closingRecap": {
+        "oneSentenceCore": "伸缩临界指数把椭圆与色散 PDE 划分为次临界紧性、临界泡浓缩与超临界不存在或有限时间爆破三大相区。",
+        "keyConditions": "星形域 $x\\cdot\\nu \\ge 0$；分数阶 $2s < n$；聚焦 NLS 满足 $p \\ge 1 + 4/n$ 且 $E(u_0) < 0$",
+        "whyTriggered": "出现临界 Sobolev 指数 $\\frac{n+2}{n-2}$、Gagliardo 积分、聚焦 NLS 方差爆破或径向乘子 $x\\cdot\\nabla u$"
+      }
     }
   ]
 }

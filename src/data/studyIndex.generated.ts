@@ -350,6 +350,54 @@ export const STUDY_INDEX: StudyIndex = {
       "sourceBadge": "2025 半决赛 · Problem 2",
       "typeLabel": "PDE 与 Sobolev·Hardy 最优不等式",
       "searchText": "2025 半决赛第 2 题：$n\\ge 3$ 维 Hardy 不等式与最优常数 $\\frac{4}{(n-2)^2}$ 构造 2025 半决赛 · Problem 2 PDE 与 Sobolev·Hardy 最优不等式"
+    },
+    {
+      "id": "ana-phd-ch1",
+      "chapterId": "ch1",
+      "title": "最优传输 Brenier 极分解、Kantorovich 对偶与 Talagrand / 对数 Sobolev 不等式",
+      "sourceBadge": "博士资格考 · 最优传输与几何不等式",
+      "typeLabel": "实分析前沿 · Brenier 定理、Kantorovich 对偶与 Talagrand / Log-Sobolev",
+      "searchText": "最优传输 Brenier 极分解、Kantorovich 对偶与 Talagrand / 对数 Sobolev 不等式 博士资格考 · 最优传输与几何不等式 实分析前沿 · Brenier 定理、Kantorovich 对偶与 Talagrand / Log-Sobolev"
+    },
+    {
+      "id": "ana-phd-ch2",
+      "chapterId": "ch2",
+      "title": "Kato–Rellich 自伴扰动、Weyl 本质谱不变性与 Birman–Schwinger 负特征值计数",
+      "sourceBadge": "博士资格考 · 无界自伴算子谱理论",
+      "typeLabel": "泛函与谱理论前沿 · Kato–Rellich、Weyl 本质谱与 Birman–Schwinger",
+      "searchText": "Kato–Rellich 自伴扰动、Weyl 本质谱不变性与 Birman–Schwinger 负特征值计数 博士资格考 · 无界自伴算子谱理论 泛函与谱理论前沿 · Kato–Rellich、Weyl 本质谱与 Birman–Schwinger"
+    },
+    {
+      "id": "ana-phd-ch3",
+      "chapterId": "ch3",
+      "title": "驻相展开、单位球面 $S^{n-1}$ 傅里叶限制性与 Tomas–Stein $TT^*$ 估计",
+      "sourceBadge": "研究级超纲 · 调和分析与限制性理论",
+      "typeLabel": "调和分析前沿 · 驻相展开、球面限制性与 Tomas–Stein TT*",
+      "searchText": "驻相展开、单位球面 $S^{n-1}$ 傅里叶限制性与 Tomas–Stein $TT^*$ 估计 研究级超纲 · 调和分析与限制性理论 调和分析前沿 · 驻相展开、球面限制性与 Tomas–Stein TT*"
+    },
+    {
+      "id": "ana-phd-ch4",
+      "chapterId": "ch4",
+      "title": "Hörmander 加权 $L^2$ $\\bar\\partial$-估计、奇异对数权与 Bergman 核正性 / Ohsawa–Takegoshi 延拓原型",
+      "sourceBadge": "研究级超纲 · 多复变 $L^2$ 理论",
+      "typeLabel": "复分析前沿 · Hörmander 加权 $L^2$ $\\bar\\partial$-估计与 Bergman 核正性",
+      "searchText": "Hörmander 加权 $L^2$ $\\bar\\partial$-估计、奇异对数权与 Bergman 核正性 / Ohsawa–Takegoshi 延拓原型 研究级超纲 · 多复变 $L^2$ 理论 复分析前沿 · Hörmander 加权 $L^2$ $\\bar\\partial$-估计与 Bergman 核正性"
+    },
+    {
+      "id": "ana-phd-ch5",
+      "chapterId": "ch5",
+      "title": "半经典 Weyl 渐近律、Sturm–Liouville Weyl $m$-函数与一维散射共振亚纯延拓",
+      "sourceBadge": "研究级超纲 · 半经典与散射谱理论",
+      "typeLabel": "微分方程与谱前沿 · 半经典 Weyl 律、Sturm–Liouville m-函数与散射共振",
+      "searchText": "半经典 Weyl 渐近律、Sturm–Liouville Weyl $m$-函数与一维散射共振亚纯延拓 研究级超纲 · 半经典与散射谱理论 微分方程与谱前沿 · 半经典 Weyl 律、Sturm–Liouville m-函数与散射共振"
+    },
+    {
+      "id": "ana-phd-ch6",
+      "chapterId": "ch6",
+      "title": "Pohozaev 临界指数不存在性、分数阶 Sobolev $H^s$ 嵌入与聚焦 NLS 维里有限时间爆破",
+      "sourceBadge": "研究级超纲 · 非线性 PDE 临界与爆破",
+      "typeLabel": "PDE 前沿 · Pohozaev 临界不存在、分数阶 Sobolev 与 NLS 维里爆破",
+      "searchText": "Pohozaev 临界指数不存在性、分数阶 Sobolev $H^s$ 嵌入与聚焦 NLS 维里有限时间爆破 研究级超纲 · 非线性 PDE 临界与爆破 PDE 前沿 · Pohozaev 临界不存在、分数阶 Sobolev 与 NLS 维里爆破"
     }
   ]
 };
