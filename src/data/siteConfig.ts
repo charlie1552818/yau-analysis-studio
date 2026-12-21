@@ -68,44 +68,44 @@ const RAW = {
   },
   "examSprintTip": "冲刺建议：每套半决赛笔试严格限时 2 小时全英文独立书写证明，总决赛阶段按「40 分钟演草 + 30 分钟黑板英文口述」重点演练定理条件核验、反例构造与能量估计。",
   "eyebrowBadge": "丘成桐大学生数学竞赛 · 分析与微分方程方向（华罗庚奖）备考工作台",
-  "heroLead": "严格对照官方《Syllabus on Analysis and Differential Equations》6 大模块，全本上线 101 份权威教材、10 部博士与研究级前沿专著、MIT/Stanford/UC Davis/中科大高阶讲义与 2010–2026 历年真题，以及 2019–2026 全 22 套真题卷与 6 套博士资格考超纲卷。",
-  "heroDetails": "汇集 101 份官方真题、经典教材与博士研究专著，总计 247.48 MB：含 Dyatlov–Zworski 散射共振、Teschl 量子谱论、Ambrosio–Gigli 最优传输、Dafermos–Rodnianski 黑洞波动方程、Fornæss 多复变、陶哲轩傅里叶限制性、Colding–Minicozzi 极小曲面、Ros-Oton 非局部椭圆与 Inayama 扭曲 Hörmander L2 估计等 10 部研究级专著，以及 34 套精排试卷共 202 题和 1,065 道专著课后习题。",
-  "heroUsageTip": "页面集成 7 张纯矢量思维导图、6 模块考纲蓝图、6 个交互数学实验台、KaTeX 核心定理速查表与 101 份站内阅读资料；按 Ctrl/⌘ K 可检索全部 1,565 条教材、博士研究专著与真题正文。",
+  "heroLead": "严格对照官方《Syllabus on Analysis and Differential Equations》6 大模块，全本上线 134 份权威教材、10 部博士研究专著、33 份 UC 伯克利 2023–2026 初试、剑桥 Part III、哈佛、UCLA 与 CU Boulder 官方考卷，以及 2019–2026 全 22 套真题与引理拆解专卷。",
+  "heroDetails": "汇集 134 份官方真题、名校博资考原卷与博士研究专著，总计 265.28 MB：含 33 份伯克利初试含解答、剑桥 Part III 分析与 PDE、哈佛、UCLA、CU Boulder 与 UIowa 原卷、10 部研究级专著，以及 41 套精排试卷共 266 题（含 120 道自动判分与 40 道大题引理拆解小题）和 1,065 道课后习题。",
+  "heroUsageTip": "页面集成 7 张纯矢量思维导图、6 模块考纲蓝图、6 个交互数学实验台、KaTeX 核心定理速查表与 134 份站内阅读资料；按 Ctrl/⌘ K 可检索全部 1,907 条教材、博士专著与名校博资考正文。",
   "printHeaderTitle": "丘成桐大学生数学竞赛 · 分析与微分方程 6 大模块核心定理与估计速查纸（A4 双栏打印版）",
   "printHeaderSub": "Measure & Lp · Functional & Spectral · Fourier · Complex · ODE & Dynamical Systems · PDE & Sobolev · 丘赛分析微方工作台",
-  "kpiQuizVal": "202",
-  "kpiQuizLabel": "题库总题 · 90 自动判分",
+  "kpiQuizVal": "266",
+  "kpiQuizLabel": "题库总题 · 120 自动判分",
   "moduleBadges": {
     "knowledge": "18 卡 · 6 模块",
     "problems": "18 道精讲 · 含 6 博士旗舰",
-    "mockbank": "34 卷 · 202 题",
-    "reader": "1,565 单元"
+    "mockbank": "41 卷 · 266 题",
+    "reader": "1,907 单元"
   },
   "moduleDescs": {
     "knowledge": "官方 6 模块双语考纲提炼、Axler / Stein / Ahlfors / Teschl 页码锚点与批注",
     "problems": "2020–2026 真题大题 12 道与博士资格考研究前沿旗舰精讲 6 道，配分步证明与口试要点",
-    "mockbank": "2019–2026 全 22 套真题、6 套博士研究超纲卷共 48 题，另含 5 部名著习题 1,065 题",
-    "reader": "跨 1,565 条经典教材、10 部博士研究专著、MIT/Stanford/中科大讲义与历年真题全文检索"
+    "mockbank": "丘赛 22 套真题 · 伯克利/剑桥/哈佛/UCLA 博资考 24 题 · 引理拆解 40 题 · 习题 1,065 题",
+    "reader": "跨 1,907 条经典教材、10 部博士专著、33 份名校博资考与历年真题全文检索"
   },
   "navTooltips": {
-    "framework": "7 张矢量导图、6 模块蓝图、6 个交互数学实验与 101 份教材和博士专著资料中心",
+    "framework": "7 张矢量导图、6 模块蓝图、6 个交互数学实验与 134 份教材、博士专著和名校博资考资料中心",
     "knowledge": "18 张 6 大模块中英考纲精读卡与批注打卡",
     "problems": "18 道 2020–2026 真题与博士研究前沿旗舰大题精讲",
-    "mockbank": "34 套卷共 202 题，含 48 道博士研究级超纲题，另含 1,065 道经典教材习题",
-    "reader": "跨 1,565 条专业教材、10 部博士研究专著、高校讲义与官方真题全文检索"
+    "mockbank": "41 套卷共 266 题，含 24 道名校博资考真题与 40 道核心引理拆解题",
+    "reader": "跨 1,907 条专业教材、博士专著、名校博资考与官方真题全文检索"
   },
   "problemsPageSub": "精选 18 道代表性大题，含 2020–2026 丘赛分析与微分方程半决赛及清华总决赛真题 12 道，以及对标博士资格考与研究前沿的旗舰精讲 6 道，每模块各 3 道，配双语审题、KaTeX 证明、博士专著页码与 30 分钟英文口试要点。",
-  "readerPageSub": "跨核心经典教材正文 781 节、MIT 18.102 / UC Davis Hunter PDE / 中科大讲义与大纲 463 页、历年真题与 10 部博士研究专著 321 页全文检索。",
+  "readerPageSub": "跨核心经典教材正文 781 节、MIT/UC Davis/中科大讲义与大纲 463 页、历年真题、博士专著与 33 份名校博资考原卷 663 页全文检索。",
   "readerUsageTip": "支持中英双语分析术语与常见缩写互搜（dct 对应控制收敛、bmo 对应有界平均振动、hs 对应 Hilbert-Schmidt、sl 对应 Sturm-Liouville、bch 对应 Baker-Campbell-Hausdorff、pde 对应偏微分方程）；按 Ctrl/⌘ K 全局直达。",
   "problemSearchPlaceholder": "搜真题（无理数递推、Hardy、Rouché、Blaschke、BCH、Duffing、热核、Fredholm）…",
   "readerSearchPlaceholder": "输入中英文分析概念或教材名（如 Fatou、Fredholm、Fejér、Blaschke、Gronwall、Sobolev、2026）…",
-  "paletteCorpusHint": "跨 1,565 条提取正文 · Axler · Stein · Ahlfors · Teschl · Evans · 10 部博士研究专著 · 2019–2026 真题",
+  "paletteCorpusHint": "跨 1,907 条提取正文 · Axler · Stein · Ahlfors · Teschl · Evans · 10 部博士专著 · 33 份伯克利/剑桥/哈佛博资考",
   "readerTabLabels": {
     "textbook": "权威经典教材正文",
     "ppt": "名校高阶讲义与大纲",
     "notesPdf": "历年笔试与总决赛真题"
   },
-  "materialsSub": "收录 101 份资料共 247.48 MB，含 10 部博士与研究级前沿专著、16 部经典教材全本、12 份顶尖高校讲义及 2010–2026 笔试与清华总决赛原卷，均支持站内翻页与下载。",
+  "materialsSub": "收录 134 份资料共 265.28 MB，含 33 份 UC 伯克利/剑桥 Part III/哈佛/UCLA/CU Boulder 博资考原卷、10 部博士与研究级前沿专著、经典教材与 2010–2026 历年真题，均支持站内翻页与下载。",
   "cheatSheetTitle": "丘赛分析与微分方程 6 大模块核心定理、估计与教材对照表",
   "cheatSheetSub": "汇总官方考纲指定专著、本地开放教材与名校讲义、核心公式与高频考题（支持 A4 双栏打印）。",
   "mindMaps": [
@@ -168,11 +168,18 @@ const RAW = {
       "meta": "5 题全英文 · 无理数递推 / BCH / 周期热核"
     },
     {
-      "paperId": 5,
-      "badge": "含官方解答",
+      "paperId": 35,
+      "badge": "名校博资考",
+      "tone": "accent",
+      "title": "UC 伯克利数学博士初试分析卷 · 2025–2026",
+      "meta": "6 题含官方解答 · 实复分析与微分方程"
+    },
+    {
+      "paperId": 39,
+      "badge": "引理拆解单选",
       "tone": "success",
-      "title": "2022 第 13 届半决赛 + 官方 3 页解答",
-      "meta": "含正测度集 AP / 多项式闭子空间 / Massera 周期解"
+      "title": "大题核心引理与步骤拆解 · 客观精练 I",
+      "meta": "15 题即时判分 · 一键直达所属压轴大题"
     },
     {
       "paperId": 29,
@@ -180,13 +187,6 @@ const RAW = {
       "tone": "warning",
       "title": "博士资格考与研究前沿超纲卷 I",
       "meta": "6 题多问深度证明 · 奇异积分 / 插值理论 / 无界自伴谱"
-    },
-    {
-      "paperId": 32,
-      "badge": "超纲自动判分",
-      "tone": "success",
-      "title": "博士资格考超纲客观精测 I",
-      "meta": "10 题即时判分 · 实分析 / 最优传输 / 无界算子谱"
     }
   ],
   "quickResources": [
@@ -367,7 +367,14 @@ const RAW = {
     "Hormander",
     "Kato-Rellich",
     "Pohozaev",
-    "Scattering"
+    "Scattering",
+    "Berkeley Prelim",
+    "Cambridge Part III",
+    "Harvard Qual",
+    "UCLA Qual",
+    "Eberlein-Smulian",
+    "Weak Harnack",
+    "Mercer"
   ],
   "synonymMap": {
     "dct": [
@@ -568,6 +575,8 @@ const RAW = {
   "paperGroupOrder": [
     "半决赛笔试原卷 · 2019–2026",
     "清华总决赛面试原卷 · Individual / Overall / Team",
+    "名校博士资格考与 Part III 真题卷",
+    "大题核心引理与关键步骤拆解 · 客观与短证",
     "博士资格考与研究前沿超纲卷",
     "博士资格考超纲客观精测 · 自动判分",
     "6 大模块概念公式速测 · 自动判分"
@@ -652,6 +661,50 @@ const RAW = {
     {
       "id": 34,
       "title": "博士资格考超纲客观精测 III · 椭圆正则性、分数阶 Sobolev 与色散双曲 PDE"
+    },
+    {
+      "id": 23,
+      "title": "模块 3 专项速测 · 傅里叶分析与卷积逼近（10 题自动判分）"
+    },
+    {
+      "id": 24,
+      "title": "模块 4 专项速测 · 复分析、留数、调和函数与共形映射（10 题自动判分）"
+    },
+    {
+      "id": 25,
+      "title": "模块 5 专项速测 · 常微分方程、相空间与 Sturm–Liouville（10 题自动判分）"
+    },
+    {
+      "id": 26,
+      "title": "模块 6 专项速测 · 偏微分方程、广义函数与 Sobolev 空间（10 题自动判分）"
+    },
+    {
+      "id": 35,
+      "title": "UC 伯克利数学博士初试分析真题卷 · 2025–2026（含官方解答精排）"
+    },
+    {
+      "id": 36,
+      "title": "剑桥 Part III 分析与偏微分方程真题卷 · 2024（原卷精解）"
+    },
+    {
+      "id": 37,
+      "title": "哈佛数学系 & UCLA 博士资格考分析精选真题卷（原卷精解）"
+    },
+    {
+      "id": 38,
+      "title": "CU Boulder PDE 与应用分析博士初试真题卷 · 2024–2025（含官方解答精排）"
+    },
+    {
+      "id": 39,
+      "title": "大题核心引理与关键步骤拆解 · 客观精练 I（15 题自动判分）"
+    },
+    {
+      "id": 40,
+      "title": "大题核心引理与关键步骤拆解 · 客观精练 II（15 题自动判分）"
+    },
+    {
+      "id": 41,
+      "title": "大题核心引理独立证明专练（10 题短证拆解）"
     }
   ],
   "pptPdfMap": {
@@ -1128,6 +1181,12 @@ export const SITE_CONFIG: SiteConfig = {
     status: RAW.examSchedule.status as 'projected' | 'official',
   },
   classifyPaperGroup(p: MockPaper) {
+    if (p.title.includes('大题核心引理') || p.title.includes('引理独立证明') || p.title.includes('步骤拆解')) {
+      return '大题核心引理与关键步骤拆解 · 客观与短证';
+    }
+    if (/(MIT|剑桥 Part III|UC 伯克利|哈佛数学系|CU Boulder|UIowa)/.test(p.title)) {
+      return '名校博士资格考与 Part III 真题卷';
+    }
     if (p.title.includes('超纲客观精测')) {
       return '博士资格考超纲客观精测 · 自动判分';
     }
