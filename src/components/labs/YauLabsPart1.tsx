@@ -178,7 +178,7 @@ function AnaLebesgueLab({ onJumpToExam }: LabWidgetProps) {
         explanation:
           '窄峰 $n\\mathbf{1}_{(0,1/n)}$ 面积恒为 $1$ 但逐点归零，其逐点上包络 $\\sim 1/x$ 不可积，故 DCT 失效而 Fatou 取严格不等号；在 $0<p<1$ 时中点 $(\\frac{1}{2},\\frac{1}{2})$ 的 $L^p$ 准范数为 $2^{1/p-1} > 1$ 落在单位球外部，单位球非凸，Minkowski 不等式反向。',
       }}
-      experimentPrompt="在左侧依次切换「缩宽尖峰」「平移逃逸」「受控收敛」并增大 $n$，观察虚线包络 $\\sup f_n$ 是否可积；再将右侧 $p$ 拖过 $1.0$ 向下至 $0.5$，观察线段中点 $(\\frac{1}{2},\\frac{1}{2})$ 如何跌出单位球。"
+      experimentPrompt="在左侧依次切换「缩宽尖峰」「平移逃逸」「受控收敛」并增大 $n$，观察虚线包络 $\sup f_n$ 是否可积；再将右侧 $p$ 拖过 $1.0$ 向下至 $0.5$，观察线段中点 $(\frac{1}{2},\frac{1}{2})$ 如何跌出单位球。"
       equations={[
         `$${seqData.formula},\\quad \\int f_n = ${fmt(seqData.integralFn, 3)},\\; \\int\\liminf f_n = 0\\;\\text{（${seqData.dominated ? 'DCT 成立' : 'Fatou 严格不等式'}）}$`,
         `$\\left\\|\\left(\\tfrac{1}{2},\\tfrac{1}{2}\\right)\\right\\|_{\\ell^{${isLinf ? '\\infty' : fmt(pExp, 1)}}} = ${fmt(ballData.midNorm, 3)} ${ballData.isConvex ? '\\le 1\\;\\text{（凸 · Banach 范数）}' : '> 1\\;\\text{（非凸 · 仅准范数）}'}$`,
@@ -407,7 +407,7 @@ function AnaCompactSpecLab({ onJumpToExam }: LabWidgetProps) {
     <LabShell
       labId="ana-compact-spec"
       title="紧自伴算子谱聚集、Fredholm 二择一与预解式范数"
-      subtitle="在复平面拖动探测点 $\\lambda$，观察紧算子特征值向聚点坍缩以及预解式范数 $\\|(T-\\lambda I)^{-1}\\|$ 的精确倒数发散"
+      subtitle="在复平面拖动探测点 $\lambda$，观察紧算子特征值向聚点坍缩以及预解式范数 $\|(T-\lambda I)^{-1}\|$ 的精确倒数发散"
       moduleTag="模块 2 · 泛函分析与谱理论"
       prediction={{
         question:
@@ -422,7 +422,7 @@ function AnaCompactSpecLab({ onJumpToExam }: LabWidgetProps) {
         explanation:
           '谱 $\\sigma(K)$ 必为闭集，故特征值极限点 $0 \\in \\sigma(K)$（无限维紧算子永不可逆）。对 $I+\\alpha K$，由 Fredholm 二择一，它失逆等价于 $-1/\\alpha$ 撞上 $K$ 的特征值 $1/k$，即 $\\alpha = -k$，其余 $\\alpha$（特别地 2024 P2 中正定情形 $\\alpha > 0$）全部有界可逆！',
       }}
-      experimentPrompt="先在「紧自伴对角」模式下将 $\\operatorname{Im}\\lambda$ 拖近 $0$ 并沿实轴扫过特征值 $1/k^s$，看右图预解式尖峰；再切到「Fredholm $I+\\alpha K$」并拖动 $\\alpha$ 穿过 $-1, -2$，观察特征值如何撞击原点 $0$ 引发共振失逆。"
+      experimentPrompt="先在「紧自伴对角」模式下将 $\operatorname{Im}\lambda$ 拖近 $0$ 并沿实轴扫过特征值 $1/k^s$，看右图预解式尖峰；再切到「Fredholm $I+\alpha K$」并拖动 $\alpha$ 穿过 $-1, -2$，观察特征值如何撞击原点 $0$ 引发共振失逆。"
       equations={[
         opMode === 'volterra'
           ? `$V f(x) = \\int_0^x f(t)\\,\\mathrm{d}t,\\quad \\sigma(V)=\\{0\\},\\; \\sigma_p(V)=\\emptyset$`
@@ -709,7 +709,7 @@ function AnaGibbsFejerLab({ onJumpToExam }: LabWidgetProps) {
     <LabShell
       labId="ana-gibbs-fejer"
       title="傅里叶级数 Gibbs 过冲与 Fejér 核 Cesàro 一致逼近"
-      subtitle="左侧实时对比 $S_N f = f * D_N$（蓝线）与 Cesàro 平均 $\\sigma_N f = f * F_N$（绿线），右侧展示两核的正负瓣结构差异"
+      subtitle="左侧实时对比 $S_N f = f * D_N$（蓝线）与 Cesàro 平均 $\sigma_N f = f * F_N$（绿线），右侧展示两核的正负瓣结构差异"
       moduleTag="模块 3 · 傅里叶分析与卷积逼近"
       prediction={{
         question:
@@ -724,7 +724,7 @@ function AnaGibbsFejerLab({ onJumpToExam }: LabWidgetProps) {
         explanation:
           'Gibbs 现象源于 Dirichlet 核 $D_N$ 的负旁瓣与 $\\|D_N\\|_{L^1}\\sim\\frac{4}{\\pi^2}\\ln N$ 发散，过冲极限为 $\\frac{1}{\\pi}\\int_0^\\pi\\frac{\\sin t}{t}\\,\\mathrm{d}t - \\frac{1}{2}\\approx 8.95\\%$（总跃度比例）；而 Fejér 核 $F_N\\ge 0$ 处处非负且积分恒为 $1$，因此 $\\sigma_N f$ 严守极大极小值界，彻底消除过冲！',
       }}
-      experimentPrompt="将 $N$ 从 $3$ 拖到 $45$ 并打开「放大跳点 $x=0$」，亲眼验证蓝线 $S_N f$ 过冲高度锁死在约 $8.95\\%$（总跃度），同时观察右图红虚线 $D_N$ 伸入负半轴而绿实线 $F_N$ 恒非负。"
+      experimentPrompt="将 $N$ 从 $3$ 拖到 $45$ 并打开「放大跳点 $x=0$」，亲眼验证蓝线 $S_N f$ 过冲高度锁死在约 $8.95\%$（总跃度），同时观察右图红虚线 $D_N$ 伸入负半轴而绿实线 $F_N$ 恒非负。"
       equations={[
         `$S_{${nOrder}} f(x) = (f * D_{${nOrder}})(x),\\quad \\max_{x>0} S_{${nOrder}} f = ${fmt(data.maxDir, 3)}\\;\\text{（总跃度过冲 } ${fmt(data.overshootPct, 2)}\\%\\text{，极限 } 8.95\\%\\text{）}$`,
         `$\\sigma_{${nOrder}} f(x) = (f * F_{${nOrder}})(x),\\quad \\max_{x>0} \\sigma_{${nOrder}} f = ${fmt(data.maxFej, 3)} \\le ${fmt(data.halfJump, 3)},\\quad \\|D_{${data.nKern}}\\|_{L^1} = ${fmt(data.lebesgueConst, 2)} > 1 = \\|F_{${data.nKern}}\\|_{L^1}$`,
@@ -801,8 +801,904 @@ function AnaGibbsFejerLab({ onJumpToExam }: LabWidgetProps) {
   );
 }
 
+// ============================================================================
+// LAB 1B: ana-hardy-sobolev — Hardy-Littlewood Maximal Function & Sobolev Critical p*
+// ============================================================================
+
+type MaximalKind = 'box' | 'double';
+
+function AnaHardySobolevLab({ onJumpToExam }: LabWidgetProps) {
+  const [shape, setShape] = useState<MaximalKind>('box');
+  const [halfW, setHalfW] = useState<number>(0.45);
+  const [lambdaVal, setLambdaVal] = useState<number>(0.24);
+  const [dimN, setDimN] = useState<number>(3);
+  const [sobP, setSobP] = useState<number>(1.8);
+
+  const effectiveP = Math.min(sobP, dimN - 0.25);
+  const pStar = (dimN * effectiveP) / (dimN - effectiveP);
+
+  // Left panel: x in [-4.5, 4.5], y in [0, 2.6]
+  const lx0 = 36;
+  const lx1 = 402;
+  const ly0 = 28;
+  const ly1 = 246;
+  const xLim = 4.5;
+  const yLim = 2.6;
+  const mX = (x: number) => lx0 + ((x + xLim) / (2 * xLim)) * (lx1 - lx0);
+  const mY = (y: number) => ly1 - (Math.min(y, yLim) / yLim) * (ly1 - ly0);
+
+  const hlData = useMemo(() => {
+    // Define disjoint intervals with uniform height whose total L^1 norm equals 1
+    const intervals: Array<{ l: number; r: number; h: number }> =
+      shape === 'box'
+        ? [{ l: -halfW, r: halfW, h: 1 / (2 * halfW) }]
+        : [
+            { l: -1.5 - halfW * 0.7, r: -1.5 + halfW * 0.7, h: 1 / (4 * halfW * 0.7) },
+            { l: 1.5 - halfW * 0.7, r: 1.5 + halfW * 0.7, h: 1 / (4 * halfW * 0.7) },
+          ];
+
+    const evalF = (x: number): number => {
+      for (const iv of intervals) {
+        if (x >= iv.l && x <= iv.r) return iv.h;
+      }
+      return 0;
+    };
+
+    const avgOn = (x: number, r: number): number => {
+      if (r <= 1e-9) return evalF(x);
+      let mass = 0;
+      const a = x - r;
+      const b = x + r;
+      for (const iv of intervals) {
+        const ov = Math.min(b, iv.r) - Math.max(a, iv.l);
+        if (ov > 0) mass += ov * iv.h;
+      }
+      return mass / (2 * r);
+    };
+
+    // Exact centered maximal function by checking r -> 0+ and all critical endpoint radii |x - endpoint|
+    const evalMf = (x: number): number => {
+      let best = 0;
+      // Inside open interval: r -> 0+ reaches h; at exact endpoint: r -> 0+ reaches h/2
+      for (const iv of intervals) {
+        if (x > iv.l + 1e-9 && x < iv.r - 1e-9) {
+          best = Math.max(best, iv.h);
+        } else if (Math.abs(x - iv.l) <= 1e-9 || Math.abs(x - iv.r) <= 1e-9) {
+          best = Math.max(best, iv.h * 0.5);
+        }
+      }
+      for (const iv of intervals) {
+        for (const ep of [iv.l, iv.r]) {
+          const r = Math.abs(x - ep);
+          if (r > 1e-7) {
+            best = Math.max(best, avgOn(x, r));
+          }
+        }
+      }
+      return best;
+    };
+
+    const N = 320;
+    const fPts: Array<[number, number]> = [];
+    const mfPts: Array<[number, number]> = [];
+    const superSpans: Array<[number, number]> = [];
+    let inSuper = false;
+    let spanStart = -xLim;
+
+    // Fine numerical integration of |{Mf > lambda}| on wider [-25, 25] to avoid truncation
+    const wideLim = 25;
+    const wideN = 2000;
+    let superMeasure = 0;
+    const wideDx = (2 * wideLim) / wideN;
+    for (let i = 0; i < wideN; i++) {
+      const xm = -wideLim + (i + 0.5) * wideDx;
+      if (evalMf(xm) > lambdaVal) superMeasure += wideDx;
+    }
+
+    for (let i = 0; i <= N; i++) {
+      const x = -xLim + (i / N) * (2 * xLim);
+      const fv = evalF(x);
+      const mfv = evalMf(x);
+      fPts.push([mX(x), mY(fv)]);
+      mfPts.push([mX(x), mY(mfv)]);
+      const above = mfv > lambdaVal;
+      if (above && !inSuper) {
+        inSuper = true;
+        spanStart = x;
+      } else if (!above && inSuper) {
+        inSuper = false;
+        superSpans.push([spanStart, x]);
+      }
+    }
+    if (inSuper) superSpans.push([spanStart, xLim]);
+
+    const fAreaPts: Array<[number, number]> = [[mX(-xLim), mY(0)], ...fPts, [mX(xLim), mY(0)]];
+    const weakBound = 1 / lambdaVal; // 1D centered optimal weak-(1,1) reference 1/lambda for ||f||_1 = 1
+    const hlBound = 2 / lambdaVal; // standard Vitali/1D bound 2||f||_1 / lambda
+
+    return {
+      fPath: pointsToPath(fPts),
+      fAreaPath: pointsToPath(fAreaPts) + ' Z',
+      mfPath: pointsToPath(mfPts),
+      superSpans,
+      superMeasure,
+      weakBound,
+      hlBound,
+    };
+  }, [shape, halfW, lambdaVal]);
+
+  // Right panel: Sobolev critical exponent curve p*(p) = np/(n-p) for p in [1, n)
+  const rx0 = 446;
+  const rx1 = 656;
+  const ry0 = 32;
+  const ry1 = 244;
+  const qMax = 12;
+  const sX = (p: number) => rx0 + ((p - 1) / (dimN - 0.85)) * (rx1 - rx0);
+  const sY = (q: number) => ry1 - (Math.min(q, qMax) / qMax) * (ry1 - ry0);
+
+  const sobData = useMemo(() => {
+    const curvePts: Array<[number, number]> = [];
+    const diagPts: Array<[number, number]> = [];
+    const pTop = (dimN * qMax) / (dimN + qMax);
+    const M = 100;
+    for (let i = 0; i <= M; i++) {
+      const p = 1 + (i / M) * (pTop - 1);
+      const q = (dimN * p) / (dimN - p);
+      curvePts.push([sX(p), sY(q)]);
+    }
+    diagPts.push([sX(1), sY(1)], [sX(dimN), sY(dimN)]);
+    return {
+      curvePath: pointsToPath(curvePts),
+      diagPath: pointsToPath(diagPts),
+      curPx: sX(effectiveP),
+      curPy: sY(Math.min(pStar, qMax)),
+      asymPx: sX(dimN),
+    };
+  }, [dimN, effectiveP, pStar]);
+
+  const handleReset = () => {
+    setShape('box');
+    setHalfW(0.45);
+    setLambdaVal(0.24);
+    setDimN(3);
+    setSobP(1.8);
+  };
+
+  const stateSummary = `测度 |{Mf > ${fmt(lambdaVal, 2)}}| = ${fmt(hlData.superMeasure, 2)} ≤ 2‖f‖₁/λ = ${fmt(hlData.hlBound, 2)} | 维数 n = ${dimN}，p = ${fmt(effectiveP, 2)} 对应 Sobolev 临界指数 p* = ${fmt(pStar, 2)}`;
+
+  return (
+    <LabShell
+      labId="ana-hardy-sobolev"
+      title="Hardy–Littlewood 极大函数 $Mf(x)$ 与 Sobolev 临界嵌入 $p^* = \frac{np}{n-p}$"
+      subtitle="左侧精确对比单位 $L^1$ 质量脉冲的极大函数长尾衰减与弱-$L^1$ 上水平集测度，右侧展示伸缩不变性如何把全空间嵌入指数锁死在 $q = p^*$"
+      moduleTag="模块 1 · 极大函数与 Sobolev 嵌入"
+      prediction={{
+        question:
+          '设 $f(x) = \\frac{1}{2a}\\mathbf{1}_{[-a,a]}(x)$ 满足 $\\|f\\|_{L^1(\\mathbb{R})} = 1$。关于其中心 Hardy–Littlewood 极大函数 $Mf(x)$ 在 $\\mathbb{R}$ 上的可积性，正确的是：',
+        options: [
+          '$Mf \\in L^1(\\mathbb{R})$，且 $\\|Mf\\|_{L^1} \\le 3\\|f\\|_{L^1}$',
+          '$Mf \\notin L^1(\\mathbb{R})$，因为 $|x|\\to\\infty$ 时 $Mf(x) = \\frac{1}{2(|x|+a)}$ 呈不可积长尾衰减，仅满足弱-$L^1$ 估计 $|\\{Mf > \\lambda\\}| \\le \\frac{C}{\\lambda}\\|f\\|_1$',
+          '$Mf$ 的支集与 $f$ 一样局限于 $[-a,a]$ 内部',
+          '当 $\\lambda \\to 0^+$ 时水平集测度 $|\\{Mf > \\lambda\\}|$ 保持有界',
+        ],
+        correctIndex: 1,
+        explanation:
+          '只要 $f \\in L^1(\\mathbb{R})$ 非零，任意远处点 $x$ 取半径 $r \\approx |x|$ 的区间即可覆盖 $f$ 的主要质量，导致 $Mf(x) \\gtrsim |x|^{-1}$ 在无穷远处不可积。因此极大算子在 $p=1$ 仅具弱 $(1,1)$ 有界性，对 $p>1$ 经 Marcinkiewicz 插值才具有强 $(p,p)$ 有界性。',
+      }}
+      experimentPrompt="在左侧将阈值 $\lambda$ 向下拖近 $0.10$，观察横轴上的绿条上水平集 $\{Mf > \lambda\}$ 如何按 $1/\lambda$ 线性扩张；再在右侧切换空间维数 $n$ 并把 $p$ 推近临界维数 $n$，观察 $p^*$ 如何沿铅直渐近线发散至无穷。"
+      equations={[
+        `$\\|f\\|_{L^1} = 1,\\quad |\\{x\\in\\mathbb{R} : Mf(x) > ${fmt(lambdaVal, 2)}\\}| = ${fmt(hlData.superMeasure, 3)} \\le \\frac{2\\|f\\|_1}{\\lambda} = ${fmt(hlData.hlBound, 3)}$`,
+        `$\\frac{\\|u_\\tau\\|_{L^q}}{\\|\\nabla u_\\tau\\|_{L^p}} = \\tau^{\\frac{n}{p}-1-\\frac{n}{q}}\\frac{\\|u\\|_{L^q}}{\\|\\nabla u\\|_{L^p}} \\implies q = p^* = \\frac{${dimN}\\cdot ${fmt(effectiveP, 2)}}{${dimN} - ${fmt(effectiveP, 2)}} = ${fmt(pStar, 2)}$`,
+      ]}
+      stateSummary={stateSummary}
+      examProblemId="ana-phd-ch1"
+      examLinkLabel="直达几何不等式精讲"
+      onJumpToExam={onJumpToExam}
+      onReset={handleReset}
+      controls={
+        <>
+          <div className="btn-group" role="group" aria-label="脉冲形态">
+            <button
+              type="button"
+              className={shape === 'box' ? 'btn btn--primary btn--xs' : 'btn btn--secondary btn--xs'}
+              onClick={() => setShape('box')}
+            >
+              单峰脉冲
+            </button>
+            <button
+              type="button"
+              className={shape === 'double' ? 'btn btn--primary btn--xs' : 'btn btn--secondary btn--xs'}
+              onClick={() => setShape('double')}
+            >
+              双峰脉冲
+            </button>
+          </div>
+          <label className="lab-slider">
+            <div className="lab-slider__top">
+              <span>脉冲半宽 a</span>
+              <span className="lab-slider__val">{fmt(halfW, 2)}</span>
+            </div>
+            <input type="range" min={0.22} max={1.15} step={0.03} value={halfW} onChange={(e) => setHalfW(Number(e.target.value))} />
+          </label>
+          <label className="lab-slider">
+            <div className="lab-slider__top">
+              <span>水平阈值 λ</span>
+              <span className="lab-slider__val">{fmt(lambdaVal, 2)}</span>
+            </div>
+            <input type="range" min={0.08} max={1.15} step={0.02} value={lambdaVal} onChange={(e) => setLambdaVal(Number(e.target.value))} />
+          </label>
+          <label className="lab-slider">
+            <div className="lab-slider__top">
+              <span>维数 n</span>
+              <span className="lab-slider__val">{dimN}</span>
+            </div>
+            <input type="range" min={2} max={5} step={1} value={dimN} onChange={(e) => setDimN(Number(e.target.value))} />
+          </label>
+          <label className="lab-slider">
+            <div className="lab-slider__top">
+              <span>指数 p</span>
+              <span className="lab-slider__val">{fmt(effectiveP, 2)}</span>
+            </div>
+            <input
+              type="range"
+              min={1.05}
+              max={dimN - 0.25}
+              step={0.05}
+              value={effectiveP}
+              onChange={(e) => setSobP(Number(e.target.value))}
+            />
+          </label>
+        </>
+      }
+    >
+      <svg viewBox="0 0 680 284" width="100%" role="img" aria-label="Hardy-Littlewood 极大函数与 Sobolev 临界指数图">
+        <rect x="0" y="0" width="680" height="284" fill={PALETTE.bg} />
+        {/* Left panel */}
+        <rect x="10" y="10" width="398" height="264" fill={PALETTE.panel} stroke={PALETTE.border} strokeWidth="1" />
+        <text x="20" y="25" fontSize="11" fontWeight="700" fill={PALETTE.ink}>
+          左：脉冲 f(x) 蓝 vs. 极大函数 Mf(x) 红 与弱-L¹ 水平集 绿
+        </text>
+        <line x1={lx0} y1={ly1} x2={lx1} y2={ly1} stroke={PALETTE.ink} strokeWidth="1.2" />
+        <line x1={mX(0)} y1={ly0} x2={mX(0)} y2={ly1} stroke={PALETTE.grid} strokeWidth="1" />
+        {/* Superlevel set spans along x-axis */}
+        {hlData.superSpans.map(([s0, s1], idx) => (
+          <rect
+            key={idx}
+            x={mX(s0)}
+            y={ly1 - 5}
+            width={Math.max(mX(s1) - mX(s0), 1)}
+            height="5"
+            fill={PALETTE.green}
+            opacity="0.85"
+          />
+        ))}
+        {/* Threshold line y = lambda */}
+        <line x1={lx0} y1={mY(lambdaVal)} x2={lx1} y2={mY(lambdaVal)} stroke={PALETTE.green} strokeWidth="1.3" strokeDasharray="4 3" />
+        <text x={lx1 - 4} y={mY(lambdaVal) - 4} textAnchor="end" fontSize="9.5" fontFamily={MONO_FONT} fill={PALETTE.green}>
+          λ = {fmt(lambdaVal, 2)}
+        </text>
+        {/* f(x) area & curve */}
+        <path d={hlData.fAreaPath} fill="rgba(38,92,143,0.16)" stroke="none" />
+        <path d={hlData.fPath} fill="none" stroke={PALETTE.blue} strokeWidth="1.8" />
+        {/* Mf(x) curve */}
+        <path d={hlData.mfPath} fill="none" stroke={PALETTE.red} strokeWidth="2.2" />
+        <text x="20" y="264" fontSize="10" fontFamily={MONO_FONT} fill={PALETTE.red}>
+          Mf(x) ~ 1/(2|x|) 长尾 | |&#123;Mf&gt;λ&#125;|={fmt(hlData.superMeasure, 2)} ≤ {fmt(hlData.hlBound, 2)}
+        </text>
+
+        {/* Right panel: Sobolev scaling */}
+        <rect x="418" y="10" width="252" height="264" fill={PALETTE.panel} stroke={PALETTE.border} strokeWidth="1" />
+        <text x="428" y="25" fontSize="11" fontWeight="700" fill={PALETTE.ink}>
+          右：Sobolev 临界线 q = p*(p) = np/(n−p)
+        </text>
+        <line x1={rx0} y1={ry1} x2={rx1} y2={ry1} stroke={PALETTE.ink} strokeWidth="1.2" />
+        <line x1={rx0} y1={ry0} x2={rx0} y2={ry1} stroke={PALETTE.ink} strokeWidth="1.2" />
+        {/* Vertical asymptote p = n */}
+        <line x1={sobData.asymPx} y1={ry0} x2={sobData.asymPx} y2={ry1} stroke={PALETTE.red} strokeWidth="1.3" strokeDasharray="4 3" />
+        <text x={sobData.asymPx - 4} y={ry0 + 11} textAnchor="end" fontSize="9.5" fontFamily={MONO_FONT} fill={PALETTE.red}>
+          p = n = {dimN}
+        </text>
+        {/* q = p diagonal */}
+        <path d={sobData.diagPath} fill="none" stroke={PALETTE.muted} strokeWidth="1.2" strokeDasharray="3 3" />
+        {/* Critical curve p*(p) */}
+        <path d={sobData.curvePath} fill="none" stroke={PALETTE.blue} strokeWidth="2.3" />
+        {/* Current operating point */}
+        <line x1={sobData.curPx} y1={ry1} x2={sobData.curPx} y2={sobData.curPy} stroke={PALETTE.amber} strokeWidth="1.2" strokeDasharray="3 2" />
+        <line x1={rx0} y1={sobData.curPy} x2={sobData.curPx} y2={sobData.curPy} stroke={PALETTE.amber} strokeWidth="1.2" strokeDasharray="3 2" />
+        <circle cx={sobData.curPx} cy={sobData.curPy} r="4.8" fill={PALETTE.red} />
+        <text x={rx0 + 6} y={ry0 + 26} fontSize="9.5" fontFamily={MONO_FONT} fill={PALETTE.muted}>
+          q &gt; p*: 缩尺 τ→∞ 爆破
+        </text>
+        <text x={rx0 + 6} y={ry1 - 12} fontSize="9.5" fontFamily={MONO_FONT} fill={PALETTE.muted}>
+          q &lt; p*: 扩尺 τ→0 爆破
+        </text>
+        <text x="428" y="264" fontSize="10" fontFamily={MONO_FONT} fill={PALETTE.blue}>
+          p={fmt(effectiveP, 2)} 对应 p*={fmt(pStar, 2)} 唯一不变
+        </text>
+      </svg>
+    </LabShell>
+  );
+}
+
+// ============================================================================
+// LAB 2B: ana-hahn-banach-weak — Weak vs Norm Convergence & Hahn-Banach Separation
+// ============================================================================
+
+type WeakMode = 'osc' | 'sep';
+
+function AnaHahnBanachWeakLab({ onJumpToExam }: LabWidgetProps) {
+  const [mode, setMode] = useState<WeakMode>('osc');
+  const [freqN, setFreqN] = useState<number>(6);
+  const [cutB, setCutB] = useState<number>(2.0);
+  const [sepDist, setSepDist] = useState<number>(1.45);
+  const [sepAngle, setSepAngle] = useState<number>(0.55);
+
+  const oscData = useMemo(() => {
+    const lx0 = 34;
+    const lx1 = 386;
+    const ly0 = 30;
+    const ly1 = 244;
+    const mX = (x: number) => lx0 + (x / Math.PI) * (lx1 - lx0);
+    const mY = (y: number) => ly1 - ((y + 1.15) / 2.3) * (ly1 - ly0);
+
+    const N = 260;
+    const normFactor = Math.sqrt(2 / Math.PI);
+    const uPts: Array<[number, number]> = [];
+    for (let i = 0; i <= N; i++) {
+      const x = (i / N) * Math.PI;
+      uPts.push([mX(x), mY(normFactor * Math.sin(freqN * x))]);
+    }
+
+    // Dual pairing <1_{[0,b]}, u_n> = sqrt(2/pi) * (1 - cos(nb)) / n
+    const pairings: Array<{ k: number; val: number }> = [];
+    for (let k = 1; k <= 18; k++) {
+      const val = (normFactor * (1 - Math.cos(k * cutB))) / k;
+      pairings.push({ k, val });
+    }
+    const curPairing = (normFactor * (1 - Math.cos(freqN * cutB))) / freqN;
+
+    // Right chart mapping: k in [1, 18], y in [0, 1.25]
+    const rx0 = 428;
+    const rx1 = 656;
+    const ry0 = 34;
+    const ry1 = 242;
+    const rX = (k: number) => rx0 + ((k - 1) / 17) * (rx1 - rx0);
+    const rY = (v: number) => ry1 - (Math.min(Math.max(v, 0), 1.25) / 1.25) * (ry1 - ry0);
+
+    return {
+      uPath: pointsToPath(uPts),
+      zeroY: mY(0),
+      cutX: mX(cutB),
+      lx0,
+      lx1,
+      mY,
+      pairings,
+      curPairing,
+      rx0,
+      rx1,
+      ry0,
+      ry1,
+      rX,
+      rY,
+      pairPath: pointsToPath(pairings.map((p) => [rX(p.k), rY(Math.abs(p.val))] as const)),
+    };
+  }, [freqN, cutB]);
+
+  const sepData = useMemo(() => {
+    // Left panel: ell^2 unit basis vector e_n and dual functional phi_k = k^(-1.2)
+    const lx0 = 34;
+    const lx1 = 382;
+    const ly0 = 34;
+    const ly1 = 244;
+    const barW = (lx1 - lx0) / 16;
+    const phiVal = Math.pow(freqN, -1.2);
+
+    // Right panel: Hahn-Banach strict separation of closed convex unit disk C and x0
+    const cx = 536;
+    const cy = 144;
+    const rad = 58;
+    const ux = Math.cos(sepAngle);
+    const uy = Math.sin(sepAngle);
+    const x0x = sepDist * ux;
+    const x0y = sepDist * uy;
+    // Separating hyperplane f(x) = u . x = c with c = (1 + sepDist) / 2
+    const cMid = (1 + sepDist) / 2;
+    // Line points perpendicular to u at distance cMid from origin
+    const tx = -uy;
+    const ty = ux;
+    const lineLen = 1.95;
+    const hp1: [number, number] = [cx + (cMid * ux - lineLen * tx) * rad, cy - (cMid * uy - lineLen * ty) * rad];
+    const hp2: [number, number] = [cx + (cMid * ux + lineLen * tx) * rad, cy - (cMid * uy + lineLen * ty) * rad];
+
+    return {
+      lx0,
+      lx1,
+      ly0,
+      ly1,
+      barW,
+      phiVal,
+      cx,
+      cy,
+      rad,
+      x0Px: cx + x0x * rad,
+      x0Py: cy - x0y * rad,
+      hp1,
+      hp2,
+      cMid,
+      margin: sepDist - 1,
+    };
+  }, [freqN, sepDist, sepAngle]);
+
+  const handleReset = () => {
+    setMode('osc');
+    setFreqN(6);
+    setCutB(2.0);
+    setSepDist(1.45);
+    setSepAngle(0.55);
+  };
+
+  const stateSummary =
+    mode === 'osc'
+      ? `振荡单位球面列 u_${freqN}：‖u_${freqN}‖₂ = 1 保持不变，对偶配对 |⟨φ, u_${freqN}⟩| = ${fmt(Math.abs(oscData.curPairing), 4)} 趋于 0`
+      : `基向量 e_${freqN} 满足 ‖e_${freqN}‖ = 1 与 ⟨φ, e_${freqN}⟩ = ${fmt(sepData.phiVal, 4)} | 分离超平面严格隔开闭凸球与外部点，间距 ${fmt(sepData.margin, 2)}`;
+
+  return (
+    <LabShell
+      labId="ana-hahn-banach-weak"
+      title="弱收敛与强收敛的分离、Hahn–Banach 分离超平面与弱星紧性"
+      subtitle="模式 A 对比 $L^2[0,\pi]$ 中振荡单位列 $u_n(x)=\sqrt{2/\pi}\sin(nx)$ 的常范数与对偶配对消逝，模式 B 演示 $\ell^p$ 单位基列与 Hahn–Banach 严格分离超平面"
+      moduleTag="模块 2 · 弱拓扑与 Hahn–Banach 定理"
+      prediction={{
+        question:
+          '设 $H = L^2(0,\\pi)$，$u_n(x) = \\sqrt{\\frac{2}{\\pi}}\\sin(nx)$ 全部落在单位球面 $S = \\{u\\in H : \\|u\\|=1\\}$ 上。关于 $u_n$ 的弱极限与单位球面 $S$ 的弱闭性，正确的是：',
+        options: [
+          '因 $\\|u_n\\|=1$ 恒成立，故 $u_n$ 的任何弱极限必满足 $\\|u\\|=1$，单位球面 $S$ 弱闭',
+          '$u_n \\rightharpoonup 0$ 弱收敛于零元，而 $0 \\notin S$；因此无穷维空间的单位球面 $S$ 并非弱闭集，其弱闭包为整个闭单位球 $B$',
+          '$u_n$ 在 $L^2$ 范数下强收敛于 $0$',
+          '由 Banach–Alaoglu 定理，$u_n$ 必存在强收敛子列',
+        ],
+        correctIndex: 1,
+        explanation:
+          '由 Riemann–Lebesgue 引理或正交基 Bessel 不等式，对任意 $\\varphi \\in L^2$ 均有 $\\langle \\varphi, u_n \\rangle \\to 0$，即 $u_n \\rightharpoonup 0$。这同时表明范数仅满足弱下半连续性 $\\|0\\| = 0 < 1 = \\liminf \\|u_n\\|$，且由 Hahn–Banach 分离推出的 Mazur 定理仅保证闭凸集弱闭，非凸球面 $S$ 的弱闭包扩充为整个闭球 $B$。',
+      }}
+      experimentPrompt="在「振荡弱收敛」模式下将频率 $n$ 从 $1$ 增大至 $16$，观察左图波形剧烈振荡抵消、右图绿线 $|\langle\varphi,u_n\rangle|$ 坠向零轴而红线 $\|u_n\|_2$ 始终锁在 $1$；再切到「基列与分离超平面」拖动距离 $d$ 逼近 $1$，观察严格分离超平面如何贴近闭凸球。"
+      equations={
+        mode === 'osc'
+          ? [
+              `$u_n(x) = \\sqrt{\\frac{2}{\\pi}}\\sin(${freqN}x),\\quad \\|u_${freqN}\\|_{L^2} = 1,\\quad \\langle \\mathbf{1}_{[0,${fmt(cutB, 2)}]}, u_${freqN} \\rangle = ${fmt(oscData.curPairing, 4)}$`,
+              `$u_n \\rightharpoonup 0\\;\\text{但}\\; \\|u_n - 0\\|_{L^2} = 1,\\quad \\|0\\| < \\liminf_{n\\to\\infty}\\|u_n\\| = 1$`,
+            ]
+          : [
+              `$\\|e_${freqN}\\|_{\\ell^p} = 1,\\quad \\langle \\varphi, e_${freqN} \\rangle = ${freqN}^{-1.2} = ${fmt(sepData.phiVal, 4)} \\to 0,\\quad B_{X^*}\\text{ 为 }w^*\\text{-紧集}$`,
+              `$\\sup_{x\\in B} f(x) = 1 < c = ${fmt(sepData.cMid, 2)} < f(x_0) = ${fmt(sepDist, 2)}\\;\\text{，严格分离闭凸球与 }x_0$`,
+            ]
+      }
+      stateSummary={stateSummary}
+      examProblemId="ana-p-3"
+      examLinkLabel="直达 2026/2022 P4 泛函精讲"
+      onJumpToExam={onJumpToExam}
+      onReset={handleReset}
+      controls={
+        <>
+          <div className="btn-group" role="group" aria-label="弱拓扑实验模式">
+            <button
+              type="button"
+              className={mode === 'osc' ? 'btn btn--primary btn--xs' : 'btn btn--secondary btn--xs'}
+              onClick={() => setMode('osc')}
+            >
+              L² 振荡弱收敛
+            </button>
+            <button
+              type="button"
+              className={mode === 'sep' ? 'btn btn--primary btn--xs' : 'btn btn--secondary btn--xs'}
+              onClick={() => setMode('sep')}
+            >
+              基列与 Hahn–Banach 分离
+            </button>
+          </div>
+          <label className="lab-slider">
+            <div className="lab-slider__top">
+              <span>序列序号 n</span>
+              <span className="lab-slider__val">{freqN}</span>
+            </div>
+            <input type="range" min={1} max={16} step={1} value={freqN} onChange={(e) => setFreqN(Number(e.target.value))} />
+          </label>
+          {mode === 'osc' ? (
+            <label className="lab-slider">
+              <div className="lab-slider__top">
+                <span>测试区间端点 b</span>
+                <span className="lab-slider__val">{fmt(cutB, 2)}</span>
+              </div>
+              <input type="range" min={0.4} max={3.14} step={0.06} value={cutB} onChange={(e) => setCutB(Number(e.target.value))} />
+            </label>
+          ) : (
+            <>
+              <label className="lab-slider">
+                <div className="lab-slider__top">
+                  <span>外部点距离 ‖x₀‖</span>
+                  <span className="lab-slider__val">{fmt(sepDist, 2)}</span>
+                </div>
+                <input type="range" min={1.08} max={1.85} step={0.03} value={sepDist} onChange={(e) => setSepDist(Number(e.target.value))} />
+              </label>
+              <label className="lab-slider">
+                <div className="lab-slider__top">
+                  <span>法向角 θ</span>
+                  <span className="lab-slider__val">{fmt(sepAngle, 2)}</span>
+                </div>
+                <input type="range" min={-3.1} max={3.1} step={0.1} value={sepAngle} onChange={(e) => setSepAngle(Number(e.target.value))} />
+              </label>
+            </>
+          )}
+        </>
+      }
+    >
+      <svg viewBox="0 0 680 284" width="100%" role="img" aria-label="弱收敛与 Hahn-Banach 分离超平面图">
+        <rect x="0" y="0" width="680" height="284" fill={PALETTE.bg} />
+        {mode === 'osc' ? (
+          <>
+            <rect x="10" y="10" width="388" height="264" fill={PALETTE.panel} stroke={PALETTE.border} strokeWidth="1" />
+            <text x="20" y="25" fontSize="11" fontWeight="700" fill={PALETTE.ink}>
+              左：振荡列 u_n 蓝 与测试函数 φ = 1_[0,b] 琥珀底色
+            </text>
+            <rect
+              x={oscData.lx0}
+              y={oscData.mY(1)}
+              width={oscData.cutX - oscData.lx0}
+              height={oscData.zeroY - oscData.mY(1)}
+              fill="rgba(154,107,22,0.16)"
+              stroke={PALETTE.amber}
+              strokeWidth="1"
+              strokeDasharray="3 2"
+            />
+            <line x1={oscData.lx0} y1={oscData.zeroY} x2={oscData.lx1} y2={oscData.zeroY} stroke={PALETTE.ink} strokeWidth="1.2" />
+            <path d={oscData.uPath} fill="none" stroke={PALETTE.blue} strokeWidth="2.1" />
+            <text x="20" y="264" fontSize="10" fontFamily={MONO_FONT} fill={PALETTE.blue}>
+              正负半波在 [0, {fmt(cutB, 2)}] 相互抵消，积分趋于 0
+            </text>
+
+            <rect x="408" y="10" width="262" height="264" fill={PALETTE.panel} stroke={PALETTE.border} strokeWidth="1" />
+            <text x="418" y="25" fontSize="11" fontWeight="700" fill={PALETTE.ink}>
+              右：常范数 ‖u_k‖₂=1 红 vs. |⟨φ,u_k⟩| 绿
+            </text>
+            <line x1={oscData.rx0} y1={oscData.ry1} x2={oscData.rx1} y2={oscData.ry1} stroke={PALETTE.ink} strokeWidth="1.2" />
+            <line x1={oscData.rx0} y1={oscData.ry0} x2={oscData.rx0} y2={oscData.ry1} stroke={PALETTE.ink} strokeWidth="1.2" />
+            {/* Constant norm = 1 line */}
+            <line x1={oscData.rx0} y1={oscData.rY(1)} x2={oscData.rx1} y2={oscData.rY(1)} stroke={PALETTE.red} strokeWidth="2.0" strokeDasharray="5 3" />
+            <text x={oscData.rx1 - 4} y={oscData.rY(1) - 5} textAnchor="end" fontSize="9.5" fontFamily={MONO_FONT} fill={PALETTE.red}>
+              ‖u_k‖₂ = 1
+            </text>
+            {/* Dual pairing decay */}
+            <path d={oscData.pairPath} fill="none" stroke={PALETTE.green} strokeWidth="2.0" />
+            {oscData.pairings.map((pt) => (
+              <circle
+                key={pt.k}
+                cx={oscData.rX(pt.k)}
+                cy={oscData.rY(Math.abs(pt.val))}
+                r={pt.k === freqN ? 4.8 : 2.6}
+                fill={pt.k === freqN ? PALETTE.amber : PALETTE.green}
+              />
+            ))}
+            <text x="418" y="264" fontSize="10" fontFamily={MONO_FONT} fill={PALETTE.green}>
+              k={freqN}: |⟨φ,u_k⟩|={fmt(Math.abs(oscData.curPairing), 3)} | 球面非弱闭
+            </text>
+          </>
+        ) : (
+          <>
+            <rect x="10" y="10" width="386" height="264" fill={PALETTE.panel} stroke={PALETTE.border} strokeWidth="1" />
+            <text x="20" y="25" fontSize="11" fontWeight="700" fill={PALETTE.ink}>
+              左：ℓ^p 基列 e_n 蓝柱 与对偶泛函 φ_k = k⁻¹·² 绿线
+            </text>
+            <line x1={sepData.lx0} y1={sepData.ly1} x2={sepData.lx1} y2={sepData.ly1} stroke={PALETTE.ink} strokeWidth="1.2" />
+            {Array.from({ length: 16 }, (_, idx) => {
+              const k = idx + 1;
+              const bx = sepData.lx0 + idx * sepData.barW + 4;
+              const phiH = Math.pow(k, -1.2) * 165;
+              const isCur = k === freqN;
+              return (
+                <g key={k}>
+                  <rect
+                    x={bx}
+                    y={sepData.ly1 - phiH}
+                    width={sepData.barW - 8}
+                    height={phiH}
+                    fill="rgba(46,111,64,0.22)"
+                    stroke={PALETTE.green}
+                    strokeWidth="1"
+                  />
+                  {isCur && (
+                    <rect
+                      x={bx + 2}
+                      y={sepData.ly1 - 180}
+                      width={sepData.barW - 12}
+                      height={180}
+                      fill="rgba(38,92,143,0.75)"
+                    />
+                  )}
+                </g>
+              );
+            })}
+            <text x="20" y="264" fontSize="10" fontFamily={MONO_FONT} fill={PALETTE.blue}>
+              e_{freqN} ‖e_n‖=1 右移逃逸 | ⟨φ,e_n⟩={fmt(sepData.phiVal, 4)}
+            </text>
+
+            <rect x="406" y="10" width="264" height="264" fill={PALETTE.panel} stroke={PALETTE.border} strokeWidth="1" />
+            <text x="416" y="25" fontSize="11" fontWeight="700" fill={PALETTE.ink}>
+              右：Hahn–Banach 严格分离超平面
+            </text>
+            {/* Closed convex unit ball B */}
+            <circle cx={sepData.cx} cy={sepData.cy} r={sepData.rad} fill="rgba(38,92,143,0.14)" stroke={PALETTE.blue} strokeWidth="2.0" />
+            <circle cx={sepData.cx} cy={sepData.cy} r="3" fill={PALETTE.muted} />
+            <text x={sepData.cx - 10} y={sepData.cy + 14} fontSize="10" fontFamily={MONO_FONT} fill={PALETTE.blue}>
+              B
+            </text>
+            {/* Separating hyperplane */}
+            <line
+              x1={sepData.hp1[0]}
+              y1={sepData.hp1[1]}
+              x2={sepData.hp2[0]}
+              y2={sepData.hp2[1]}
+              stroke={PALETTE.green}
+              strokeWidth="2.2"
+              strokeDasharray="5 3"
+            />
+            {/* Exterior point x0 */}
+            <circle cx={sepData.x0Px} cy={sepData.x0Py} r="5.2" fill={PALETTE.red} />
+            <text x={sepData.x0Px + 8} y={sepData.x0Py - 5} fontSize="10.5" fontFamily={MONO_FONT} fill={PALETTE.red}>
+              x₀
+            </text>
+            <text x="416" y="264" fontSize="10" fontFamily={MONO_FONT} fill={PALETTE.green}>
+              闭凸集可被弱闭半空间交刻画 · Mazur 定理
+            </text>
+          </>
+        )}
+      </svg>
+    </LabShell>
+  );
+}
+
+// ============================================================================
+// LAB 3B: ana-plancherel-uncertainty — Fourier Transform, Plancherel & Heisenberg
+// ============================================================================
+
+type PacketKind = 'gaussian' | 'hermite1' | 'laplace';
+
+function AnaPlancherelUncertaintyLab({ onJumpToExam }: LabWidgetProps) {
+  const [packet, setPacket] = useState<PacketKind>('gaussian');
+  const [sigma, setSigma] = useState<number>(1.0);
+  const [k0, setK0] = useState<number>(1.2);
+
+  const data = useMemo(() => {
+    const xLim = 4.6;
+    const xiLim = 5.4;
+    const lx0 = 26;
+    const lx1 = 328;
+    const ly0 = 32;
+    const ly1 = 236;
+
+    const rx0 = 354;
+    const rx1 = 658;
+    const ry0 = 32;
+    const ry1 = 236;
+
+    const mX = (x: number) => lx0 + ((x + xLim) / (2 * xLim)) * (lx1 - lx0);
+    const mXi = (xi: number) => rx0 + ((xi + xiLim) / (2 * xiLim)) * (rx1 - rx0);
+
+    const N = 220;
+    const fSqVals: number[] = [];
+    const fReVals: number[] = [];
+    const hatSqVals: number[] = [];
+
+    const invPiQuarter = Math.pow(Math.PI, -0.25);
+
+    for (let i = 0; i <= N; i++) {
+      const x = -xLim + (i / N) * (2 * xLim);
+      let amp = 0;
+      if (packet === 'gaussian') {
+        amp = (invPiQuarter / Math.sqrt(sigma)) * Math.exp(-(x * x) / (2 * sigma * sigma));
+      } else if (packet === 'hermite1') {
+        amp = ((Math.SQRT2 * invPiQuarter * x) / Math.pow(sigma, 1.5)) * Math.exp(-(x * x) / (2 * sigma * sigma));
+      } else {
+        amp = (1 / Math.sqrt(sigma)) * Math.exp(-Math.abs(x) / sigma);
+      }
+      fSqVals.push(amp * amp);
+      fReVals.push(amp * Math.cos(k0 * x));
+
+      const xi = -xiLim + (i / N) * (2 * xiLim);
+      const d = xi - k0;
+      let hatSq = 0;
+      if (packet === 'gaussian') {
+        hatSq = (sigma / Math.sqrt(Math.PI)) * Math.exp(-sigma * sigma * d * d);
+      } else if (packet === 'hermite1') {
+        hatSq = ((2 * Math.pow(sigma, 3) * d * d) / Math.sqrt(Math.PI)) * Math.exp(-sigma * sigma * d * d);
+      } else {
+        const invS2 = 1 / (sigma * sigma);
+        const den = invS2 + d * d;
+        hatSq = 2 / (Math.PI * Math.pow(sigma, 3) * den * den);
+      }
+      hatSqVals.push(hatSq);
+    }
+
+    const maxFSq = Math.max(0.4, ...fSqVals) * 1.12;
+    const maxHatSq = Math.max(0.4, ...hatSqVals) * 1.12;
+    const maxAmp = Math.sqrt(maxFSq);
+
+    const mapFY = (v: number) => ly1 - (v / maxFSq) * (ly1 - ly0);
+    const mapReY = (v: number) => ly1 - ((v / maxAmp + 1) * 0.44) * (ly1 - ly0);
+    const mapHatY = (v: number) => ry1 - (v / maxHatSq) * (ry1 - ry0);
+
+    const fSqPts: Array<[number, number]> = [];
+    const fRePts: Array<[number, number]> = [];
+    const hatSqPts: Array<[number, number]> = [];
+    for (let i = 0; i <= N; i++) {
+      const x = -xLim + (i / N) * (2 * xLim);
+      const xi = -xiLim + (i / N) * (2 * xiLim);
+      fSqPts.push([mX(x), mapFY(fSqVals[i])]);
+      fRePts.push([mX(x), mapReY(fReVals[i])]);
+      hatSqPts.push([mXi(xi), mapHatY(hatSqVals[i])]);
+    }
+
+    const fAreaPath = pointsToPath([[mX(-xLim), ly1], ...fSqPts, [mX(xLim), ly1]]) + ' Z';
+    const hatAreaPath = pointsToPath([[mXi(-xiLim), ry1], ...hatSqPts, [mXi(xiLim), ry1]]) + ' Z';
+
+    const dx = packet === 'hermite1' ? Math.sqrt(1.5) * sigma : sigma / Math.SQRT2;
+    const dxi =
+      packet === 'gaussian'
+        ? 1 / (Math.SQRT2 * sigma)
+        : packet === 'hermite1'
+          ? Math.sqrt(1.5) / sigma
+          : 1 / sigma;
+    const prod = dx * dxi;
+
+    return {
+      fSqPath: pointsToPath(fSqPts),
+      fRePath: pointsToPath(fRePts),
+      fAreaPath,
+      hatSqPath: pointsToPath(hatSqPts),
+      hatAreaPath,
+      dx,
+      dxi,
+      prod,
+      mX,
+      mXi,
+      ly0,
+      ly1,
+      ry0,
+      ry1,
+      isMin: packet === 'gaussian',
+    };
+  }, [packet, sigma, k0]);
+
+  const handleReset = () => {
+    setPacket('gaussian');
+    setSigma(1.0);
+    setK0(1.2);
+  };
+
+  const stateSummary = `Plancherel 能量 ‖f‖₂² = ‖f̂‖₂² = 1.000 | Δx = ${fmt(data.dx, 3)}，Δξ = ${fmt(data.dxi, 3)} | 乘积 Δx·Δξ = ${fmt(data.prod, 3)} ${data.isMin ? '达到下界 0.500 高斯极值' : '严格大于下界 0.500'}`;
+
+  return (
+    <LabShell
+      labId="ana-plancherel-uncertainty"
+      title="Fourier 变换、Plancherel 能量守恒与 Heisenberg 不确定性原理"
+      subtitle="调节空间展宽 $\sigma$ 与相位调制频率 $k_0$，并排观测时域能量密度 $|f(x)|^2$ 与频域能量密度 $|\hat{f}(\xi)|^2$ 的同步缩放和平移"
+      moduleTag="模块 3 · Fourier 变换与不确定性原理"
+      prediction={{
+        question:
+          '将单位 $L^2$ 范数高斯波包 $f(x) = (\\pi\\sigma^2)^{-1/4} e^{-x^2/(2\\sigma^2)+ik_0 x}$ 的空间展宽 $\\sigma$ 缩小为原来的一半并增大调制频率 $k_0$，频域密度 $|\\hat{f}(\\xi)|^2$ 与乘积 $\\Delta x \\cdot \\Delta \\xi$ 如何变化？',
+        options: [
+          '频域密度同步变窄一半，乘积 $\\Delta x \\cdot \\Delta \\xi$ 缩小至 $1/4$',
+          '频域密度展宽为原来的两倍、中心平移到 $\\xi = k_0$，总能量 $\\|\\hat{f}\\|_2^2$ 恒等于 $1$，且乘积 $\\Delta x \\cdot \\Delta \\xi$ 严格保持下界 $1/2$',
+          '调制项 $e^{ik_0 x}$ 会改变 $\\Delta\\xi$ 的宽度',
+          '总能量 $\\|\\hat{f}\\|_2^2$ 随 $\\sigma$ 缩小而翻倍',
+        ],
+        correctIndex: 1,
+        explanation:
+          '酉归一化 Fourier 变换满足 Plancherel 恒等式 $\\|\\hat{f}\\|_2 = \\|f\\|_2 = 1$；相位调制 $e^{ik_0 x}$ 把频谱整体平移至中心 $k_0$ 而不改方差；空间压缩因子 $\\sigma$ 使频域展宽 $1/\\sigma$，两者乘积对所有高斯波包恒取 Cauchy–Schwarz 等号 $1/2$，对其他非高斯函数则严格大于 $1/2$。',
+      }}
+      experimentPrompt="拖动宽度 $\sigma$ 观察左右两幅密度曲线的此消彼长，拖动调制频率 $k_0$ 观察左图虚线振荡加密且右图频谱平移；随后切换「一阶 Hermite」与「双边指数」，核对乘积 $\Delta x \cdot \Delta \xi$ 如何跳升至 $1.500$ 与 $0.707$。"
+      equations={[
+        `$\\|f\\|_{L^2}^2 = \\|\\hat{f}\\|_{L^2}^2 = 1,\\quad \\langle x \\rangle = 0,\\; \\langle \\xi \\rangle = k_0 = ${fmt(k0, 2)}$`,
+        `$\\Delta x = ${fmt(data.dx, 3)},\\quad \\Delta \\xi = ${fmt(data.dxi, 3)},\\quad \\Delta x \\cdot \\Delta \\xi = ${fmt(data.prod, 3)} ${data.isMin ? '= \\tfrac{1}{2}\\;\\text{，高斯极值}' : '> \\tfrac{1}{2}'}$`,
+      ]}
+      stateSummary={stateSummary}
+      examProblemId="ana-p-6"
+      examLinkLabel="直达 2023 总决赛 P1 精讲"
+      onJumpToExam={onJumpToExam}
+      onReset={handleReset}
+      controls={
+        <>
+          <div className="btn-group" role="group" aria-label="波包形态">
+            {(
+              [
+                ['gaussian', '高斯极值波包'],
+                ['hermite1', '一阶 Hermite'],
+                ['laplace', '双边指数 e^(-|x|/σ)'],
+              ] as const
+            ).map(([k, label]) => (
+              <button
+                key={k}
+                type="button"
+                className={packet === k ? 'btn btn--primary btn--xs' : 'btn btn--secondary btn--xs'}
+                onClick={() => setPacket(k)}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+          <label className="lab-slider">
+            <div className="lab-slider__top">
+              <span>空间宽度 σ</span>
+              <span className="lab-slider__val">{fmt(sigma, 2)}</span>
+            </div>
+            <input type="range" min={0.4} max={2.2} step={0.05} value={sigma} onChange={(e) => setSigma(Number(e.target.value))} />
+          </label>
+          <label className="lab-slider">
+            <div className="lab-slider__top">
+              <span>调制频率 k₀</span>
+              <span className="lab-slider__val">{fmt(k0, 2)}</span>
+            </div>
+            <input type="range" min={-3.0} max={3.0} step={0.1} value={k0} onChange={(e) => setK0(Number(e.target.value))} />
+          </label>
+        </>
+      }
+    >
+      <svg viewBox="0 0 680 284" width="100%" role="img" aria-label="Fourier 变换与 Heisenberg 不确定性原理对比图">
+        <rect x="0" y="0" width="680" height="284" fill={PALETTE.bg} />
+        {/* Left: Spatial domain |f(x)|^2 */}
+        <rect x="10" y="10" width="326" height="264" fill={PALETTE.panel} stroke={PALETTE.border} strokeWidth="1" />
+        <text x="20" y="25" fontSize="11" fontWeight="700" fill={PALETTE.ink}>
+          左：空间密度 |f(x)|² 蓝 与调制实部 虚线
+        </text>
+        <line x1="26" y1={data.ly1} x2="328" y2={data.ly1} stroke={PALETTE.ink} strokeWidth="1.2" />
+        <line x1={data.mX(0)} y1={data.ly0} x2={data.mX(0)} y2={data.ly1} stroke={PALETTE.grid} strokeWidth="1" />
+        <path d={data.fAreaPath} fill="rgba(38,92,143,0.16)" stroke="none" />
+        <path d={data.fRePath} fill="none" stroke={PALETTE.muted} strokeWidth="1.1" strokeDasharray="3 2" opacity="0.7" />
+        <path d={data.fSqPath} fill="none" stroke={PALETTE.blue} strokeWidth="2.2" />
+        {/* Spread bar [-dx, +dx] */}
+        <line
+          x1={data.mX(-Math.min(data.dx, 4.4))}
+          y1={data.ly1 + 10}
+          x2={data.mX(Math.min(data.dx, 4.4))}
+          y2={data.ly1 + 10}
+          stroke={PALETTE.blue}
+          strokeWidth="2.4"
+        />
+        <text x="20" y="264" fontSize="10" fontFamily={MONO_FONT} fill={PALETTE.blue}>
+          ‖f‖₂²=1.00 | Δx = {fmt(data.dx, 3)}
+        </text>
+
+        {/* Right: Frequency domain |f_hat(xi)|^2 */}
+        <rect x="344" y="10" width="326" height="264" fill={PALETTE.panel} stroke={PALETTE.border} strokeWidth="1" />
+        <text x="354" y="25" fontSize="11" fontWeight="700" fill={PALETTE.ink}>
+          右：频域密度 |f̂(ξ)|² 红 · 中心 ξ = k₀
+        </text>
+        <line x1="354" y1={data.ry1} x2="658" y2={data.ry1} stroke={PALETTE.ink} strokeWidth="1.2" />
+        <line x1={data.mXi(0)} y1={data.ry0} x2={data.mXi(0)} y2={data.ry1} stroke={PALETTE.grid} strokeWidth="1" />
+        <line x1={data.mXi(k0)} y1={data.ry0} x2={data.mXi(k0)} y2={data.ry1} stroke={PALETTE.amber} strokeWidth="1.2" strokeDasharray="3 2" />
+        <path d={data.hatAreaPath} fill="rgba(184,74,39,0.16)" stroke="none" />
+        <path d={data.hatSqPath} fill="none" stroke={PALETTE.red} strokeWidth="2.2" />
+        {/* Spread bar [k0 - dxi, k0 + dxi] */}
+        <line
+          x1={data.mXi(Math.max(k0 - data.dxi, -5.2))}
+          y1={data.ry1 + 10}
+          x2={data.mXi(Math.min(k0 + data.dxi, 5.2))}
+          y2={data.ry1 + 10}
+          stroke={PALETTE.red}
+          strokeWidth="2.4"
+        />
+        <text x="354" y="264" fontSize="10" fontFamily={MONO_FONT} fill={data.isMin ? PALETTE.green : PALETTE.red}>
+          Δξ={fmt(data.dxi, 3)} | Δx·Δξ={fmt(data.prod, 3)} {data.isMin ? '= 0.500' : '> 0.500'}
+        </text>
+      </svg>
+    </LabShell>
+  );
+}
+
 export const YAU_LABS_PART1: Record<string, ComponentType<LabWidgetProps>> = {
   'ana-lebesgue': AnaLebesgueLab,
+  'ana-hardy-sobolev': AnaHardySobolevLab,
   'ana-compact-spec': AnaCompactSpecLab,
+  'ana-hahn-banach-weak': AnaHahnBanachWeakLab,
   'ana-gibbs-fejer': AnaGibbsFejerLab,
+  'ana-plancherel-uncertainty': AnaPlancherelUncertaintyLab,
 };
