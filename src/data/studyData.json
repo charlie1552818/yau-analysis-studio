@@ -107,7 +107,7 @@
           "page": "P.76",
           "searchPrefix": "Section 2D Lebesgue Measure 61 11 Prove that if ",
           "fullText": "From S. Axler, *Measure, Integration & Real Analysis* (Ch. 2D–2E): Lebesgue outer measure is countably additive on Borel and Lebesgue measurable sets. On finite measure spaces, **Egorov's Theorem** upgrades pointwise a.e. convergence to uniform convergence outside a set of arbitrarily small measure, while **Luzin's Theorem** approximates measurable functions by continuous functions on large closed subsets.",
-          "highlight": "Egorov's Theorem upgrades pointwise a.e. convergence to uniform convergence outside a set of arbitrarily small measure",
+          "highlight": "**Egorov's Theorem** upgrades pointwise a.e. convergence to uniform convergence outside a set of arbitrarily small measure",
           "marginNote": "有限测度前提不可缺：$f_n = \\mathbf{1}_{[n,n+1]}$ 在 $\\mathbb{R}$ 上破坏 Egorov"
         },
         {
@@ -156,7 +156,7 @@
           "page": "P.101",
           "searchPrefix": "86 Chapter 3 Integration 12 Show that there exis",
           "fullText": "From S. Axler, *Measure, Integration & Real Analysis* (Ch. 3A–3B): The **Monotone Convergence Theorem** exchanges limit and integral for $0\\le f_1 \\le f_2 \\le \\cdots$. **Fatou's Lemma** gives $\\int \\liminf f_n \\le \\liminf \\int f_n$ for $f_n \\ge 0$. The **Dominated Convergence Theorem** yields $\\lim \\int f_n = \\int f$ whenever $f_n\\to f$ a.e. and $|f_n|\\le g\\in L^1$.",
-          "highlight": "The Dominated Convergence Theorem yields $\\lim \\int f_n = \\int f$ whenever $f_n\\to f$ a.e. and $|f_n|\\le g\\in L^1$.",
+          "highlight": "The **Dominated Convergence Theorem** yields $\\lim \\int f_n = \\int f$ whenever $f_n\\to f$ a.e. and $|f_n|\\le g\\in L^1$.",
           "marginNote": "三大定理选用口诀：非负单增 MCT，仅非负下界 Fatou，找大帽子 $g\\in L^1$ 用 DCT"
         },
         {
@@ -170,7 +170,7 @@
           "page": "P.146",
           "searchPrefix": "Section 5B Iterated Integrals 131 See Exercise 1",
           "fullText": "From S. Axler, *Measure, Integration & Real Analysis* (Ch. 5B): On $\\sigma$-finite product spaces, **Tonelli's Theorem** guarantees equal iterated integrals for any nonnegative measurable $f\\ge 0$. Once $\\iint |f| < \\infty$ is verified by Tonelli, **Fubini's Theorem** justifies interchanging integration order for signed or complex $f$.",
-          "highlight": "Once $\\iint |f| < \\infty$ is verified by Tonelli, Fubini's Theorem justifies interchanging integration order",
+          "highlight": "Once $\\iint |f| < \\infty$ is verified by Tonelli, **Fubini's Theorem** justifies interchanging integration order",
           "marginNote": "永远先 Tonelli 估绝对值积分，再 Fubini 换序"
         }
       ],
@@ -241,7 +241,7 @@
           "page": "P.191",
           "searchPrefix": "176 Chapter 6 Banach Spaces The notion of a chai",
           "fullText": "From S. Axler, *Measure, Integration & Real Analysis* (Ch. 6D–6E): The **Hahn–Banach Theorem** extends bounded linear functionals preserving norm. From **Baire's Category Theorem** follow the **Open Mapping Theorem**, the **Closed Graph Theorem** (for operators between Banach spaces), and the **Principle of Uniform Boundedness** (Banach–Steinhaus).",
-          "highlight": "From Baire's Category Theorem follow the Open Mapping Theorem, the Closed Graph Theorem, and the Principle of Uniform Boundedness",
+          "highlight": "From **Baire's Category Theorem** follow the **Open Mapping Theorem**, the **Closed Graph Theorem** (for operators between Banach spaces), and the **Principle of Uniform Boundedness**",
           "marginNote": "四大定理中仅 Hahn–Banach 不要求完备性，其余三条皆以 Baire 完备性为根"
         },
         {
@@ -375,7 +375,7 @@
           "page": "P.70",
           "searchPrefix": "Ibookroot October 20, 2007 5. Ces`aro and Abel s",
           "fullText": "From E. M. Stein & R. Shakarchi, *Fourier Analysis* (Ch. 2.4–2.5): While the **Dirichlet kernels** $D_N$ fail to be good kernels because $\\|D_N\\|_{L^1} \\to \\infty$, their Cesàro averages — the **Fejér kernels** $F_N(x) = \\frac{1}{N}(\\frac{\\sin(Nx/2)}{\\sin(x/2)})^2 \\ge 0$ — form a family of good kernels. Hence $\\sigma_N(f) = f * F_N \\to f$ uniformly for every $f \\in C(\\mathbb{T})$.",
-          "highlight": "the Fejér kernels $F_N(x) = \\frac{1}{N}(\\frac{\\sin(Nx/2)}{\\sin(x/2)})^2 \\ge 0$ form a family of good kernels.",
+          "highlight": "the **Fejér kernels** $F_N(x) = \\frac{1}{N}(\\frac{\\sin(Nx/2)}{\\sin(x/2)})^2 \\ge 0$ — form a family of good kernels.",
           "marginNote": "Fejér 核非负消除 Gibbs 过冲，直接推出三角多项式稠密（Weierstrass）"
         }
       ],
@@ -424,7 +424,7 @@
           "page": "P.64",
           "searchPrefix": "Ibookroot October 20, 2007 3. Convolutions 47 wh",
           "fullText": "From E. M. Stein & R. Shakarchi, *Fourier Analysis* (Ch. 2.3): Convolution $(f*g)(x) = \\int f(x-y)g(y)\\,\\mathrm{d}y$ inherits smoothness from the nicer factor; in particular $L^1 * L^\\infty \\subset C_b$, and convolving with an approximate identity $\\chi_\\varepsilon$ converges in $L^p$ ($1\\le p < \\infty$) and a.e. at every Lebesgue point.",
-          "highlight": "Convolution $(f*g)(x)$ inherits smoothness from the nicer factor; in particular $L^1 * L^\\infty \\subset C_b$",
+          "highlight": "Convolution $(f*g)(x) = \\int f(x-y)g(y)\\,\\mathrm{d}y$ inherits smoothness from the nicer factor; in particular $L^1 * L^\\infty \\subset C_b$",
           "marginNote": "卷积把粗糙函数光滑化，同时是 Steinhaus 与磨光逼近的统一工具"
         }
       ],
@@ -459,7 +459,7 @@
           "page": "P.148",
           "searchPrefix": "Ibookroot October 20, 2007 1. Elementary theory ",
           "fullText": "From E. M. Stein & R. Shakarchi, *Fourier Analysis* (Ch. 5.1): The Fourier transform $\\hat{f}(\\xi) = \\int_{\\mathbb{R}} f(x)e^{-2\\pi i x\\xi}\\,\\mathrm{d}x$ is a bijection on the **Schwartz space** $\\mathcal{S}(\\mathbb{R})$ satisfying $\\widehat{f'}(\\xi) = 2\\pi i\\xi\\hat{f}(\\xi)$, the **Fourier inversion formula**, and the **Plancherel identity** $\\|\\hat{f}\\|_{L^2} = \\|f\\|_{L^2}$.",
-          "highlight": "satisfies the Fourier inversion formula and the Plancherel identity $\\|\\hat{f}\\|_{L^2} = \\|f\\|_{L^2}$.",
+          "highlight": "the **Fourier inversion formula**, and the **Plancherel identity** $\\|\\hat{f}\\|_{L^2} = \\|f\\|_{L^2}$.",
           "marginNote": "微分变乘法：$\\widehat{-\\Delta u}(\\xi) = |\\xi|^2\\hat{u}(\\xi)$（取决于 $2\\pi$ 约定）"
         },
         {
@@ -508,7 +508,7 @@
           "page": "P.137",
           "searchPrefix": "COMPLEX INTEGRATION 121 If the differentiations ",
           "fullText": "From L. V. Ahlfors, *Complex Analysis* (3rd Ed., Ch. 4.2–4.3): An analytic function is infinitely differentiable with $f^{(n)}(z_0) = \\frac{n!}{2\\pi i}\\oint_C \\frac{f(\\zeta)}{(\\zeta-z_0)^{n+1}}\\,\\mathrm{d}\\zeta$. Consequently, non-constant analytic functions are open mappings and obey the **Maximum Modulus Principle** and **Liouville's Theorem**.",
-          "highlight": "non-constant analytic functions are open mappings and obey the Maximum Modulus Principle",
+          "highlight": "non-constant analytic functions are open mappings and obey the **Maximum Modulus Principle**",
           "marginNote": "2022 P2：非恒定 $f$ 必为开映射，$f(U)$ 为非空开集且在其上 $f(w)=w$，由唯一性定理 $f\\equiv\\mathrm{id}$"
         }
       ],
@@ -592,7 +592,7 @@
           "page": "P.185",
           "searchPrefix": "COMPLEX INTEGRATION 169 1 Jr2,. e;e + z Pu(z) = ",
           "fullText": "From L. V. Ahlfors, *Complex Analysis* (3rd Ed., Ch. 4.6): Harmonic functions satisfy the **mean-value property**, the **maximum principle**, and on the unit disk are reconstructed from boundary data $U(e^{i\\theta})$ by **Poisson's integral formula** $P_U(z) = \\frac{1}{2\\pi}\\int_0^{2\\pi} \\operatorname{Re}\\frac{e^{i\\theta}+z}{e^{i\\theta}-z} U(e^{i\\theta})\\,\\mathrm{d}\\theta$.",
-          "highlight": "reconstructed from boundary data $U(e^{i\\theta})$ by Poisson's integral formula",
+          "highlight": "reconstructed from boundary data $U(e^{i\\theta})$ by **Poisson's integral formula**",
           "marginNote": "2020 P6 的绝妙钥匙：$\\int_{S^1}\\phi = \\tilde{\\phi}(0) = (\\tilde{\\phi}\\circ f)(0) = \\int_{S^1}\\phi\\circ f$"
         },
         {
@@ -641,7 +641,7 @@
           "page": "P.49",
           "searchPrefix": "38 2. Initial value problems Moreover, choosing ",
           "fullText": "From G. Teschl, *Ordinary Differential Equations and Dynamical Systems* (Ch. 2): When $f(t,x)$ is locally Lipschitz in $x$, the Picard integral operator is a contraction on small intervals, yielding local existence and uniqueness. **Gronwall's lemma** provides exponential a priori bounds controlling continuous dependence and ruling out finite-time blow-up under linear growth.",
-          "highlight": "Gronwall's lemma provides exponential a priori bounds controlling continuous dependence and ruling out finite-time blow-up",
+          "highlight": "**Gronwall's lemma** provides exponential a priori bounds controlling continuous dependence and ruling out finite-time blow-up",
           "marginNote": "有界导数 $|\\partial_y f|\\le C \\implies$ 线性增长 $\\implies$ Gronwall 排爆破 $\\implies$ 全局解"
         },
         {
@@ -739,7 +739,7 @@
           "page": "P.173",
           "searchPrefix": "162 5. Boundary value problems Lemma 5.12. The e",
           "fullText": "From G. Teschl, *Ordinary Differential Equations and Dynamical Systems* (Ch. 5): Eigenvalues of a regular **Sturm–Liouville problem** are simple, bounded below, ordered as $E_0 < E_1 < \\cdots \\to \\infty$, and characterized by the **Rayleigh–Ritz variational principle**. The $n$-th eigenfunction has exactly $n$ simple zeros in $(a,b)$.",
-          "highlight": "Eigenvalues of a regular Sturm–Liouville problem are simple, bounded below, ordered as $E_0 < E_1 < \\cdots \\to \\infty$",
+          "highlight": "Eigenvalues of a regular **Sturm–Liouville problem** are simple, bounded below, ordered as $E_0 < E_1 < \\cdots \\to \\infty$",
           "marginNote": "S–L 算子逆 = 对称 Green 核紧算子 $\\implies$ 完备正交基"
         }
       ],
@@ -824,7 +824,7 @@
           "page": "P.121",
           "searchPrefix": "3.5 Convolution in Action II: Differential Equat",
           "fullText": "From B. Osgood, *Stanford EE261* (Ch. 3.5): Solving linear constant-coefficient evolution PDEs via spatial Fourier transform converts differentiation to algebraic multiplication, yielding explicit convolution representations by fundamental solutions (heat kernel, Poisson kernel, and d'Alembert/Kirchhoff wave propagators).",
-          "highlight": "yields explicit convolution representations by fundamental solutions",
+          "highlight": "yielding explicit convolution representations by fundamental solutions",
           "marginNote": "傅里叶频域对角化直接给出热核 $e^{-t|\\xi|^2}$ 与波核 $\\cos(ct|\\xi|)$"
         }
       ],
@@ -859,7 +859,7 @@
           "page": "P.161",
           "searchPrefix": "4.4 Distributions 155 The Gaussians tend to ∞at ",
           "fullText": "From B. Osgood, *Stanford EE261* (Ch. 4.4) & J. Hunter, *PDE Notes* (Ch. 3–4): Weak derivatives are defined by duality against test functions $\\varphi\\in C_c^\\infty(\\Omega)$ via integration by parts. On bounded smooth domains, the **Poincaré inequality**, **Sobolev embeddings**, **Rellich–Kondrachov compactness**, and **Lax–Milgram / direct variational methods** establish existence and uniqueness of weak solutions in $H_0^1(\\Omega)$.",
-          "highlight": "Poincaré inequality, Sobolev embeddings, Rellich–Kondrachov compactness, and direct variational methods establish existence of weak solutions",
+          "highlight": "the **Poincaré inequality**, **Sobolev embeddings**, **Rellich–Kondrachov compactness**, and **Lax–Milgram / direct variational methods** establish existence and uniqueness of weak solutions in $H_0^1(\\Omega)$.",
           "marginNote": "变分弱解四步模板：写能量泛函 $\\to$ 证强制下界 $\\to$ 取弱极限+Rellich紧性 $\\to$ 证唯一性"
         }
       ],
